@@ -1,3 +1,5 @@
+#!/bin/bash
+
 source ./FAST_LIO-ROS2/install/setup.bash
 source ./ws_livox/install/setup.bash
 
