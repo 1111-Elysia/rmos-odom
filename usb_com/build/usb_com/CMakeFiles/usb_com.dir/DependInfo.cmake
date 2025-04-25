@@ -8,7 +8,7 @@ set(CMAKE_DEPENDS_LANGUAGES
 
 # The set of dependency files which are needed:
 set(CMAKE_DEPENDS_DEPENDENCY_FILES
-  "/home/pgd/Workspace/rmos-odom/usb_com/src/usb_com/src/usb_com.cpp" "CMakeFiles/usb_com.dir/src/usb_com.cpp.o" "gcc" "CMakeFiles/usb_com.dir/src/usb_com.cpp.o.d"
+  "/home/pgd/Workspace/rmos-odom/usb_com/src/usb_com.cpp" "CMakeFiles/usb_com.dir/src/usb_com.cpp.o" "gcc" "CMakeFiles/usb_com.dir/src/usb_com.cpp.o.d"
   )
 
 # Targets to which this target links which contain Fortran sources.

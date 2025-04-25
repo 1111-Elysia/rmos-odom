@@ -53,7 +53,7 @@ RM = /usr/local/bin/cmake -E rm -f
 EQUALS = =
 
 # The top-level source directory on which CMake was run.
-CMAKE_SOURCE_DIR = /home/pgd/Workspace/rmos-odom/usb_com/src/usb_com
+CMAKE_SOURCE_DIR = /home/pgd/Workspace/rmos-odom/usb_com
 
 # The top-level build directory on which CMake was run.
 CMAKE_BINARY_DIR = /home/pgd/Workspace/rmos-odom/usb_com/build/usb_com
@@ -78,6 +78,6 @@ CMakeFiles/uninstall.dir/clean:
 .PHONY : CMakeFiles/uninstall.dir/clean
 
 CMakeFiles/uninstall.dir/depend:
-	cd /home/pgd/Workspace/rmos-odom/usb_com/build/usb_com && $(CMAKE_COMMAND) -E cmake_depends "Unix Makefiles" /home/pgd/Workspace/rmos-odom/usb_com/src/usb_com /home/pgd/Workspace/rmos-odom/usb_com/src/usb_com /home/pgd/Workspace/rmos-odom/usb_com/build/usb_com /home/pgd/Workspace/rmos-odom/usb_com/build/usb_com /home/pgd/Workspace/rmos-odom/usb_com/build/usb_com/CMakeFiles/uninstall.dir/DependInfo.cmake "--color=$(COLOR)"
+	cd /home/pgd/Workspace/rmos-odom/usb_com/build/usb_com && $(CMAKE_COMMAND) -E cmake_depends "Unix Makefiles" /home/pgd/Workspace/rmos-odom/usb_com /home/pgd/Workspace/rmos-odom/usb_com /home/pgd/Workspace/rmos-odom/usb_com/build/usb_com /home/pgd/Workspace/rmos-odom/usb_com/build/usb_com /home/pgd/Workspace/rmos-odom/usb_com/build/usb_com/CMakeFiles/uninstall.dir/DependInfo.cmake "--color=$(COLOR)"
 .PHONY : CMakeFiles/uninstall.dir/depend
 

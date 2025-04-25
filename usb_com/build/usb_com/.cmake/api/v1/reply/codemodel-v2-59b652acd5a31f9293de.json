@@ -7,7 +7,7 @@
 				{
 					"build" : ".",
 					"hasInstallRule" : true,
-					"jsonFile" : "directory-.-eb809466dde8730ba758.json",
+					"jsonFile" : "directory-.-e692f9e9f1ef1f056bb4.json",
 					"minimumCMakeVersion" : 
 					{
 						"string" : "3.12"
@@ -58,7 +58,7 @@
 				{
 					"directoryIndex" : 0,
 					"id" : "usb_com_uninstall::@6890427a1f51a3e7e1df",
-					"jsonFile" : "target-usb_com_uninstall-c2a3723463d198fb8c45.json",
+					"jsonFile" : "target-usb_com_uninstall-6f8e6af8963fcace7961.json",
 					"name" : "usb_com_uninstall",
 					"projectIndex" : 0
 				}
@@ -69,7 +69,7 @@
 	"paths" : 
 	{
 		"build" : "/home/pgd/Workspace/rmos-odom/usb_com/build/usb_com",
-		"source" : "/home/pgd/Workspace/rmos-odom/usb_com/src/usb_com"
+		"source" : "/home/pgd/Workspace/rmos-odom/usb_com"
 	},
 	"version" : 
 	{

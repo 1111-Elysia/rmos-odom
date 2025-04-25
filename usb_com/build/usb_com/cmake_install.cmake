@@ -1,4 +1,4 @@
-# Install script for directory: /home/pgd/Workspace/rmos-odom/usb_com/src/usb_com
+# Install script for directory: /home/pgd/Workspace/rmos-odom/usb_com
 
 # Set the install prefix
 if(NOT DEFINED CMAKE_INSTALL_PREFIX)
@@ -122,7 +122,7 @@ if(CMAKE_INSTALL_COMPONENT STREQUAL "Unspecified" OR NOT CMAKE_INSTALL_COMPONENT
 endif()
 
 if(CMAKE_INSTALL_COMPONENT STREQUAL "Unspecified" OR NOT CMAKE_INSTALL_COMPONENT)
-  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/share/usb_com" TYPE FILE FILES "/home/pgd/Workspace/rmos-odom/usb_com/src/usb_com/package.xml")
+  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/share/usb_com" TYPE FILE FILES "/home/pgd/Workspace/rmos-odom/usb_com/package.xml")
 endif()
 
 if(CMAKE_INSTALL_COMPONENT)

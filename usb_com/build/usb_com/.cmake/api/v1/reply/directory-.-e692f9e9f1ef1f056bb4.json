@@ -252,7 +252,7 @@
 			"destination" : "share/ament_index/resource_index/package_run_dependencies",
 			"paths" : 
 			[
-				"/home/pgd/Workspace/rmos-odom/usb_com/build/usb_com/ament_cmake_index/share/ament_index/resource_index/package_run_dependencies/usb_com"
+				"build/usb_com/ament_cmake_index/share/ament_index/resource_index/package_run_dependencies/usb_com"
 			],
 			"type" : "file"
 		},
@@ -262,7 +262,7 @@
 			"destination" : "share/ament_index/resource_index/parent_prefix_path",
 			"paths" : 
 			[
-				"/home/pgd/Workspace/rmos-odom/usb_com/build/usb_com/ament_cmake_index/share/ament_index/resource_index/parent_prefix_path/usb_com"
+				"build/usb_com/ament_cmake_index/share/ament_index/resource_index/parent_prefix_path/usb_com"
 			],
 			"type" : "file"
 		},
@@ -282,7 +282,7 @@
 			"destination" : "share/usb_com/environment",
 			"paths" : 
 			[
-				"/home/pgd/Workspace/rmos-odom/usb_com/build/usb_com/ament_cmake_environment_hooks/ament_prefix_path.dsv"
+				"build/usb_com/ament_cmake_environment_hooks/ament_prefix_path.dsv"
 			],
 			"type" : "file"
 		},
@@ -302,7 +302,7 @@
 			"destination" : "share/usb_com/environment",
 			"paths" : 
 			[
-				"/home/pgd/Workspace/rmos-odom/usb_com/build/usb_com/ament_cmake_environment_hooks/path.dsv"
+				"build/usb_com/ament_cmake_environment_hooks/path.dsv"
 			],
 			"type" : "file"
 		},
@@ -312,7 +312,7 @@
 			"destination" : "share/usb_com",
 			"paths" : 
 			[
-				"/home/pgd/Workspace/rmos-odom/usb_com/build/usb_com/ament_cmake_environment_hooks/local_setup.bash"
+				"build/usb_com/ament_cmake_environment_hooks/local_setup.bash"
 			],
 			"type" : "file"
 		},
@@ -322,7 +322,7 @@
 			"destination" : "share/usb_com",
 			"paths" : 
 			[
-				"/home/pgd/Workspace/rmos-odom/usb_com/build/usb_com/ament_cmake_environment_hooks/local_setup.sh"
+				"build/usb_com/ament_cmake_environment_hooks/local_setup.sh"
 			],
 			"type" : "file"
 		},
@@ -332,7 +332,7 @@
 			"destination" : "share/usb_com",
 			"paths" : 
 			[
-				"/home/pgd/Workspace/rmos-odom/usb_com/build/usb_com/ament_cmake_environment_hooks/local_setup.zsh"
+				"build/usb_com/ament_cmake_environment_hooks/local_setup.zsh"
 			],
 			"type" : "file"
 		},
@@ -342,7 +342,7 @@
 			"destination" : "share/usb_com",
 			"paths" : 
 			[
-				"/home/pgd/Workspace/rmos-odom/usb_com/build/usb_com/ament_cmake_environment_hooks/local_setup.dsv"
+				"build/usb_com/ament_cmake_environment_hooks/local_setup.dsv"
 			],
 			"type" : "file"
 		},
@@ -352,7 +352,7 @@
 			"destination" : "share/usb_com",
 			"paths" : 
 			[
-				"/home/pgd/Workspace/rmos-odom/usb_com/build/usb_com/ament_cmake_environment_hooks/package.dsv"
+				"build/usb_com/ament_cmake_environment_hooks/package.dsv"
 			],
 			"type" : "file"
 		},
@@ -362,7 +362,7 @@
 			"destination" : "share/ament_index/resource_index/packages",
 			"paths" : 
 			[
-				"/home/pgd/Workspace/rmos-odom/usb_com/build/usb_com/ament_cmake_index/share/ament_index/resource_index/packages/usb_com"
+				"build/usb_com/ament_cmake_index/share/ament_index/resource_index/packages/usb_com"
 			],
 			"type" : "file"
 		},
@@ -372,8 +372,8 @@
 			"destination" : "share/usb_com/cmake",
 			"paths" : 
 			[
-				"/home/pgd/Workspace/rmos-odom/usb_com/build/usb_com/ament_cmake_core/usb_comConfig.cmake",
-				"/home/pgd/Workspace/rmos-odom/usb_com/build/usb_com/ament_cmake_core/usb_comConfig-version.cmake"
+				"build/usb_com/ament_cmake_core/usb_comConfig.cmake",
+				"build/usb_com/ament_cmake_core/usb_comConfig-version.cmake"
 			],
 			"type" : "file"
 		},

@@ -39,7 +39,7 @@
 -- Added test 'uncrustify' to check C / C++ code style
 -- Configured uncrustify additional arguments: 
 -- Added test 'xmllint' to check XML markup files
--- Configuring done (1.0s)
+-- Configuring done (0.9s)
 -- Generating done (0.0s)
 -- Build files have been written to: /home/pgd/Workspace/rmos-odom/usb_com/build/usb_com
 [ 50%] [32mBuilding CXX object CMakeFiles/usb_com.dir/src/usb_com.cpp.o[0m
@@ -50,9 +50,9 @@
 -- Set non-toolchain portion of runtime path of "/home/pgd/Workspace/rmos-odom/usb_com/install/usb_com/lib/usb_com/usb_com" to ""
 -- Installing: /home/pgd/Workspace/rmos-odom/usb_com/install/usb_com/share/ament_index/resource_index/package_run_dependencies/usb_com
 -- Installing: /home/pgd/Workspace/rmos-odom/usb_com/install/usb_com/share/ament_index/resource_index/parent_prefix_path/usb_com
--- Up-to-date: /home/pgd/Workspace/rmos-odom/usb_com/install/usb_com/share/usb_com/environment/ament_prefix_path.sh
+-- Installing: /home/pgd/Workspace/rmos-odom/usb_com/install/usb_com/share/usb_com/environment/ament_prefix_path.sh
 -- Installing: /home/pgd/Workspace/rmos-odom/usb_com/install/usb_com/share/usb_com/environment/ament_prefix_path.dsv
--- Up-to-date: /home/pgd/Workspace/rmos-odom/usb_com/install/usb_com/share/usb_com/environment/path.sh
+-- Installing: /home/pgd/Workspace/rmos-odom/usb_com/install/usb_com/share/usb_com/environment/path.sh
 -- Installing: /home/pgd/Workspace/rmos-odom/usb_com/install/usb_com/share/usb_com/environment/path.dsv
 -- Installing: /home/pgd/Workspace/rmos-odom/usb_com/install/usb_com/share/usb_com/local_setup.bash
 -- Installing: /home/pgd/Workspace/rmos-odom/usb_com/install/usb_com/share/usb_com/local_setup.sh
@@ -62,4 +62,4 @@
 -- Installing: /home/pgd/Workspace/rmos-odom/usb_com/install/usb_com/share/ament_index/resource_index/packages/usb_com
 -- Installing: /home/pgd/Workspace/rmos-odom/usb_com/install/usb_com/share/usb_com/cmake/usb_comConfig.cmake
 -- Installing: /home/pgd/Workspace/rmos-odom/usb_com/install/usb_com/share/usb_com/cmake/usb_comConfig-version.cmake
--- Up-to-date: /home/pgd/Workspace/rmos-odom/usb_com/install/usb_com/share/usb_com/package.xml
+-- Installing: /home/pgd/Workspace/rmos-odom/usb_com/install/usb_com/share/usb_com/package.xml

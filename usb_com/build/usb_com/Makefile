@@ -57,7 +57,7 @@ RM = /usr/local/bin/cmake -E rm -f
 EQUALS = =
 
 # The top-level source directory on which CMake was run.
-CMAKE_SOURCE_DIR = /home/pgd/Workspace/rmos-odom/usb_com/src/usb_com
+CMAKE_SOURCE_DIR = /home/pgd/Workspace/rmos-odom/usb_com
 
 # The top-level build directory on which CMake was run.
 CMAKE_BINARY_DIR = /home/pgd/Workspace/rmos-odom/usb_com/build/usb_com

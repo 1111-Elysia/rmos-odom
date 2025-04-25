@@ -53,7 +53,7 @@ RM = /usr/local/bin/cmake -E rm -f
 EQUALS = =
 
 # The top-level source directory on which CMake was run.
-CMAKE_SOURCE_DIR = /home/pgd/Workspace/rmos-odom/usb_com/src/usb_com
+CMAKE_SOURCE_DIR = /home/pgd/Workspace/rmos-odom/usb_com
 
 # The top-level build directory on which CMake was run.
 CMAKE_BINARY_DIR = /home/pgd/Workspace/rmos-odom/usb_com/build/usb_com
@@ -70,18 +70,18 @@ include CMakeFiles/usb_com.dir/progress.make
 include CMakeFiles/usb_com.dir/flags.make
 
 CMakeFiles/usb_com.dir/src/usb_com.cpp.o: CMakeFiles/usb_com.dir/flags.make
-CMakeFiles/usb_com.dir/src/usb_com.cpp.o: /home/pgd/Workspace/rmos-odom/usb_com/src/usb_com/src/usb_com.cpp
+CMakeFiles/usb_com.dir/src/usb_com.cpp.o: /home/pgd/Workspace/rmos-odom/usb_com/src/usb_com.cpp
 CMakeFiles/usb_com.dir/src/usb_com.cpp.o: CMakeFiles/usb_com.dir/compiler_depend.ts
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/pgd/Workspace/rmos-odom/usb_com/build/usb_com/CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Building CXX object CMakeFiles/usb_com.dir/src/usb_com.cpp.o"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/usb_com.dir/src/usb_com.cpp.o -MF CMakeFiles/usb_com.dir/src/usb_com.cpp.o.d -o CMakeFiles/usb_com.dir/src/usb_com.cpp.o -c /home/pgd/Workspace/rmos-odom/usb_com/src/usb_com/src/usb_com.cpp
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/usb_com.dir/src/usb_com.cpp.o -MF CMakeFiles/usb_com.dir/src/usb_com.cpp.o.d -o CMakeFiles/usb_com.dir/src/usb_com.cpp.o -c /home/pgd/Workspace/rmos-odom/usb_com/src/usb_com.cpp
 
 CMakeFiles/usb_com.dir/src/usb_com.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/usb_com.dir/src/usb_com.cpp.i"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/pgd/Workspace/rmos-odom/usb_com/src/usb_com/src/usb_com.cpp > CMakeFiles/usb_com.dir/src/usb_com.cpp.i
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/pgd/Workspace/rmos-odom/usb_com/src/usb_com.cpp > CMakeFiles/usb_com.dir/src/usb_com.cpp.i
 
 CMakeFiles/usb_com.dir/src/usb_com.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/usb_com.dir/src/usb_com.cpp.s"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/pgd/Workspace/rmos-odom/usb_com/src/usb_com/src/usb_com.cpp -o CMakeFiles/usb_com.dir/src/usb_com.cpp.s
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/pgd/Workspace/rmos-odom/usb_com/src/usb_com.cpp -o CMakeFiles/usb_com.dir/src/usb_com.cpp.s
 
 # Object files for target usb_com
 usb_com_OBJECTS = \
@@ -184,6 +184,6 @@ CMakeFiles/usb_com.dir/clean:
 .PHONY : CMakeFiles/usb_com.dir/clean
 
 CMakeFiles/usb_com.dir/depend:
-	cd /home/pgd/Workspace/rmos-odom/usb_com/build/usb_com && $(CMAKE_COMMAND) -E cmake_depends "Unix Makefiles" /home/pgd/Workspace/rmos-odom/usb_com/src/usb_com /home/pgd/Workspace/rmos-odom/usb_com/src/usb_com /home/pgd/Workspace/rmos-odom/usb_com/build/usb_com /home/pgd/Workspace/rmos-odom/usb_com/build/usb_com /home/pgd/Workspace/rmos-odom/usb_com/build/usb_com/CMakeFiles/usb_com.dir/DependInfo.cmake "--color=$(COLOR)"
+	cd /home/pgd/Workspace/rmos-odom/usb_com/build/usb_com && $(CMAKE_COMMAND) -E cmake_depends "Unix Makefiles" /home/pgd/Workspace/rmos-odom/usb_com /home/pgd/Workspace/rmos-odom/usb_com /home/pgd/Workspace/rmos-odom/usb_com/build/usb_com /home/pgd/Workspace/rmos-odom/usb_com/build/usb_com /home/pgd/Workspace/rmos-odom/usb_com/build/usb_com/CMakeFiles/usb_com.dir/DependInfo.cmake "--color=$(COLOR)"
 .PHONY : CMakeFiles/usb_com.dir/depend
 

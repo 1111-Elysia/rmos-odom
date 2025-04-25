@@ -1,5 +1,5 @@
 CMakeFiles/usb_com.dir/src/usb_com.cpp.o: \
- /home/pgd/Workspace/rmos-odom/usb_com/src/usb_com/src/usb_com.cpp \
+ /home/pgd/Workspace/rmos-odom/usb_com/src/usb_com.cpp \
  /usr/include/stdc-predef.h /usr/include/c++/11/memory \
  /usr/include/c++/11/bits/stl_algobase.h \
  /usr/include/x86_64-linux-gnu/c++/11/bits/c++config.h \
