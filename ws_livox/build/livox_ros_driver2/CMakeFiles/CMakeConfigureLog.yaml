@@ -61,8 +61,8 @@ events:
     checks:
       - "Detecting C compiler ABI info"
     directories:
-      source: "/home/pgd/Workspace/rmos-odom/ws_livox/build/livox_ros_driver2/CMakeFiles/CMakeScratch/TryCompile-VT9VA6"
-      binary: "/home/pgd/Workspace/rmos-odom/ws_livox/build/livox_ros_driver2/CMakeFiles/CMakeScratch/TryCompile-VT9VA6"
+      source: "/home/pgd/Workspace/rmos-odom/ws_livox/build/livox_ros_driver2/CMakeFiles/CMakeScratch/TryCompile-GHsNze"
+      binary: "/home/pgd/Workspace/rmos-odom/ws_livox/build/livox_ros_driver2/CMakeFiles/CMakeScratch/TryCompile-GHsNze"
     cmakeVariables:
       CMAKE_C_FLAGS: ""
       CMAKE_C_FLAGS_DEBUG: "-g"
@@ -71,13 +71,13 @@ events:
       variable: "CMAKE_C_ABI_COMPILED"
       cached: true
       stdout: |
-        Change Dir: '/home/pgd/Workspace/rmos-odom/ws_livox/build/livox_ros_driver2/CMakeFiles/CMakeScratch/TryCompile-VT9VA6'
+        Change Dir: '/home/pgd/Workspace/rmos-odom/ws_livox/build/livox_ros_driver2/CMakeFiles/CMakeScratch/TryCompile-GHsNze'
         
-        Run Build Command(s): /usr/local/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_a5300/fast
-        /usr/bin/gmake  -f CMakeFiles/cmTC_a5300.dir/build.make CMakeFiles/cmTC_a5300.dir/build
-        gmake[1]: Entering directory '/home/pgd/Workspace/rmos-odom/ws_livox/build/livox_ros_driver2/CMakeFiles/CMakeScratch/TryCompile-VT9VA6'
-        Building C object CMakeFiles/cmTC_a5300.dir/CMakeCCompilerABI.c.o
-        /usr/bin/cc   -v -o CMakeFiles/cmTC_a5300.dir/CMakeCCompilerABI.c.o -c /usr/local/share/cmake-3.30/Modules/CMakeCCompilerABI.c
+        Run Build Command(s): /usr/local/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_3d27d/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_3d27d.dir/build.make CMakeFiles/cmTC_3d27d.dir/build
+        gmake[1]: Entering directory '/home/pgd/Workspace/rmos-odom/ws_livox/build/livox_ros_driver2/CMakeFiles/CMakeScratch/TryCompile-GHsNze'
+        Building C object CMakeFiles/cmTC_3d27d.dir/CMakeCCompilerABI.c.o
+        /usr/bin/cc   -v -o CMakeFiles/cmTC_3d27d.dir/CMakeCCompilerABI.c.o -c /usr/local/share/cmake-3.30/Modules/CMakeCCompilerABI.c
         Using built-in specs.
         COLLECT_GCC=/usr/bin/cc
         OFFLOAD_TARGET_NAMES=nvptx-none:amdgcn-amdhsa
@@ -87,8 +87,8 @@ events:
         Thread model: posix
         Supported LTO compression algorithms: zlib zstd
         gcc version 11.4.0 (Ubuntu 11.4.0-1ubuntu1~22.04) 
-        COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_a5300.dir/CMakeCCompilerABI.c.o' '-c' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_a5300.dir/'
-         /usr/lib/gcc/x86_64-linux-gnu/11/cc1 -quiet -v -imultiarch x86_64-linux-gnu /usr/local/share/cmake-3.30/Modules/CMakeCCompilerABI.c -quiet -dumpdir CMakeFiles/cmTC_a5300.dir/ -dumpbase CMakeCCompilerABI.c.c -dumpbase-ext .c -mtune=generic -march=x86-64 -version -fasynchronous-unwind-tables -fstack-protector-strong -Wformat -Wformat-security -fstack-clash-protection -fcf-protection -o /tmp/ccNjo3tG.s
+        COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_3d27d.dir/CMakeCCompilerABI.c.o' '-c' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_3d27d.dir/'
+         /usr/lib/gcc/x86_64-linux-gnu/11/cc1 -quiet -v -imultiarch x86_64-linux-gnu /usr/local/share/cmake-3.30/Modules/CMakeCCompilerABI.c -quiet -dumpdir CMakeFiles/cmTC_3d27d.dir/ -dumpbase CMakeCCompilerABI.c.c -dumpbase-ext .c -mtune=generic -march=x86-64 -version -fasynchronous-unwind-tables -fstack-protector-strong -Wformat -Wformat-security -fstack-clash-protection -fcf-protection -o /tmp/cc59XdnB.s
         GNU C17 (Ubuntu 11.4.0-1ubuntu1~22.04) version 11.4.0 (x86_64-linux-gnu)
         	compiled by GNU C version 11.4.0, GMP version 6.2.1, MPFR version 4.1.0, MPC version 1.2.1, isl version isl-0.24-GMP
         
@@ -108,15 +108,15 @@ events:
         
         GGC heuristics: --param ggc-min-expand=100 --param ggc-min-heapsize=131072
         Compiler executable checksum: 50eaa2331df977b8016186198deb2d18
-        COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_a5300.dir/CMakeCCompilerABI.c.o' '-c' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_a5300.dir/'
-         as -v --64 -o CMakeFiles/cmTC_a5300.dir/CMakeCCompilerABI.c.o /tmp/ccNjo3tG.s
+        COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_3d27d.dir/CMakeCCompilerABI.c.o' '-c' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_3d27d.dir/'
+         as -v --64 -o CMakeFiles/cmTC_3d27d.dir/CMakeCCompilerABI.c.o /tmp/cc59XdnB.s
         GNU assembler version 2.38 (x86_64-linux-gnu) using BFD version (GNU Binutils for Ubuntu) 2.38
         COMPILER_PATH=/usr/lib/gcc/x86_64-linux-gnu/11/:/usr/lib/gcc/x86_64-linux-gnu/11/:/usr/lib/gcc/x86_64-linux-gnu/:/usr/lib/gcc/x86_64-linux-gnu/11/:/usr/lib/gcc/x86_64-linux-gnu/
         LIBRARY_PATH=/usr/lib/gcc/x86_64-linux-gnu/11/:/usr/lib/gcc/x86_64-linux-gnu/11/../../../x86_64-linux-gnu/:/usr/lib/gcc/x86_64-linux-gnu/11/../../../../lib/:/lib/x86_64-linux-gnu/:/lib/../lib/:/usr/lib/x86_64-linux-gnu/:/usr/lib/../lib/:/usr/lib/gcc/x86_64-linux-gnu/11/../../../:/lib/:/usr/lib/
-        COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_a5300.dir/CMakeCCompilerABI.c.o' '-c' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_a5300.dir/CMakeCCompilerABI.c.'
-        Linking C executable cmTC_a5300
-        /usr/local/bin/cmake -E cmake_link_script CMakeFiles/cmTC_a5300.dir/link.txt --verbose=1
-        /usr/bin/cc  -v -Wl,-v CMakeFiles/cmTC_a5300.dir/CMakeCCompilerABI.c.o -o cmTC_a5300
+        COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_3d27d.dir/CMakeCCompilerABI.c.o' '-c' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_3d27d.dir/CMakeCCompilerABI.c.'
+        Linking C executable cmTC_3d27d
+        /usr/local/bin/cmake -E cmake_link_script CMakeFiles/cmTC_3d27d.dir/link.txt --verbose=1
+        /usr/bin/cc  -v -Wl,-v CMakeFiles/cmTC_3d27d.dir/CMakeCCompilerABI.c.o -o cmTC_3d27d
         Using built-in specs.
         COLLECT_GCC=/usr/bin/cc
         COLLECT_LTO_WRAPPER=/usr/lib/gcc/x86_64-linux-gnu/11/lto-wrapper
@@ -129,13 +129,13 @@ events:
         gcc version 11.4.0 (Ubuntu 11.4.0-1ubuntu1~22.04) 
         COMPILER_PATH=/usr/lib/gcc/x86_64-linux-gnu/11/:/usr/lib/gcc/x86_64-linux-gnu/11/:/usr/lib/gcc/x86_64-linux-gnu/:/usr/lib/gcc/x86_64-linux-gnu/11/:/usr/lib/gcc/x86_64-linux-gnu/
         LIBRARY_PATH=/usr/lib/gcc/x86_64-linux-gnu/11/:/usr/lib/gcc/x86_64-linux-gnu/11/../../../x86_64-linux-gnu/:/usr/lib/gcc/x86_64-linux-gnu/11/../../../../lib/:/lib/x86_64-linux-gnu/:/lib/../lib/:/usr/lib/x86_64-linux-gnu/:/usr/lib/../lib/:/usr/lib/gcc/x86_64-linux-gnu/11/../../../:/lib/:/usr/lib/
-        COLLECT_GCC_OPTIONS='-v' '-o' 'cmTC_a5300' '-mtune=generic' '-march=x86-64' '-dumpdir' 'cmTC_a5300.'
-         /usr/lib/gcc/x86_64-linux-gnu/11/collect2 -plugin /usr/lib/gcc/x86_64-linux-gnu/11/liblto_plugin.so -plugin-opt=/usr/lib/gcc/x86_64-linux-gnu/11/lto-wrapper -plugin-opt=-fresolution=/tmp/ccMTuVhZ.res -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lgcc_s --build-id --eh-frame-hdr -m elf_x86_64 --hash-style=gnu --as-needed -dynamic-linker /lib64/ld-linux-x86-64.so.2 -pie -z now -z relro -o cmTC_a5300 /usr/lib/gcc/x86_64-linux-gnu/11/../../../x86_64-linux-gnu/Scrt1.o /usr/lib/gcc/x86_64-linux-gnu/11/../../../x86_64-linux-gnu/crti.o /usr/lib/gcc/x86_64-linux-gnu/11/crtbeginS.o -L/usr/lib/gcc/x86_64-linux-gnu/11 -L/usr/lib/gcc/x86_64-linux-gnu/11/../../../x86_64-linux-gnu -L/usr/lib/gcc/x86_64-linux-gnu/11/../../../../lib -L/lib/x86_64-linux-gnu -L/lib/../lib -L/usr/lib/x86_64-linux-gnu -L/usr/lib/../lib -L/usr/lib/gcc/x86_64-linux-gnu/11/../../.. -v CMakeFiles/cmTC_a5300.dir/CMakeCCompilerABI.c.o -lgcc --push-state --as-needed -lgcc_s --pop-state -lc -lgcc --push-state --as-needed -lgcc_s --pop-state /usr/lib/gcc/x86_64-linux-gnu/11/crtendS.o /usr/lib/gcc/x86_64-linux-gnu/11/../../../x86_64-linux-gnu/crtn.o
+        COLLECT_GCC_OPTIONS='-v' '-o' 'cmTC_3d27d' '-mtune=generic' '-march=x86-64' '-dumpdir' 'cmTC_3d27d.'
+         /usr/lib/gcc/x86_64-linux-gnu/11/collect2 -plugin /usr/lib/gcc/x86_64-linux-gnu/11/liblto_plugin.so -plugin-opt=/usr/lib/gcc/x86_64-linux-gnu/11/lto-wrapper -plugin-opt=-fresolution=/tmp/ccrQsvX2.res -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lgcc_s --build-id --eh-frame-hdr -m elf_x86_64 --hash-style=gnu --as-needed -dynamic-linker /lib64/ld-linux-x86-64.so.2 -pie -z now -z relro -o cmTC_3d27d /usr/lib/gcc/x86_64-linux-gnu/11/../../../x86_64-linux-gnu/Scrt1.o /usr/lib/gcc/x86_64-linux-gnu/11/../../../x86_64-linux-gnu/crti.o /usr/lib/gcc/x86_64-linux-gnu/11/crtbeginS.o -L/usr/lib/gcc/x86_64-linux-gnu/11 -L/usr/lib/gcc/x86_64-linux-gnu/11/../../../x86_64-linux-gnu -L/usr/lib/gcc/x86_64-linux-gnu/11/../../../../lib -L/lib/x86_64-linux-gnu -L/lib/../lib -L/usr/lib/x86_64-linux-gnu -L/usr/lib/../lib -L/usr/lib/gcc/x86_64-linux-gnu/11/../../.. -v CMakeFiles/cmTC_3d27d.dir/CMakeCCompilerABI.c.o -lgcc --push-state --as-needed -lgcc_s --pop-state -lc -lgcc --push-state --as-needed -lgcc_s --pop-state /usr/lib/gcc/x86_64-linux-gnu/11/crtendS.o /usr/lib/gcc/x86_64-linux-gnu/11/../../../x86_64-linux-gnu/crtn.o
         collect2 version 11.4.0
-        /usr/bin/ld -plugin /usr/lib/gcc/x86_64-linux-gnu/11/liblto_plugin.so -plugin-opt=/usr/lib/gcc/x86_64-linux-gnu/11/lto-wrapper -plugin-opt=-fresolution=/tmp/ccMTuVhZ.res -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lgcc_s --build-id --eh-frame-hdr -m elf_x86_64 --hash-style=gnu --as-needed -dynamic-linker /lib64/ld-linux-x86-64.so.2 -pie -z now -z relro -o cmTC_a5300 /usr/lib/gcc/x86_64-linux-gnu/11/../../../x86_64-linux-gnu/Scrt1.o /usr/lib/gcc/x86_64-linux-gnu/11/../../../x86_64-linux-gnu/crti.o /usr/lib/gcc/x86_64-linux-gnu/11/crtbeginS.o -L/usr/lib/gcc/x86_64-linux-gnu/11 -L/usr/lib/gcc/x86_64-linux-gnu/11/../../../x86_64-linux-gnu -L/usr/lib/gcc/x86_64-linux-gnu/11/../../../../lib -L/lib/x86_64-linux-gnu -L/lib/../lib -L/usr/lib/x86_64-linux-gnu -L/usr/lib/../lib -L/usr/lib/gcc/x86_64-linux-gnu/11/../../.. -v CMakeFiles/cmTC_a5300.dir/CMakeCCompilerABI.c.o -lgcc --push-state --as-needed -lgcc_s --pop-state -lc -lgcc --push-state --as-needed -lgcc_s --pop-state /usr/lib/gcc/x86_64-linux-gnu/11/crtendS.o /usr/lib/gcc/x86_64-linux-gnu/11/../../../x86_64-linux-gnu/crtn.o
+        /usr/bin/ld -plugin /usr/lib/gcc/x86_64-linux-gnu/11/liblto_plugin.so -plugin-opt=/usr/lib/gcc/x86_64-linux-gnu/11/lto-wrapper -plugin-opt=-fresolution=/tmp/ccrQsvX2.res -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lgcc_s --build-id --eh-frame-hdr -m elf_x86_64 --hash-style=gnu --as-needed -dynamic-linker /lib64/ld-linux-x86-64.so.2 -pie -z now -z relro -o cmTC_3d27d /usr/lib/gcc/x86_64-linux-gnu/11/../../../x86_64-linux-gnu/Scrt1.o /usr/lib/gcc/x86_64-linux-gnu/11/../../../x86_64-linux-gnu/crti.o /usr/lib/gcc/x86_64-linux-gnu/11/crtbeginS.o -L/usr/lib/gcc/x86_64-linux-gnu/11 -L/usr/lib/gcc/x86_64-linux-gnu/11/../../../x86_64-linux-gnu -L/usr/lib/gcc/x86_64-linux-gnu/11/../../../../lib -L/lib/x86_64-linux-gnu -L/lib/../lib -L/usr/lib/x86_64-linux-gnu -L/usr/lib/../lib -L/usr/lib/gcc/x86_64-linux-gnu/11/../../.. -v CMakeFiles/cmTC_3d27d.dir/CMakeCCompilerABI.c.o -lgcc --push-state --as-needed -lgcc_s --pop-state -lc -lgcc --push-state --as-needed -lgcc_s --pop-state /usr/lib/gcc/x86_64-linux-gnu/11/crtendS.o /usr/lib/gcc/x86_64-linux-gnu/11/../../../x86_64-linux-gnu/crtn.o
         GNU ld (GNU Binutils for Ubuntu) 2.38
-        COLLECT_GCC_OPTIONS='-v' '-o' 'cmTC_a5300' '-mtune=generic' '-march=x86-64' '-dumpdir' 'cmTC_a5300.'
-        gmake[1]: Leaving directory '/home/pgd/Workspace/rmos-odom/ws_livox/build/livox_ros_driver2/CMakeFiles/CMakeScratch/TryCompile-VT9VA6'
+        COLLECT_GCC_OPTIONS='-v' '-o' 'cmTC_3d27d' '-mtune=generic' '-march=x86-64' '-dumpdir' 'cmTC_3d27d.'
+        gmake[1]: Leaving directory '/home/pgd/Workspace/rmos-odom/ws_livox/build/livox_ros_driver2/CMakeFiles/CMakeScratch/TryCompile-GHsNze'
         
       exitCode: 0
   -
@@ -170,13 +170,13 @@ events:
       Parsed C implicit link information:
         link line regex: [^( *|.*[/\\])(ld[0-9]*(\\.[a-z]+)?|CMAKE_LINK_STARTFILE-NOTFOUND|([^/\\]+-)?ld|collect2)[^/\\]*( |$)]
         linker tool regex: [^[ 	]*(->|")?[ 	]*(([^"]*[/\\])?(ld[0-9]*(\\.[a-z]+)?))("|,| |$)]
-        ignore line: [Change Dir: '/home/pgd/Workspace/rmos-odom/ws_livox/build/livox_ros_driver2/CMakeFiles/CMakeScratch/TryCompile-VT9VA6']
+        ignore line: [Change Dir: '/home/pgd/Workspace/rmos-odom/ws_livox/build/livox_ros_driver2/CMakeFiles/CMakeScratch/TryCompile-GHsNze']
         ignore line: []
-        ignore line: [Run Build Command(s): /usr/local/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_a5300/fast]
-        ignore line: [/usr/bin/gmake  -f CMakeFiles/cmTC_a5300.dir/build.make CMakeFiles/cmTC_a5300.dir/build]
-        ignore line: [gmake[1]: Entering directory '/home/pgd/Workspace/rmos-odom/ws_livox/build/livox_ros_driver2/CMakeFiles/CMakeScratch/TryCompile-VT9VA6']
-        ignore line: [Building C object CMakeFiles/cmTC_a5300.dir/CMakeCCompilerABI.c.o]
-        ignore line: [/usr/bin/cc   -v -o CMakeFiles/cmTC_a5300.dir/CMakeCCompilerABI.c.o -c /usr/local/share/cmake-3.30/Modules/CMakeCCompilerABI.c]
+        ignore line: [Run Build Command(s): /usr/local/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_3d27d/fast]
+        ignore line: [/usr/bin/gmake  -f CMakeFiles/cmTC_3d27d.dir/build.make CMakeFiles/cmTC_3d27d.dir/build]
+        ignore line: [gmake[1]: Entering directory '/home/pgd/Workspace/rmos-odom/ws_livox/build/livox_ros_driver2/CMakeFiles/CMakeScratch/TryCompile-GHsNze']
+        ignore line: [Building C object CMakeFiles/cmTC_3d27d.dir/CMakeCCompilerABI.c.o]
+        ignore line: [/usr/bin/cc   -v -o CMakeFiles/cmTC_3d27d.dir/CMakeCCompilerABI.c.o -c /usr/local/share/cmake-3.30/Modules/CMakeCCompilerABI.c]
         ignore line: [Using built-in specs.]
         ignore line: [COLLECT_GCC=/usr/bin/cc]
         ignore line: [OFFLOAD_TARGET_NAMES=nvptx-none:amdgcn-amdhsa]
@@ -186,8 +186,8 @@ events:
         ignore line: [Thread model: posix]
         ignore line: [Supported LTO compression algorithms: zlib zstd]
         ignore line: [gcc version 11.4.0 (Ubuntu 11.4.0-1ubuntu1~22.04) ]
-        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_a5300.dir/CMakeCCompilerABI.c.o' '-c' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_a5300.dir/']
-        ignore line: [ /usr/lib/gcc/x86_64-linux-gnu/11/cc1 -quiet -v -imultiarch x86_64-linux-gnu /usr/local/share/cmake-3.30/Modules/CMakeCCompilerABI.c -quiet -dumpdir CMakeFiles/cmTC_a5300.dir/ -dumpbase CMakeCCompilerABI.c.c -dumpbase-ext .c -mtune=generic -march=x86-64 -version -fasynchronous-unwind-tables -fstack-protector-strong -Wformat -Wformat-security -fstack-clash-protection -fcf-protection -o /tmp/ccNjo3tG.s]
+        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_3d27d.dir/CMakeCCompilerABI.c.o' '-c' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_3d27d.dir/']
+        ignore line: [ /usr/lib/gcc/x86_64-linux-gnu/11/cc1 -quiet -v -imultiarch x86_64-linux-gnu /usr/local/share/cmake-3.30/Modules/CMakeCCompilerABI.c -quiet -dumpdir CMakeFiles/cmTC_3d27d.dir/ -dumpbase CMakeCCompilerABI.c.c -dumpbase-ext .c -mtune=generic -march=x86-64 -version -fasynchronous-unwind-tables -fstack-protector-strong -Wformat -Wformat-security -fstack-clash-protection -fcf-protection -o /tmp/cc59XdnB.s]
         ignore line: [GNU C17 (Ubuntu 11.4.0-1ubuntu1~22.04) version 11.4.0 (x86_64-linux-gnu)]
         ignore line: [	compiled by GNU C version 11.4.0  GMP version 6.2.1  MPFR version 4.1.0  MPC version 1.2.1  isl version isl-0.24-GMP]
         ignore line: []
@@ -207,15 +207,15 @@ events:
         ignore line: []
         ignore line: [GGC heuristics: --param ggc-min-expand=100 --param ggc-min-heapsize=131072]
         ignore line: [Compiler executable checksum: 50eaa2331df977b8016186198deb2d18]
-        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_a5300.dir/CMakeCCompilerABI.c.o' '-c' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_a5300.dir/']
-        ignore line: [ as -v --64 -o CMakeFiles/cmTC_a5300.dir/CMakeCCompilerABI.c.o /tmp/ccNjo3tG.s]
+        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_3d27d.dir/CMakeCCompilerABI.c.o' '-c' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_3d27d.dir/']
+        ignore line: [ as -v --64 -o CMakeFiles/cmTC_3d27d.dir/CMakeCCompilerABI.c.o /tmp/cc59XdnB.s]
         ignore line: [GNU assembler version 2.38 (x86_64-linux-gnu) using BFD version (GNU Binutils for Ubuntu) 2.38]
         ignore line: [COMPILER_PATH=/usr/lib/gcc/x86_64-linux-gnu/11/:/usr/lib/gcc/x86_64-linux-gnu/11/:/usr/lib/gcc/x86_64-linux-gnu/:/usr/lib/gcc/x86_64-linux-gnu/11/:/usr/lib/gcc/x86_64-linux-gnu/]
         ignore line: [LIBRARY_PATH=/usr/lib/gcc/x86_64-linux-gnu/11/:/usr/lib/gcc/x86_64-linux-gnu/11/../../../x86_64-linux-gnu/:/usr/lib/gcc/x86_64-linux-gnu/11/../../../../lib/:/lib/x86_64-linux-gnu/:/lib/../lib/:/usr/lib/x86_64-linux-gnu/:/usr/lib/../lib/:/usr/lib/gcc/x86_64-linux-gnu/11/../../../:/lib/:/usr/lib/]
-        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_a5300.dir/CMakeCCompilerABI.c.o' '-c' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_a5300.dir/CMakeCCompilerABI.c.']
-        ignore line: [Linking C executable cmTC_a5300]
-        ignore line: [/usr/local/bin/cmake -E cmake_link_script CMakeFiles/cmTC_a5300.dir/link.txt --verbose=1]
-        ignore line: [/usr/bin/cc  -v -Wl -v CMakeFiles/cmTC_a5300.dir/CMakeCCompilerABI.c.o -o cmTC_a5300]
+        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_3d27d.dir/CMakeCCompilerABI.c.o' '-c' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_3d27d.dir/CMakeCCompilerABI.c.']
+        ignore line: [Linking C executable cmTC_3d27d]
+        ignore line: [/usr/local/bin/cmake -E cmake_link_script CMakeFiles/cmTC_3d27d.dir/link.txt --verbose=1]
+        ignore line: [/usr/bin/cc  -v -Wl -v CMakeFiles/cmTC_3d27d.dir/CMakeCCompilerABI.c.o -o cmTC_3d27d]
         ignore line: [Using built-in specs.]
         ignore line: [COLLECT_GCC=/usr/bin/cc]
         ignore line: [COLLECT_LTO_WRAPPER=/usr/lib/gcc/x86_64-linux-gnu/11/lto-wrapper]
@@ -228,13 +228,13 @@ events:
         ignore line: [gcc version 11.4.0 (Ubuntu 11.4.0-1ubuntu1~22.04) ]
         ignore line: [COMPILER_PATH=/usr/lib/gcc/x86_64-linux-gnu/11/:/usr/lib/gcc/x86_64-linux-gnu/11/:/usr/lib/gcc/x86_64-linux-gnu/:/usr/lib/gcc/x86_64-linux-gnu/11/:/usr/lib/gcc/x86_64-linux-gnu/]
         ignore line: [LIBRARY_PATH=/usr/lib/gcc/x86_64-linux-gnu/11/:/usr/lib/gcc/x86_64-linux-gnu/11/../../../x86_64-linux-gnu/:/usr/lib/gcc/x86_64-linux-gnu/11/../../../../lib/:/lib/x86_64-linux-gnu/:/lib/../lib/:/usr/lib/x86_64-linux-gnu/:/usr/lib/../lib/:/usr/lib/gcc/x86_64-linux-gnu/11/../../../:/lib/:/usr/lib/]
-        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'cmTC_a5300' '-mtune=generic' '-march=x86-64' '-dumpdir' 'cmTC_a5300.']
-        link line: [ /usr/lib/gcc/x86_64-linux-gnu/11/collect2 -plugin /usr/lib/gcc/x86_64-linux-gnu/11/liblto_plugin.so -plugin-opt=/usr/lib/gcc/x86_64-linux-gnu/11/lto-wrapper -plugin-opt=-fresolution=/tmp/ccMTuVhZ.res -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lgcc_s --build-id --eh-frame-hdr -m elf_x86_64 --hash-style=gnu --as-needed -dynamic-linker /lib64/ld-linux-x86-64.so.2 -pie -z now -z relro -o cmTC_a5300 /usr/lib/gcc/x86_64-linux-gnu/11/../../../x86_64-linux-gnu/Scrt1.o /usr/lib/gcc/x86_64-linux-gnu/11/../../../x86_64-linux-gnu/crti.o /usr/lib/gcc/x86_64-linux-gnu/11/crtbeginS.o -L/usr/lib/gcc/x86_64-linux-gnu/11 -L/usr/lib/gcc/x86_64-linux-gnu/11/../../../x86_64-linux-gnu -L/usr/lib/gcc/x86_64-linux-gnu/11/../../../../lib -L/lib/x86_64-linux-gnu -L/lib/../lib -L/usr/lib/x86_64-linux-gnu -L/usr/lib/../lib -L/usr/lib/gcc/x86_64-linux-gnu/11/../../.. -v CMakeFiles/cmTC_a5300.dir/CMakeCCompilerABI.c.o -lgcc --push-state --as-needed -lgcc_s --pop-state -lc -lgcc --push-state --as-needed -lgcc_s --pop-state /usr/lib/gcc/x86_64-linux-gnu/11/crtendS.o /usr/lib/gcc/x86_64-linux-gnu/11/../../../x86_64-linux-gnu/crtn.o]
+        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'cmTC_3d27d' '-mtune=generic' '-march=x86-64' '-dumpdir' 'cmTC_3d27d.']
+        link line: [ /usr/lib/gcc/x86_64-linux-gnu/11/collect2 -plugin /usr/lib/gcc/x86_64-linux-gnu/11/liblto_plugin.so -plugin-opt=/usr/lib/gcc/x86_64-linux-gnu/11/lto-wrapper -plugin-opt=-fresolution=/tmp/ccrQsvX2.res -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lgcc_s --build-id --eh-frame-hdr -m elf_x86_64 --hash-style=gnu --as-needed -dynamic-linker /lib64/ld-linux-x86-64.so.2 -pie -z now -z relro -o cmTC_3d27d /usr/lib/gcc/x86_64-linux-gnu/11/../../../x86_64-linux-gnu/Scrt1.o /usr/lib/gcc/x86_64-linux-gnu/11/../../../x86_64-linux-gnu/crti.o /usr/lib/gcc/x86_64-linux-gnu/11/crtbeginS.o -L/usr/lib/gcc/x86_64-linux-gnu/11 -L/usr/lib/gcc/x86_64-linux-gnu/11/../../../x86_64-linux-gnu -L/usr/lib/gcc/x86_64-linux-gnu/11/../../../../lib -L/lib/x86_64-linux-gnu -L/lib/../lib -L/usr/lib/x86_64-linux-gnu -L/usr/lib/../lib -L/usr/lib/gcc/x86_64-linux-gnu/11/../../.. -v CMakeFiles/cmTC_3d27d.dir/CMakeCCompilerABI.c.o -lgcc --push-state --as-needed -lgcc_s --pop-state -lc -lgcc --push-state --as-needed -lgcc_s --pop-state /usr/lib/gcc/x86_64-linux-gnu/11/crtendS.o /usr/lib/gcc/x86_64-linux-gnu/11/../../../x86_64-linux-gnu/crtn.o]
           arg [/usr/lib/gcc/x86_64-linux-gnu/11/collect2] ==> ignore
           arg [-plugin] ==> ignore
           arg [/usr/lib/gcc/x86_64-linux-gnu/11/liblto_plugin.so] ==> ignore
           arg [-plugin-opt=/usr/lib/gcc/x86_64-linux-gnu/11/lto-wrapper] ==> ignore
-          arg [-plugin-opt=-fresolution=/tmp/ccMTuVhZ.res] ==> ignore
+          arg [-plugin-opt=-fresolution=/tmp/ccrQsvX2.res] ==> ignore
           arg [-plugin-opt=-pass-through=-lgcc] ==> ignore
           arg [-plugin-opt=-pass-through=-lgcc_s] ==> ignore
           arg [-plugin-opt=-pass-through=-lc] ==> ignore
@@ -252,7 +252,7 @@ events:
           arg [-znow] ==> ignore
           arg [-zrelro] ==> ignore
           arg [-o] ==> ignore
-          arg [cmTC_a5300] ==> ignore
+          arg [cmTC_3d27d] ==> ignore
           arg [/usr/lib/gcc/x86_64-linux-gnu/11/../../../x86_64-linux-gnu/Scrt1.o] ==> obj [/usr/lib/gcc/x86_64-linux-gnu/11/../../../x86_64-linux-gnu/Scrt1.o]
           arg [/usr/lib/gcc/x86_64-linux-gnu/11/../../../x86_64-linux-gnu/crti.o] ==> obj [/usr/lib/gcc/x86_64-linux-gnu/11/../../../x86_64-linux-gnu/crti.o]
           arg [/usr/lib/gcc/x86_64-linux-gnu/11/crtbeginS.o] ==> obj [/usr/lib/gcc/x86_64-linux-gnu/11/crtbeginS.o]
@@ -265,7 +265,7 @@ events:
           arg [-L/usr/lib/../lib] ==> dir [/usr/lib/../lib]
           arg [-L/usr/lib/gcc/x86_64-linux-gnu/11/../../..] ==> dir [/usr/lib/gcc/x86_64-linux-gnu/11/../../..]
           arg [-v] ==> ignore
-          arg [CMakeFiles/cmTC_a5300.dir/CMakeCCompilerABI.c.o] ==> ignore
+          arg [CMakeFiles/cmTC_3d27d.dir/CMakeCCompilerABI.c.o] ==> ignore
           arg [-lgcc] ==> lib [gcc]
           arg [--push-state] ==> ignore
           arg [--as-needed] ==> ignore
@@ -280,7 +280,7 @@ events:
           arg [/usr/lib/gcc/x86_64-linux-gnu/11/crtendS.o] ==> obj [/usr/lib/gcc/x86_64-linux-gnu/11/crtendS.o]
           arg [/usr/lib/gcc/x86_64-linux-gnu/11/../../../x86_64-linux-gnu/crtn.o] ==> obj [/usr/lib/gcc/x86_64-linux-gnu/11/../../../x86_64-linux-gnu/crtn.o]
         ignore line: [collect2 version 11.4.0]
-        ignore line: [/usr/bin/ld -plugin /usr/lib/gcc/x86_64-linux-gnu/11/liblto_plugin.so -plugin-opt=/usr/lib/gcc/x86_64-linux-gnu/11/lto-wrapper -plugin-opt=-fresolution=/tmp/ccMTuVhZ.res -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lgcc_s --build-id --eh-frame-hdr -m elf_x86_64 --hash-style=gnu --as-needed -dynamic-linker /lib64/ld-linux-x86-64.so.2 -pie -z now -z relro -o cmTC_a5300 /usr/lib/gcc/x86_64-linux-gnu/11/../../../x86_64-linux-gnu/Scrt1.o /usr/lib/gcc/x86_64-linux-gnu/11/../../../x86_64-linux-gnu/crti.o /usr/lib/gcc/x86_64-linux-gnu/11/crtbeginS.o -L/usr/lib/gcc/x86_64-linux-gnu/11 -L/usr/lib/gcc/x86_64-linux-gnu/11/../../../x86_64-linux-gnu -L/usr/lib/gcc/x86_64-linux-gnu/11/../../../../lib -L/lib/x86_64-linux-gnu -L/lib/../lib -L/usr/lib/x86_64-linux-gnu -L/usr/lib/../lib -L/usr/lib/gcc/x86_64-linux-gnu/11/../../.. -v CMakeFiles/cmTC_a5300.dir/CMakeCCompilerABI.c.o -lgcc --push-state --as-needed -lgcc_s --pop-state -lc -lgcc --push-state --as-needed -lgcc_s --pop-state /usr/lib/gcc/x86_64-linux-gnu/11/crtendS.o /usr/lib/gcc/x86_64-linux-gnu/11/../../../x86_64-linux-gnu/crtn.o]
+        ignore line: [/usr/bin/ld -plugin /usr/lib/gcc/x86_64-linux-gnu/11/liblto_plugin.so -plugin-opt=/usr/lib/gcc/x86_64-linux-gnu/11/lto-wrapper -plugin-opt=-fresolution=/tmp/ccrQsvX2.res -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lgcc_s --build-id --eh-frame-hdr -m elf_x86_64 --hash-style=gnu --as-needed -dynamic-linker /lib64/ld-linux-x86-64.so.2 -pie -z now -z relro -o cmTC_3d27d /usr/lib/gcc/x86_64-linux-gnu/11/../../../x86_64-linux-gnu/Scrt1.o /usr/lib/gcc/x86_64-linux-gnu/11/../../../x86_64-linux-gnu/crti.o /usr/lib/gcc/x86_64-linux-gnu/11/crtbeginS.o -L/usr/lib/gcc/x86_64-linux-gnu/11 -L/usr/lib/gcc/x86_64-linux-gnu/11/../../../x86_64-linux-gnu -L/usr/lib/gcc/x86_64-linux-gnu/11/../../../../lib -L/lib/x86_64-linux-gnu -L/lib/../lib -L/usr/lib/x86_64-linux-gnu -L/usr/lib/../lib -L/usr/lib/gcc/x86_64-linux-gnu/11/../../.. -v CMakeFiles/cmTC_3d27d.dir/CMakeCCompilerABI.c.o -lgcc --push-state --as-needed -lgcc_s --pop-state -lc -lgcc --push-state --as-needed -lgcc_s --pop-state /usr/lib/gcc/x86_64-linux-gnu/11/crtendS.o /usr/lib/gcc/x86_64-linux-gnu/11/../../../x86_64-linux-gnu/crtn.o]
         linker tool for 'C': /usr/bin/ld
         collapse obj [/usr/lib/gcc/x86_64-linux-gnu/11/../../../x86_64-linux-gnu/Scrt1.o] ==> [/usr/lib/x86_64-linux-gnu/Scrt1.o]
         collapse obj [/usr/lib/gcc/x86_64-linux-gnu/11/../../../x86_64-linux-gnu/crti.o] ==> [/usr/lib/x86_64-linux-gnu/crti.o]
@@ -318,8 +318,8 @@ events:
     checks:
       - "Detecting CXX compiler ABI info"
     directories:
-      source: "/home/pgd/Workspace/rmos-odom/ws_livox/build/livox_ros_driver2/CMakeFiles/CMakeScratch/TryCompile-qI6Kpb"
-      binary: "/home/pgd/Workspace/rmos-odom/ws_livox/build/livox_ros_driver2/CMakeFiles/CMakeScratch/TryCompile-qI6Kpb"
+      source: "/home/pgd/Workspace/rmos-odom/ws_livox/build/livox_ros_driver2/CMakeFiles/CMakeScratch/TryCompile-Mk2drv"
+      binary: "/home/pgd/Workspace/rmos-odom/ws_livox/build/livox_ros_driver2/CMakeFiles/CMakeScratch/TryCompile-Mk2drv"
     cmakeVariables:
       CMAKE_CXX_FLAGS: ""
       CMAKE_CXX_FLAGS_DEBUG: "-g"
@@ -329,13 +329,13 @@ events:
       variable: "CMAKE_CXX_ABI_COMPILED"
       cached: true
       stdout: |
-        Change Dir: '/home/pgd/Workspace/rmos-odom/ws_livox/build/livox_ros_driver2/CMakeFiles/CMakeScratch/TryCompile-qI6Kpb'
+        Change Dir: '/home/pgd/Workspace/rmos-odom/ws_livox/build/livox_ros_driver2/CMakeFiles/CMakeScratch/TryCompile-Mk2drv'
         
-        Run Build Command(s): /usr/local/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_b8fc7/fast
-        /usr/bin/gmake  -f CMakeFiles/cmTC_b8fc7.dir/build.make CMakeFiles/cmTC_b8fc7.dir/build
-        gmake[1]: Entering directory '/home/pgd/Workspace/rmos-odom/ws_livox/build/livox_ros_driver2/CMakeFiles/CMakeScratch/TryCompile-qI6Kpb'
-        Building CXX object CMakeFiles/cmTC_b8fc7.dir/CMakeCXXCompilerABI.cpp.o
-        /usr/bin/c++   -v -o CMakeFiles/cmTC_b8fc7.dir/CMakeCXXCompilerABI.cpp.o -c /usr/local/share/cmake-3.30/Modules/CMakeCXXCompilerABI.cpp
+        Run Build Command(s): /usr/local/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_08887/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_08887.dir/build.make CMakeFiles/cmTC_08887.dir/build
+        gmake[1]: Entering directory '/home/pgd/Workspace/rmos-odom/ws_livox/build/livox_ros_driver2/CMakeFiles/CMakeScratch/TryCompile-Mk2drv'
+        Building CXX object CMakeFiles/cmTC_08887.dir/CMakeCXXCompilerABI.cpp.o
+        /usr/bin/c++   -v -o CMakeFiles/cmTC_08887.dir/CMakeCXXCompilerABI.cpp.o -c /usr/local/share/cmake-3.30/Modules/CMakeCXXCompilerABI.cpp
         Using built-in specs.
         COLLECT_GCC=/usr/bin/c++
         OFFLOAD_TARGET_NAMES=nvptx-none:amdgcn-amdhsa
@@ -345,8 +345,8 @@ events:
         Thread model: posix
         Supported LTO compression algorithms: zlib zstd
         gcc version 11.4.0 (Ubuntu 11.4.0-1ubuntu1~22.04) 
-        COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_b8fc7.dir/CMakeCXXCompilerABI.cpp.o' '-c' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_b8fc7.dir/'
-         /usr/lib/gcc/x86_64-linux-gnu/11/cc1plus -quiet -v -imultiarch x86_64-linux-gnu -D_GNU_SOURCE /usr/local/share/cmake-3.30/Modules/CMakeCXXCompilerABI.cpp -quiet -dumpdir CMakeFiles/cmTC_b8fc7.dir/ -dumpbase CMakeCXXCompilerABI.cpp.cpp -dumpbase-ext .cpp -mtune=generic -march=x86-64 -version -fasynchronous-unwind-tables -fstack-protector-strong -Wformat -Wformat-security -fstack-clash-protection -fcf-protection -o /tmp/cc2xVVz8.s
+        COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_08887.dir/CMakeCXXCompilerABI.cpp.o' '-c' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_08887.dir/'
+         /usr/lib/gcc/x86_64-linux-gnu/11/cc1plus -quiet -v -imultiarch x86_64-linux-gnu -D_GNU_SOURCE /usr/local/share/cmake-3.30/Modules/CMakeCXXCompilerABI.cpp -quiet -dumpdir CMakeFiles/cmTC_08887.dir/ -dumpbase CMakeCXXCompilerABI.cpp.cpp -dumpbase-ext .cpp -mtune=generic -march=x86-64 -version -fasynchronous-unwind-tables -fstack-protector-strong -Wformat -Wformat-security -fstack-clash-protection -fcf-protection -o /tmp/ccL2nffy.s
         GNU C++17 (Ubuntu 11.4.0-1ubuntu1~22.04) version 11.4.0 (x86_64-linux-gnu)
         	compiled by GNU C version 11.4.0, GMP version 6.2.1, MPFR version 4.1.0, MPC version 1.2.1, isl version isl-0.24-GMP
         
@@ -370,15 +370,15 @@ events:
         
         GGC heuristics: --param ggc-min-expand=100 --param ggc-min-heapsize=131072
         Compiler executable checksum: d591828bb4d392ae8b7b160e5bb0b95f
-        COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_b8fc7.dir/CMakeCXXCompilerABI.cpp.o' '-c' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_b8fc7.dir/'
-         as -v --64 -o CMakeFiles/cmTC_b8fc7.dir/CMakeCXXCompilerABI.cpp.o /tmp/cc2xVVz8.s
+        COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_08887.dir/CMakeCXXCompilerABI.cpp.o' '-c' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_08887.dir/'
+         as -v --64 -o CMakeFiles/cmTC_08887.dir/CMakeCXXCompilerABI.cpp.o /tmp/ccL2nffy.s
         GNU assembler version 2.38 (x86_64-linux-gnu) using BFD version (GNU Binutils for Ubuntu) 2.38
         COMPILER_PATH=/usr/lib/gcc/x86_64-linux-gnu/11/:/usr/lib/gcc/x86_64-linux-gnu/11/:/usr/lib/gcc/x86_64-linux-gnu/:/usr/lib/gcc/x86_64-linux-gnu/11/:/usr/lib/gcc/x86_64-linux-gnu/
         LIBRARY_PATH=/usr/lib/gcc/x86_64-linux-gnu/11/:/usr/lib/gcc/x86_64-linux-gnu/11/../../../x86_64-linux-gnu/:/usr/lib/gcc/x86_64-linux-gnu/11/../../../../lib/:/lib/x86_64-linux-gnu/:/lib/../lib/:/usr/lib/x86_64-linux-gnu/:/usr/lib/../lib/:/usr/lib/gcc/x86_64-linux-gnu/11/../../../:/lib/:/usr/lib/
-        COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_b8fc7.dir/CMakeCXXCompilerABI.cpp.o' '-c' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_b8fc7.dir/CMakeCXXCompilerABI.cpp.'
-        Linking CXX executable cmTC_b8fc7
-        /usr/local/bin/cmake -E cmake_link_script CMakeFiles/cmTC_b8fc7.dir/link.txt --verbose=1
-        /usr/bin/c++  -v -Wl,-v CMakeFiles/cmTC_b8fc7.dir/CMakeCXXCompilerABI.cpp.o -o cmTC_b8fc7
+        COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_08887.dir/CMakeCXXCompilerABI.cpp.o' '-c' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_08887.dir/CMakeCXXCompilerABI.cpp.'
+        Linking CXX executable cmTC_08887
+        /usr/local/bin/cmake -E cmake_link_script CMakeFiles/cmTC_08887.dir/link.txt --verbose=1
+        /usr/bin/c++  -v -Wl,-v CMakeFiles/cmTC_08887.dir/CMakeCXXCompilerABI.cpp.o -o cmTC_08887
         Using built-in specs.
         COLLECT_GCC=/usr/bin/c++
         COLLECT_LTO_WRAPPER=/usr/lib/gcc/x86_64-linux-gnu/11/lto-wrapper
@@ -391,13 +391,13 @@ events:
         gcc version 11.4.0 (Ubuntu 11.4.0-1ubuntu1~22.04) 
         COMPILER_PATH=/usr/lib/gcc/x86_64-linux-gnu/11/:/usr/lib/gcc/x86_64-linux-gnu/11/:/usr/lib/gcc/x86_64-linux-gnu/:/usr/lib/gcc/x86_64-linux-gnu/11/:/usr/lib/gcc/x86_64-linux-gnu/
         LIBRARY_PATH=/usr/lib/gcc/x86_64-linux-gnu/11/:/usr/lib/gcc/x86_64-linux-gnu/11/../../../x86_64-linux-gnu/:/usr/lib/gcc/x86_64-linux-gnu/11/../../../../lib/:/lib/x86_64-linux-gnu/:/lib/../lib/:/usr/lib/x86_64-linux-gnu/:/usr/lib/../lib/:/usr/lib/gcc/x86_64-linux-gnu/11/../../../:/lib/:/usr/lib/
-        COLLECT_GCC_OPTIONS='-v' '-o' 'cmTC_b8fc7' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'cmTC_b8fc7.'
-         /usr/lib/gcc/x86_64-linux-gnu/11/collect2 -plugin /usr/lib/gcc/x86_64-linux-gnu/11/liblto_plugin.so -plugin-opt=/usr/lib/gcc/x86_64-linux-gnu/11/lto-wrapper -plugin-opt=-fresolution=/tmp/cckYwhGF.res -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc --build-id --eh-frame-hdr -m elf_x86_64 --hash-style=gnu --as-needed -dynamic-linker /lib64/ld-linux-x86-64.so.2 -pie -z now -z relro -o cmTC_b8fc7 /usr/lib/gcc/x86_64-linux-gnu/11/../../../x86_64-linux-gnu/Scrt1.o /usr/lib/gcc/x86_64-linux-gnu/11/../../../x86_64-linux-gnu/crti.o /usr/lib/gcc/x86_64-linux-gnu/11/crtbeginS.o -L/usr/lib/gcc/x86_64-linux-gnu/11 -L/usr/lib/gcc/x86_64-linux-gnu/11/../../../x86_64-linux-gnu -L/usr/lib/gcc/x86_64-linux-gnu/11/../../../../lib -L/lib/x86_64-linux-gnu -L/lib/../lib -L/usr/lib/x86_64-linux-gnu -L/usr/lib/../lib -L/usr/lib/gcc/x86_64-linux-gnu/11/../../.. -v CMakeFiles/cmTC_b8fc7.dir/CMakeCXXCompilerABI.cpp.o -lstdc++ -lm -lgcc_s -lgcc -lc -lgcc_s -lgcc /usr/lib/gcc/x86_64-linux-gnu/11/crtendS.o /usr/lib/gcc/x86_64-linux-gnu/11/../../../x86_64-linux-gnu/crtn.o
+        COLLECT_GCC_OPTIONS='-v' '-o' 'cmTC_08887' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'cmTC_08887.'
+         /usr/lib/gcc/x86_64-linux-gnu/11/collect2 -plugin /usr/lib/gcc/x86_64-linux-gnu/11/liblto_plugin.so -plugin-opt=/usr/lib/gcc/x86_64-linux-gnu/11/lto-wrapper -plugin-opt=-fresolution=/tmp/ccYKnHIJ.res -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc --build-id --eh-frame-hdr -m elf_x86_64 --hash-style=gnu --as-needed -dynamic-linker /lib64/ld-linux-x86-64.so.2 -pie -z now -z relro -o cmTC_08887 /usr/lib/gcc/x86_64-linux-gnu/11/../../../x86_64-linux-gnu/Scrt1.o /usr/lib/gcc/x86_64-linux-gnu/11/../../../x86_64-linux-gnu/crti.o /usr/lib/gcc/x86_64-linux-gnu/11/crtbeginS.o -L/usr/lib/gcc/x86_64-linux-gnu/11 -L/usr/lib/gcc/x86_64-linux-gnu/11/../../../x86_64-linux-gnu -L/usr/lib/gcc/x86_64-linux-gnu/11/../../../../lib -L/lib/x86_64-linux-gnu -L/lib/../lib -L/usr/lib/x86_64-linux-gnu -L/usr/lib/../lib -L/usr/lib/gcc/x86_64-linux-gnu/11/../../.. -v CMakeFiles/cmTC_08887.dir/CMakeCXXCompilerABI.cpp.o -lstdc++ -lm -lgcc_s -lgcc -lc -lgcc_s -lgcc /usr/lib/gcc/x86_64-linux-gnu/11/crtendS.o /usr/lib/gcc/x86_64-linux-gnu/11/../../../x86_64-linux-gnu/crtn.o
         collect2 version 11.4.0
-        /usr/bin/ld -plugin /usr/lib/gcc/x86_64-linux-gnu/11/liblto_plugin.so -plugin-opt=/usr/lib/gcc/x86_64-linux-gnu/11/lto-wrapper -plugin-opt=-fresolution=/tmp/cckYwhGF.res -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc --build-id --eh-frame-hdr -m elf_x86_64 --hash-style=gnu --as-needed -dynamic-linker /lib64/ld-linux-x86-64.so.2 -pie -z now -z relro -o cmTC_b8fc7 /usr/lib/gcc/x86_64-linux-gnu/11/../../../x86_64-linux-gnu/Scrt1.o /usr/lib/gcc/x86_64-linux-gnu/11/../../../x86_64-linux-gnu/crti.o /usr/lib/gcc/x86_64-linux-gnu/11/crtbeginS.o -L/usr/lib/gcc/x86_64-linux-gnu/11 -L/usr/lib/gcc/x86_64-linux-gnu/11/../../../x86_64-linux-gnu -L/usr/lib/gcc/x86_64-linux-gnu/11/../../../../lib -L/lib/x86_64-linux-gnu -L/lib/../lib -L/usr/lib/x86_64-linux-gnu -L/usr/lib/../lib -L/usr/lib/gcc/x86_64-linux-gnu/11/../../.. -v CMakeFiles/cmTC_b8fc7.dir/CMakeCXXCompilerABI.cpp.o -lstdc++ -lm -lgcc_s -lgcc -lc -lgcc_s -lgcc /usr/lib/gcc/x86_64-linux-gnu/11/crtendS.o /usr/lib/gcc/x86_64-linux-gnu/11/../../../x86_64-linux-gnu/crtn.o
+        /usr/bin/ld -plugin /usr/lib/gcc/x86_64-linux-gnu/11/liblto_plugin.so -plugin-opt=/usr/lib/gcc/x86_64-linux-gnu/11/lto-wrapper -plugin-opt=-fresolution=/tmp/ccYKnHIJ.res -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc --build-id --eh-frame-hdr -m elf_x86_64 --hash-style=gnu --as-needed -dynamic-linker /lib64/ld-linux-x86-64.so.2 -pie -z now -z relro -o cmTC_08887 /usr/lib/gcc/x86_64-linux-gnu/11/../../../x86_64-linux-gnu/Scrt1.o /usr/lib/gcc/x86_64-linux-gnu/11/../../../x86_64-linux-gnu/crti.o /usr/lib/gcc/x86_64-linux-gnu/11/crtbeginS.o -L/usr/lib/gcc/x86_64-linux-gnu/11 -L/usr/lib/gcc/x86_64-linux-gnu/11/../../../x86_64-linux-gnu -L/usr/lib/gcc/x86_64-linux-gnu/11/../../../../lib -L/lib/x86_64-linux-gnu -L/lib/../lib -L/usr/lib/x86_64-linux-gnu -L/usr/lib/../lib -L/usr/lib/gcc/x86_64-linux-gnu/11/../../.. -v CMakeFiles/cmTC_08887.dir/CMakeCXXCompilerABI.cpp.o -lstdc++ -lm -lgcc_s -lgcc -lc -lgcc_s -lgcc /usr/lib/gcc/x86_64-linux-gnu/11/crtendS.o /usr/lib/gcc/x86_64-linux-gnu/11/../../../x86_64-linux-gnu/crtn.o
         GNU ld (GNU Binutils for Ubuntu) 2.38
-        COLLECT_GCC_OPTIONS='-v' '-o' 'cmTC_b8fc7' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'cmTC_b8fc7.'
-        gmake[1]: Leaving directory '/home/pgd/Workspace/rmos-odom/ws_livox/build/livox_ros_driver2/CMakeFiles/CMakeScratch/TryCompile-qI6Kpb'
+        COLLECT_GCC_OPTIONS='-v' '-o' 'cmTC_08887' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'cmTC_08887.'
+        gmake[1]: Leaving directory '/home/pgd/Workspace/rmos-odom/ws_livox/build/livox_ros_driver2/CMakeFiles/CMakeScratch/TryCompile-Mk2drv'
         
       exitCode: 0
   -
@@ -438,13 +438,13 @@ events:
       Parsed CXX implicit link information:
         link line regex: [^( *|.*[/\\])(ld[0-9]*(\\.[a-z]+)?|CMAKE_LINK_STARTFILE-NOTFOUND|([^/\\]+-)?ld|collect2)[^/\\]*( |$)]
         linker tool regex: [^[ 	]*(->|")?[ 	]*(([^"]*[/\\])?(ld[0-9]*(\\.[a-z]+)?))("|,| |$)]
-        ignore line: [Change Dir: '/home/pgd/Workspace/rmos-odom/ws_livox/build/livox_ros_driver2/CMakeFiles/CMakeScratch/TryCompile-qI6Kpb']
+        ignore line: [Change Dir: '/home/pgd/Workspace/rmos-odom/ws_livox/build/livox_ros_driver2/CMakeFiles/CMakeScratch/TryCompile-Mk2drv']
         ignore line: []
-        ignore line: [Run Build Command(s): /usr/local/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_b8fc7/fast]
-        ignore line: [/usr/bin/gmake  -f CMakeFiles/cmTC_b8fc7.dir/build.make CMakeFiles/cmTC_b8fc7.dir/build]
-        ignore line: [gmake[1]: Entering directory '/home/pgd/Workspace/rmos-odom/ws_livox/build/livox_ros_driver2/CMakeFiles/CMakeScratch/TryCompile-qI6Kpb']
-        ignore line: [Building CXX object CMakeFiles/cmTC_b8fc7.dir/CMakeCXXCompilerABI.cpp.o]
-        ignore line: [/usr/bin/c++   -v -o CMakeFiles/cmTC_b8fc7.dir/CMakeCXXCompilerABI.cpp.o -c /usr/local/share/cmake-3.30/Modules/CMakeCXXCompilerABI.cpp]
+        ignore line: [Run Build Command(s): /usr/local/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_08887/fast]
+        ignore line: [/usr/bin/gmake  -f CMakeFiles/cmTC_08887.dir/build.make CMakeFiles/cmTC_08887.dir/build]
+        ignore line: [gmake[1]: Entering directory '/home/pgd/Workspace/rmos-odom/ws_livox/build/livox_ros_driver2/CMakeFiles/CMakeScratch/TryCompile-Mk2drv']
+        ignore line: [Building CXX object CMakeFiles/cmTC_08887.dir/CMakeCXXCompilerABI.cpp.o]
+        ignore line: [/usr/bin/c++   -v -o CMakeFiles/cmTC_08887.dir/CMakeCXXCompilerABI.cpp.o -c /usr/local/share/cmake-3.30/Modules/CMakeCXXCompilerABI.cpp]
         ignore line: [Using built-in specs.]
         ignore line: [COLLECT_GCC=/usr/bin/c++]
         ignore line: [OFFLOAD_TARGET_NAMES=nvptx-none:amdgcn-amdhsa]
@@ -454,8 +454,8 @@ events:
         ignore line: [Thread model: posix]
         ignore line: [Supported LTO compression algorithms: zlib zstd]
         ignore line: [gcc version 11.4.0 (Ubuntu 11.4.0-1ubuntu1~22.04) ]
-        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_b8fc7.dir/CMakeCXXCompilerABI.cpp.o' '-c' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_b8fc7.dir/']
-        ignore line: [ /usr/lib/gcc/x86_64-linux-gnu/11/cc1plus -quiet -v -imultiarch x86_64-linux-gnu -D_GNU_SOURCE /usr/local/share/cmake-3.30/Modules/CMakeCXXCompilerABI.cpp -quiet -dumpdir CMakeFiles/cmTC_b8fc7.dir/ -dumpbase CMakeCXXCompilerABI.cpp.cpp -dumpbase-ext .cpp -mtune=generic -march=x86-64 -version -fasynchronous-unwind-tables -fstack-protector-strong -Wformat -Wformat-security -fstack-clash-protection -fcf-protection -o /tmp/cc2xVVz8.s]
+        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_08887.dir/CMakeCXXCompilerABI.cpp.o' '-c' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_08887.dir/']
+        ignore line: [ /usr/lib/gcc/x86_64-linux-gnu/11/cc1plus -quiet -v -imultiarch x86_64-linux-gnu -D_GNU_SOURCE /usr/local/share/cmake-3.30/Modules/CMakeCXXCompilerABI.cpp -quiet -dumpdir CMakeFiles/cmTC_08887.dir/ -dumpbase CMakeCXXCompilerABI.cpp.cpp -dumpbase-ext .cpp -mtune=generic -march=x86-64 -version -fasynchronous-unwind-tables -fstack-protector-strong -Wformat -Wformat-security -fstack-clash-protection -fcf-protection -o /tmp/ccL2nffy.s]
         ignore line: [GNU C++17 (Ubuntu 11.4.0-1ubuntu1~22.04) version 11.4.0 (x86_64-linux-gnu)]
         ignore line: [	compiled by GNU C version 11.4.0  GMP version 6.2.1  MPFR version 4.1.0  MPC version 1.2.1  isl version isl-0.24-GMP]
         ignore line: []
@@ -479,15 +479,15 @@ events:
         ignore line: []
         ignore line: [GGC heuristics: --param ggc-min-expand=100 --param ggc-min-heapsize=131072]
         ignore line: [Compiler executable checksum: d591828bb4d392ae8b7b160e5bb0b95f]
-        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_b8fc7.dir/CMakeCXXCompilerABI.cpp.o' '-c' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_b8fc7.dir/']
-        ignore line: [ as -v --64 -o CMakeFiles/cmTC_b8fc7.dir/CMakeCXXCompilerABI.cpp.o /tmp/cc2xVVz8.s]
+        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_08887.dir/CMakeCXXCompilerABI.cpp.o' '-c' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_08887.dir/']
+        ignore line: [ as -v --64 -o CMakeFiles/cmTC_08887.dir/CMakeCXXCompilerABI.cpp.o /tmp/ccL2nffy.s]
         ignore line: [GNU assembler version 2.38 (x86_64-linux-gnu) using BFD version (GNU Binutils for Ubuntu) 2.38]
         ignore line: [COMPILER_PATH=/usr/lib/gcc/x86_64-linux-gnu/11/:/usr/lib/gcc/x86_64-linux-gnu/11/:/usr/lib/gcc/x86_64-linux-gnu/:/usr/lib/gcc/x86_64-linux-gnu/11/:/usr/lib/gcc/x86_64-linux-gnu/]
         ignore line: [LIBRARY_PATH=/usr/lib/gcc/x86_64-linux-gnu/11/:/usr/lib/gcc/x86_64-linux-gnu/11/../../../x86_64-linux-gnu/:/usr/lib/gcc/x86_64-linux-gnu/11/../../../../lib/:/lib/x86_64-linux-gnu/:/lib/../lib/:/usr/lib/x86_64-linux-gnu/:/usr/lib/../lib/:/usr/lib/gcc/x86_64-linux-gnu/11/../../../:/lib/:/usr/lib/]
-        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_b8fc7.dir/CMakeCXXCompilerABI.cpp.o' '-c' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_b8fc7.dir/CMakeCXXCompilerABI.cpp.']
-        ignore line: [Linking CXX executable cmTC_b8fc7]
-        ignore line: [/usr/local/bin/cmake -E cmake_link_script CMakeFiles/cmTC_b8fc7.dir/link.txt --verbose=1]
-        ignore line: [/usr/bin/c++  -v -Wl -v CMakeFiles/cmTC_b8fc7.dir/CMakeCXXCompilerABI.cpp.o -o cmTC_b8fc7]
+        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_08887.dir/CMakeCXXCompilerABI.cpp.o' '-c' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_08887.dir/CMakeCXXCompilerABI.cpp.']
+        ignore line: [Linking CXX executable cmTC_08887]
+        ignore line: [/usr/local/bin/cmake -E cmake_link_script CMakeFiles/cmTC_08887.dir/link.txt --verbose=1]
+        ignore line: [/usr/bin/c++  -v -Wl -v CMakeFiles/cmTC_08887.dir/CMakeCXXCompilerABI.cpp.o -o cmTC_08887]
         ignore line: [Using built-in specs.]
         ignore line: [COLLECT_GCC=/usr/bin/c++]
         ignore line: [COLLECT_LTO_WRAPPER=/usr/lib/gcc/x86_64-linux-gnu/11/lto-wrapper]
@@ -500,13 +500,13 @@ events:
         ignore line: [gcc version 11.4.0 (Ubuntu 11.4.0-1ubuntu1~22.04) ]
         ignore line: [COMPILER_PATH=/usr/lib/gcc/x86_64-linux-gnu/11/:/usr/lib/gcc/x86_64-linux-gnu/11/:/usr/lib/gcc/x86_64-linux-gnu/:/usr/lib/gcc/x86_64-linux-gnu/11/:/usr/lib/gcc/x86_64-linux-gnu/]
         ignore line: [LIBRARY_PATH=/usr/lib/gcc/x86_64-linux-gnu/11/:/usr/lib/gcc/x86_64-linux-gnu/11/../../../x86_64-linux-gnu/:/usr/lib/gcc/x86_64-linux-gnu/11/../../../../lib/:/lib/x86_64-linux-gnu/:/lib/../lib/:/usr/lib/x86_64-linux-gnu/:/usr/lib/../lib/:/usr/lib/gcc/x86_64-linux-gnu/11/../../../:/lib/:/usr/lib/]
-        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'cmTC_b8fc7' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'cmTC_b8fc7.']
-        link line: [ /usr/lib/gcc/x86_64-linux-gnu/11/collect2 -plugin /usr/lib/gcc/x86_64-linux-gnu/11/liblto_plugin.so -plugin-opt=/usr/lib/gcc/x86_64-linux-gnu/11/lto-wrapper -plugin-opt=-fresolution=/tmp/cckYwhGF.res -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc --build-id --eh-frame-hdr -m elf_x86_64 --hash-style=gnu --as-needed -dynamic-linker /lib64/ld-linux-x86-64.so.2 -pie -z now -z relro -o cmTC_b8fc7 /usr/lib/gcc/x86_64-linux-gnu/11/../../../x86_64-linux-gnu/Scrt1.o /usr/lib/gcc/x86_64-linux-gnu/11/../../../x86_64-linux-gnu/crti.o /usr/lib/gcc/x86_64-linux-gnu/11/crtbeginS.o -L/usr/lib/gcc/x86_64-linux-gnu/11 -L/usr/lib/gcc/x86_64-linux-gnu/11/../../../x86_64-linux-gnu -L/usr/lib/gcc/x86_64-linux-gnu/11/../../../../lib -L/lib/x86_64-linux-gnu -L/lib/../lib -L/usr/lib/x86_64-linux-gnu -L/usr/lib/../lib -L/usr/lib/gcc/x86_64-linux-gnu/11/../../.. -v CMakeFiles/cmTC_b8fc7.dir/CMakeCXXCompilerABI.cpp.o -lstdc++ -lm -lgcc_s -lgcc -lc -lgcc_s -lgcc /usr/lib/gcc/x86_64-linux-gnu/11/crtendS.o /usr/lib/gcc/x86_64-linux-gnu/11/../../../x86_64-linux-gnu/crtn.o]
+        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'cmTC_08887' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'cmTC_08887.']
+        link line: [ /usr/lib/gcc/x86_64-linux-gnu/11/collect2 -plugin /usr/lib/gcc/x86_64-linux-gnu/11/liblto_plugin.so -plugin-opt=/usr/lib/gcc/x86_64-linux-gnu/11/lto-wrapper -plugin-opt=-fresolution=/tmp/ccYKnHIJ.res -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc --build-id --eh-frame-hdr -m elf_x86_64 --hash-style=gnu --as-needed -dynamic-linker /lib64/ld-linux-x86-64.so.2 -pie -z now -z relro -o cmTC_08887 /usr/lib/gcc/x86_64-linux-gnu/11/../../../x86_64-linux-gnu/Scrt1.o /usr/lib/gcc/x86_64-linux-gnu/11/../../../x86_64-linux-gnu/crti.o /usr/lib/gcc/x86_64-linux-gnu/11/crtbeginS.o -L/usr/lib/gcc/x86_64-linux-gnu/11 -L/usr/lib/gcc/x86_64-linux-gnu/11/../../../x86_64-linux-gnu -L/usr/lib/gcc/x86_64-linux-gnu/11/../../../../lib -L/lib/x86_64-linux-gnu -L/lib/../lib -L/usr/lib/x86_64-linux-gnu -L/usr/lib/../lib -L/usr/lib/gcc/x86_64-linux-gnu/11/../../.. -v CMakeFiles/cmTC_08887.dir/CMakeCXXCompilerABI.cpp.o -lstdc++ -lm -lgcc_s -lgcc -lc -lgcc_s -lgcc /usr/lib/gcc/x86_64-linux-gnu/11/crtendS.o /usr/lib/gcc/x86_64-linux-gnu/11/../../../x86_64-linux-gnu/crtn.o]
           arg [/usr/lib/gcc/x86_64-linux-gnu/11/collect2] ==> ignore
           arg [-plugin] ==> ignore
           arg [/usr/lib/gcc/x86_64-linux-gnu/11/liblto_plugin.so] ==> ignore
           arg [-plugin-opt=/usr/lib/gcc/x86_64-linux-gnu/11/lto-wrapper] ==> ignore
-          arg [-plugin-opt=-fresolution=/tmp/cckYwhGF.res] ==> ignore
+          arg [-plugin-opt=-fresolution=/tmp/ccYKnHIJ.res] ==> ignore
           arg [-plugin-opt=-pass-through=-lgcc_s] ==> ignore
           arg [-plugin-opt=-pass-through=-lgcc] ==> ignore
           arg [-plugin-opt=-pass-through=-lc] ==> ignore
@@ -524,7 +524,7 @@ events:
           arg [-znow] ==> ignore
           arg [-zrelro] ==> ignore
           arg [-o] ==> ignore
-          arg [cmTC_b8fc7] ==> ignore
+          arg [cmTC_08887] ==> ignore
           arg [/usr/lib/gcc/x86_64-linux-gnu/11/../../../x86_64-linux-gnu/Scrt1.o] ==> obj [/usr/lib/gcc/x86_64-linux-gnu/11/../../../x86_64-linux-gnu/Scrt1.o]
           arg [/usr/lib/gcc/x86_64-linux-gnu/11/../../../x86_64-linux-gnu/crti.o] ==> obj [/usr/lib/gcc/x86_64-linux-gnu/11/../../../x86_64-linux-gnu/crti.o]
           arg [/usr/lib/gcc/x86_64-linux-gnu/11/crtbeginS.o] ==> obj [/usr/lib/gcc/x86_64-linux-gnu/11/crtbeginS.o]
@@ -537,7 +537,7 @@ events:
           arg [-L/usr/lib/../lib] ==> dir [/usr/lib/../lib]
           arg [-L/usr/lib/gcc/x86_64-linux-gnu/11/../../..] ==> dir [/usr/lib/gcc/x86_64-linux-gnu/11/../../..]
           arg [-v] ==> ignore
-          arg [CMakeFiles/cmTC_b8fc7.dir/CMakeCXXCompilerABI.cpp.o] ==> ignore
+          arg [CMakeFiles/cmTC_08887.dir/CMakeCXXCompilerABI.cpp.o] ==> ignore
           arg [-lstdc++] ==> lib [stdc++]
           arg [-lm] ==> lib [m]
           arg [-lgcc_s] ==> lib [gcc_s]
@@ -548,7 +548,7 @@ events:
           arg [/usr/lib/gcc/x86_64-linux-gnu/11/crtendS.o] ==> obj [/usr/lib/gcc/x86_64-linux-gnu/11/crtendS.o]
           arg [/usr/lib/gcc/x86_64-linux-gnu/11/../../../x86_64-linux-gnu/crtn.o] ==> obj [/usr/lib/gcc/x86_64-linux-gnu/11/../../../x86_64-linux-gnu/crtn.o]
         ignore line: [collect2 version 11.4.0]
-        ignore line: [/usr/bin/ld -plugin /usr/lib/gcc/x86_64-linux-gnu/11/liblto_plugin.so -plugin-opt=/usr/lib/gcc/x86_64-linux-gnu/11/lto-wrapper -plugin-opt=-fresolution=/tmp/cckYwhGF.res -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc --build-id --eh-frame-hdr -m elf_x86_64 --hash-style=gnu --as-needed -dynamic-linker /lib64/ld-linux-x86-64.so.2 -pie -z now -z relro -o cmTC_b8fc7 /usr/lib/gcc/x86_64-linux-gnu/11/../../../x86_64-linux-gnu/Scrt1.o /usr/lib/gcc/x86_64-linux-gnu/11/../../../x86_64-linux-gnu/crti.o /usr/lib/gcc/x86_64-linux-gnu/11/crtbeginS.o -L/usr/lib/gcc/x86_64-linux-gnu/11 -L/usr/lib/gcc/x86_64-linux-gnu/11/../../../x86_64-linux-gnu -L/usr/lib/gcc/x86_64-linux-gnu/11/../../../../lib -L/lib/x86_64-linux-gnu -L/lib/../lib -L/usr/lib/x86_64-linux-gnu -L/usr/lib/../lib -L/usr/lib/gcc/x86_64-linux-gnu/11/../../.. -v CMakeFiles/cmTC_b8fc7.dir/CMakeCXXCompilerABI.cpp.o -lstdc++ -lm -lgcc_s -lgcc -lc -lgcc_s -lgcc /usr/lib/gcc/x86_64-linux-gnu/11/crtendS.o /usr/lib/gcc/x86_64-linux-gnu/11/../../../x86_64-linux-gnu/crtn.o]
+        ignore line: [/usr/bin/ld -plugin /usr/lib/gcc/x86_64-linux-gnu/11/liblto_plugin.so -plugin-opt=/usr/lib/gcc/x86_64-linux-gnu/11/lto-wrapper -plugin-opt=-fresolution=/tmp/ccYKnHIJ.res -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc --build-id --eh-frame-hdr -m elf_x86_64 --hash-style=gnu --as-needed -dynamic-linker /lib64/ld-linux-x86-64.so.2 -pie -z now -z relro -o cmTC_08887 /usr/lib/gcc/x86_64-linux-gnu/11/../../../x86_64-linux-gnu/Scrt1.o /usr/lib/gcc/x86_64-linux-gnu/11/../../../x86_64-linux-gnu/crti.o /usr/lib/gcc/x86_64-linux-gnu/11/crtbeginS.o -L/usr/lib/gcc/x86_64-linux-gnu/11 -L/usr/lib/gcc/x86_64-linux-gnu/11/../../../x86_64-linux-gnu -L/usr/lib/gcc/x86_64-linux-gnu/11/../../../../lib -L/lib/x86_64-linux-gnu -L/lib/../lib -L/usr/lib/x86_64-linux-gnu -L/usr/lib/../lib -L/usr/lib/gcc/x86_64-linux-gnu/11/../../.. -v CMakeFiles/cmTC_08887.dir/CMakeCXXCompilerABI.cpp.o -lstdc++ -lm -lgcc_s -lgcc -lc -lgcc_s -lgcc /usr/lib/gcc/x86_64-linux-gnu/11/crtendS.o /usr/lib/gcc/x86_64-linux-gnu/11/../../../x86_64-linux-gnu/crtn.o]
         linker tool for 'CXX': /usr/bin/ld
         collapse obj [/usr/lib/gcc/x86_64-linux-gnu/11/../../../x86_64-linux-gnu/Scrt1.o] ==> [/usr/lib/x86_64-linux-gnu/Scrt1.o]
         collapse obj [/usr/lib/gcc/x86_64-linux-gnu/11/../../../x86_64-linux-gnu/crti.o] ==> [/usr/lib/x86_64-linux-gnu/crti.o]
@@ -598,8 +598,8 @@ events:
     checks:
       - "Performing Test CMAKE_HAVE_LIBC_PTHREAD"
     directories:
-      source: "/home/pgd/Workspace/rmos-odom/ws_livox/build/livox_ros_driver2/CMakeFiles/CMakeScratch/TryCompile-HvmIID"
-      binary: "/home/pgd/Workspace/rmos-odom/ws_livox/build/livox_ros_driver2/CMakeFiles/CMakeScratch/TryCompile-HvmIID"
+      source: "/home/pgd/Workspace/rmos-odom/ws_livox/build/livox_ros_driver2/CMakeFiles/CMakeScratch/TryCompile-3GajD1"
+      binary: "/home/pgd/Workspace/rmos-odom/ws_livox/build/livox_ros_driver2/CMakeFiles/CMakeScratch/TryCompile-3GajD1"
     cmakeVariables:
       CMAKE_C_FLAGS: ""
       CMAKE_C_FLAGS_DEBUG: "-g"
@@ -609,17 +609,17 @@ events:
       variable: "CMAKE_HAVE_LIBC_PTHREAD"
       cached: true
       stdout: |
-        Change Dir: '/home/pgd/Workspace/rmos-odom/ws_livox/build/livox_ros_driver2/CMakeFiles/CMakeScratch/TryCompile-HvmIID'
+        Change Dir: '/home/pgd/Workspace/rmos-odom/ws_livox/build/livox_ros_driver2/CMakeFiles/CMakeScratch/TryCompile-3GajD1'
         
-        Run Build Command(s): /usr/local/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_fd071/fast
-        /usr/bin/gmake  -f CMakeFiles/cmTC_fd071.dir/build.make CMakeFiles/cmTC_fd071.dir/build
-        gmake[1]: 进入目录“/home/pgd/Workspace/rmos-odom/ws_livox/build/livox_ros_driver2/CMakeFiles/CMakeScratch/TryCompile-HvmIID”
-        Building C object CMakeFiles/cmTC_fd071.dir/src.c.o
-        /usr/bin/cc -DCMAKE_HAVE_LIBC_PTHREAD  -std=gnu99 -o CMakeFiles/cmTC_fd071.dir/src.c.o -c /home/pgd/Workspace/rmos-odom/ws_livox/build/livox_ros_driver2/CMakeFiles/CMakeScratch/TryCompile-HvmIID/src.c
-        Linking C executable cmTC_fd071
-        /usr/local/bin/cmake -E cmake_link_script CMakeFiles/cmTC_fd071.dir/link.txt --verbose=1
-        /usr/bin/cc CMakeFiles/cmTC_fd071.dir/src.c.o -o cmTC_fd071
-        gmake[1]: 离开目录“/home/pgd/Workspace/rmos-odom/ws_livox/build/livox_ros_driver2/CMakeFiles/CMakeScratch/TryCompile-HvmIID”
+        Run Build Command(s): /usr/local/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_1e194/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_1e194.dir/build.make CMakeFiles/cmTC_1e194.dir/build
+        gmake[1]: 进入目录“/home/pgd/Workspace/rmos-odom/ws_livox/build/livox_ros_driver2/CMakeFiles/CMakeScratch/TryCompile-3GajD1”
+        Building C object CMakeFiles/cmTC_1e194.dir/src.c.o
+        /usr/bin/cc -DCMAKE_HAVE_LIBC_PTHREAD  -std=gnu99 -o CMakeFiles/cmTC_1e194.dir/src.c.o -c /home/pgd/Workspace/rmos-odom/ws_livox/build/livox_ros_driver2/CMakeFiles/CMakeScratch/TryCompile-3GajD1/src.c
+        Linking C executable cmTC_1e194
+        /usr/local/bin/cmake -E cmake_link_script CMakeFiles/cmTC_1e194.dir/link.txt --verbose=1
+        /usr/bin/cc CMakeFiles/cmTC_1e194.dir/src.c.o -o cmTC_1e194
+        gmake[1]: 离开目录“/home/pgd/Workspace/rmos-odom/ws_livox/build/livox_ros_driver2/CMakeFiles/CMakeScratch/TryCompile-3GajD1”
         
       exitCode: 0
   -
@@ -639,8 +639,8 @@ events:
       - "CMakeLists.txt:225 (ament_auto_find_build_dependencies)"
     description: "The MPI test test_mpi for C in mode normal"
     directories:
-      source: "/home/pgd/Workspace/rmos-odom/ws_livox/build/livox_ros_driver2/CMakeFiles/CMakeScratch/TryCompile-3ZQ1m7"
-      binary: "/home/pgd/Workspace/rmos-odom/ws_livox/build/livox_ros_driver2/CMakeFiles/CMakeScratch/TryCompile-3ZQ1m7"
+      source: "/home/pgd/Workspace/rmos-odom/ws_livox/build/livox_ros_driver2/CMakeFiles/CMakeScratch/TryCompile-1kvSLR"
+      binary: "/home/pgd/Workspace/rmos-odom/ws_livox/build/livox_ros_driver2/CMakeFiles/CMakeScratch/TryCompile-1kvSLR"
     cmakeVariables:
       CMAKE_C_FLAGS: ""
       CMAKE_C_FLAGS_DEBUG: "-g"
@@ -650,17 +650,17 @@ events:
       variable: "MPI_RESULT_C_test_mpi_normal"
       cached: true
       stdout: |
-        Change Dir: '/home/pgd/Workspace/rmos-odom/ws_livox/build/livox_ros_driver2/CMakeFiles/CMakeScratch/TryCompile-3ZQ1m7'
+        Change Dir: '/home/pgd/Workspace/rmos-odom/ws_livox/build/livox_ros_driver2/CMakeFiles/CMakeScratch/TryCompile-1kvSLR'
         
-        Run Build Command(s): /usr/local/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_a867c/fast
-        /usr/bin/gmake  -f CMakeFiles/cmTC_a867c.dir/build.make CMakeFiles/cmTC_a867c.dir/build
-        gmake[1]: 进入目录“/home/pgd/Workspace/rmos-odom/ws_livox/build/livox_ros_driver2/CMakeFiles/CMakeScratch/TryCompile-3ZQ1m7”
-        Building C object CMakeFiles/cmTC_a867c.dir/test_mpi.c.o
-        /usr/bin/cc  -isystem /usr/lib/x86_64-linux-gnu/openmpi/include -isystem /usr/lib/x86_64-linux-gnu/openmpi/include/openmpi -std=gnu99 -o CMakeFiles/cmTC_a867c.dir/test_mpi.c.o -c /home/pgd/Workspace/rmos-odom/ws_livox/build/livox_ros_driver2/CMakeFiles/CMakeScratch/TryCompile-3ZQ1m7/test_mpi.c
-        Linking C executable cmTC_a867c
-        /usr/local/bin/cmake -E cmake_link_script CMakeFiles/cmTC_a867c.dir/link.txt --verbose=1
-        /usr/bin/cc -L/usr/lib/x86_64-linux-gnu/openmpi/lib CMakeFiles/cmTC_a867c.dir/test_mpi.c.o -o cmTC_a867c  /usr/lib/x86_64-linux-gnu/libmpi.so
-        gmake[1]: 离开目录“/home/pgd/Workspace/rmos-odom/ws_livox/build/livox_ros_driver2/CMakeFiles/CMakeScratch/TryCompile-3ZQ1m7”
+        Run Build Command(s): /usr/local/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_66a1d/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_66a1d.dir/build.make CMakeFiles/cmTC_66a1d.dir/build
+        gmake[1]: 进入目录“/home/pgd/Workspace/rmos-odom/ws_livox/build/livox_ros_driver2/CMakeFiles/CMakeScratch/TryCompile-1kvSLR”
+        Building C object CMakeFiles/cmTC_66a1d.dir/test_mpi.c.o
+        /usr/bin/cc  -isystem /usr/lib/x86_64-linux-gnu/openmpi/include -isystem /usr/lib/x86_64-linux-gnu/openmpi/include/openmpi -std=gnu99 -o CMakeFiles/cmTC_66a1d.dir/test_mpi.c.o -c /home/pgd/Workspace/rmos-odom/ws_livox/build/livox_ros_driver2/CMakeFiles/CMakeScratch/TryCompile-1kvSLR/test_mpi.c
+        Linking C executable cmTC_66a1d
+        /usr/local/bin/cmake -E cmake_link_script CMakeFiles/cmTC_66a1d.dir/link.txt --verbose=1
+        /usr/bin/cc -L/usr/lib/x86_64-linux-gnu/openmpi/lib CMakeFiles/cmTC_66a1d.dir/test_mpi.c.o -o cmTC_66a1d  /usr/lib/x86_64-linux-gnu/libmpi.so
+        gmake[1]: 离开目录“/home/pgd/Workspace/rmos-odom/ws_livox/build/livox_ros_driver2/CMakeFiles/CMakeScratch/TryCompile-1kvSLR”
         
       exitCode: 0
   -
@@ -678,8 +678,8 @@ events:
       - "/opt/ros/humble/share/ament_cmake_auto/cmake/ament_auto_find_build_dependencies.cmake:67 (find_package)"
       - "CMakeLists.txt:225 (ament_auto_find_build_dependencies)"
     directories:
-      source: "/home/pgd/Workspace/rmos-odom/ws_livox/build/livox_ros_driver2/CMakeFiles/CMakeScratch/TryCompile-nlQZ0w"
-      binary: "/home/pgd/Workspace/rmos-odom/ws_livox/build/livox_ros_driver2/CMakeFiles/CMakeScratch/TryCompile-nlQZ0w"
+      source: "/home/pgd/Workspace/rmos-odom/ws_livox/build/livox_ros_driver2/CMakeFiles/CMakeScratch/TryCompile-5mciRK"
+      binary: "/home/pgd/Workspace/rmos-odom/ws_livox/build/livox_ros_driver2/CMakeFiles/CMakeScratch/TryCompile-5mciRK"
     cmakeVariables:
       CMAKE_C_FLAGS: ""
       CMAKE_C_FLAGS_DEBUG: "-g"
@@ -689,17 +689,17 @@ events:
       variable: "X11_LIB_X11_SOLO"
       cached: true
       stdout: |
-        Change Dir: '/home/pgd/Workspace/rmos-odom/ws_livox/build/livox_ros_driver2/CMakeFiles/CMakeScratch/TryCompile-nlQZ0w'
+        Change Dir: '/home/pgd/Workspace/rmos-odom/ws_livox/build/livox_ros_driver2/CMakeFiles/CMakeScratch/TryCompile-5mciRK'
         
-        Run Build Command(s): /usr/local/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_1e520/fast
-        /usr/bin/gmake  -f CMakeFiles/cmTC_1e520.dir/build.make CMakeFiles/cmTC_1e520.dir/build
-        gmake[1]: 进入目录“/home/pgd/Workspace/rmos-odom/ws_livox/build/livox_ros_driver2/CMakeFiles/CMakeScratch/TryCompile-nlQZ0w”
-        Building C object CMakeFiles/cmTC_1e520.dir/CheckFunctionExists.c.o
-        /usr/bin/cc   -DCHECK_FUNCTION_EXISTS=XOpenDisplay -std=gnu99 -o CMakeFiles/cmTC_1e520.dir/CheckFunctionExists.c.o -c /home/pgd/Workspace/rmos-odom/ws_livox/build/livox_ros_driver2/CMakeFiles/CMakeScratch/TryCompile-nlQZ0w/CheckFunctionExists.c
-        Linking C executable cmTC_1e520
-        /usr/local/bin/cmake -E cmake_link_script CMakeFiles/cmTC_1e520.dir/link.txt --verbose=1
-        /usr/bin/cc  -DCHECK_FUNCTION_EXISTS=XOpenDisplay CMakeFiles/cmTC_1e520.dir/CheckFunctionExists.c.o -o cmTC_1e520  /usr/lib/x86_64-linux-gnu/libX11.so /usr/lib/x86_64-linux-gnu/libXext.so
-        gmake[1]: 离开目录“/home/pgd/Workspace/rmos-odom/ws_livox/build/livox_ros_driver2/CMakeFiles/CMakeScratch/TryCompile-nlQZ0w”
+        Run Build Command(s): /usr/local/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_dee75/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_dee75.dir/build.make CMakeFiles/cmTC_dee75.dir/build
+        gmake[1]: 进入目录“/home/pgd/Workspace/rmos-odom/ws_livox/build/livox_ros_driver2/CMakeFiles/CMakeScratch/TryCompile-5mciRK”
+        Building C object CMakeFiles/cmTC_dee75.dir/CheckFunctionExists.c.o
+        /usr/bin/cc   -DCHECK_FUNCTION_EXISTS=XOpenDisplay -std=gnu99 -o CMakeFiles/cmTC_dee75.dir/CheckFunctionExists.c.o -c /home/pgd/Workspace/rmos-odom/ws_livox/build/livox_ros_driver2/CMakeFiles/CMakeScratch/TryCompile-5mciRK/CheckFunctionExists.c
+        Linking C executable cmTC_dee75
+        /usr/local/bin/cmake -E cmake_link_script CMakeFiles/cmTC_dee75.dir/link.txt --verbose=1
+        /usr/bin/cc  -DCHECK_FUNCTION_EXISTS=XOpenDisplay CMakeFiles/cmTC_dee75.dir/CheckFunctionExists.c.o -o cmTC_dee75  /usr/lib/x86_64-linux-gnu/libX11.so /usr/lib/x86_64-linux-gnu/libXext.so
+        gmake[1]: 离开目录“/home/pgd/Workspace/rmos-odom/ws_livox/build/livox_ros_driver2/CMakeFiles/CMakeScratch/TryCompile-5mciRK”
         
       exitCode: 0
   -
@@ -717,8 +717,8 @@ events:
       - "/opt/ros/humble/share/ament_cmake_auto/cmake/ament_auto_find_build_dependencies.cmake:67 (find_package)"
       - "CMakeLists.txt:225 (ament_auto_find_build_dependencies)"
     directories:
-      source: "/home/pgd/Workspace/rmos-odom/ws_livox/build/livox_ros_driver2/CMakeFiles/CMakeScratch/TryCompile-nTqMa6"
-      binary: "/home/pgd/Workspace/rmos-odom/ws_livox/build/livox_ros_driver2/CMakeFiles/CMakeScratch/TryCompile-nTqMa6"
+      source: "/home/pgd/Workspace/rmos-odom/ws_livox/build/livox_ros_driver2/CMakeFiles/CMakeScratch/TryCompile-rDIYzc"
+      binary: "/home/pgd/Workspace/rmos-odom/ws_livox/build/livox_ros_driver2/CMakeFiles/CMakeScratch/TryCompile-rDIYzc"
     cmakeVariables:
       CMAKE_C_FLAGS: ""
       CMAKE_C_FLAGS_DEBUG: "-g"
@@ -728,17 +728,17 @@ events:
       variable: "CMAKE_HAVE_GETHOSTBYNAME"
       cached: true
       stdout: |
-        Change Dir: '/home/pgd/Workspace/rmos-odom/ws_livox/build/livox_ros_driver2/CMakeFiles/CMakeScratch/TryCompile-nTqMa6'
+        Change Dir: '/home/pgd/Workspace/rmos-odom/ws_livox/build/livox_ros_driver2/CMakeFiles/CMakeScratch/TryCompile-rDIYzc'
         
-        Run Build Command(s): /usr/local/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_969f0/fast
-        /usr/bin/gmake  -f CMakeFiles/cmTC_969f0.dir/build.make CMakeFiles/cmTC_969f0.dir/build
-        gmake[1]: 进入目录“/home/pgd/Workspace/rmos-odom/ws_livox/build/livox_ros_driver2/CMakeFiles/CMakeScratch/TryCompile-nTqMa6”
-        Building C object CMakeFiles/cmTC_969f0.dir/CheckFunctionExists.c.o
-        /usr/bin/cc   -DCHECK_FUNCTION_EXISTS=gethostbyname -std=gnu99 -o CMakeFiles/cmTC_969f0.dir/CheckFunctionExists.c.o -c /home/pgd/Workspace/rmos-odom/ws_livox/build/livox_ros_driver2/CMakeFiles/CMakeScratch/TryCompile-nTqMa6/CheckFunctionExists.c
-        Linking C executable cmTC_969f0
-        /usr/local/bin/cmake -E cmake_link_script CMakeFiles/cmTC_969f0.dir/link.txt --verbose=1
-        /usr/bin/cc  -DCHECK_FUNCTION_EXISTS=gethostbyname CMakeFiles/cmTC_969f0.dir/CheckFunctionExists.c.o -o cmTC_969f0
-        gmake[1]: 离开目录“/home/pgd/Workspace/rmos-odom/ws_livox/build/livox_ros_driver2/CMakeFiles/CMakeScratch/TryCompile-nTqMa6”
+        Run Build Command(s): /usr/local/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_e316f/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_e316f.dir/build.make CMakeFiles/cmTC_e316f.dir/build
+        gmake[1]: 进入目录“/home/pgd/Workspace/rmos-odom/ws_livox/build/livox_ros_driver2/CMakeFiles/CMakeScratch/TryCompile-rDIYzc”
+        Building C object CMakeFiles/cmTC_e316f.dir/CheckFunctionExists.c.o
+        /usr/bin/cc   -DCHECK_FUNCTION_EXISTS=gethostbyname -std=gnu99 -o CMakeFiles/cmTC_e316f.dir/CheckFunctionExists.c.o -c /home/pgd/Workspace/rmos-odom/ws_livox/build/livox_ros_driver2/CMakeFiles/CMakeScratch/TryCompile-rDIYzc/CheckFunctionExists.c
+        Linking C executable cmTC_e316f
+        /usr/local/bin/cmake -E cmake_link_script CMakeFiles/cmTC_e316f.dir/link.txt --verbose=1
+        /usr/bin/cc  -DCHECK_FUNCTION_EXISTS=gethostbyname CMakeFiles/cmTC_e316f.dir/CheckFunctionExists.c.o -o cmTC_e316f
+        gmake[1]: 离开目录“/home/pgd/Workspace/rmos-odom/ws_livox/build/livox_ros_driver2/CMakeFiles/CMakeScratch/TryCompile-rDIYzc”
         
       exitCode: 0
   -
@@ -756,8 +756,8 @@ events:
       - "/opt/ros/humble/share/ament_cmake_auto/cmake/ament_auto_find_build_dependencies.cmake:67 (find_package)"
       - "CMakeLists.txt:225 (ament_auto_find_build_dependencies)"
     directories:
-      source: "/home/pgd/Workspace/rmos-odom/ws_livox/build/livox_ros_driver2/CMakeFiles/CMakeScratch/TryCompile-8Pmd60"
-      binary: "/home/pgd/Workspace/rmos-odom/ws_livox/build/livox_ros_driver2/CMakeFiles/CMakeScratch/TryCompile-8Pmd60"
+      source: "/home/pgd/Workspace/rmos-odom/ws_livox/build/livox_ros_driver2/CMakeFiles/CMakeScratch/TryCompile-yTebcK"
+      binary: "/home/pgd/Workspace/rmos-odom/ws_livox/build/livox_ros_driver2/CMakeFiles/CMakeScratch/TryCompile-yTebcK"
     cmakeVariables:
       CMAKE_C_FLAGS: ""
       CMAKE_C_FLAGS_DEBUG: "-g"
@@ -767,17 +767,17 @@ events:
       variable: "CMAKE_HAVE_CONNECT"
       cached: true
       stdout: |
-        Change Dir: '/home/pgd/Workspace/rmos-odom/ws_livox/build/livox_ros_driver2/CMakeFiles/CMakeScratch/TryCompile-8Pmd60'
+        Change Dir: '/home/pgd/Workspace/rmos-odom/ws_livox/build/livox_ros_driver2/CMakeFiles/CMakeScratch/TryCompile-yTebcK'
         
-        Run Build Command(s): /usr/local/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_25cf0/fast
-        /usr/bin/gmake  -f CMakeFiles/cmTC_25cf0.dir/build.make CMakeFiles/cmTC_25cf0.dir/build
-        gmake[1]: 进入目录“/home/pgd/Workspace/rmos-odom/ws_livox/build/livox_ros_driver2/CMakeFiles/CMakeScratch/TryCompile-8Pmd60”
-        Building C object CMakeFiles/cmTC_25cf0.dir/CheckFunctionExists.c.o
-        /usr/bin/cc   -DCHECK_FUNCTION_EXISTS=connect -std=gnu99 -o CMakeFiles/cmTC_25cf0.dir/CheckFunctionExists.c.o -c /home/pgd/Workspace/rmos-odom/ws_livox/build/livox_ros_driver2/CMakeFiles/CMakeScratch/TryCompile-8Pmd60/CheckFunctionExists.c
-        Linking C executable cmTC_25cf0
-        /usr/local/bin/cmake -E cmake_link_script CMakeFiles/cmTC_25cf0.dir/link.txt --verbose=1
-        /usr/bin/cc  -DCHECK_FUNCTION_EXISTS=connect CMakeFiles/cmTC_25cf0.dir/CheckFunctionExists.c.o -o cmTC_25cf0
-        gmake[1]: 离开目录“/home/pgd/Workspace/rmos-odom/ws_livox/build/livox_ros_driver2/CMakeFiles/CMakeScratch/TryCompile-8Pmd60”
+        Run Build Command(s): /usr/local/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_c03dc/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_c03dc.dir/build.make CMakeFiles/cmTC_c03dc.dir/build
+        gmake[1]: 进入目录“/home/pgd/Workspace/rmos-odom/ws_livox/build/livox_ros_driver2/CMakeFiles/CMakeScratch/TryCompile-yTebcK”
+        Building C object CMakeFiles/cmTC_c03dc.dir/CheckFunctionExists.c.o
+        /usr/bin/cc   -DCHECK_FUNCTION_EXISTS=connect -std=gnu99 -o CMakeFiles/cmTC_c03dc.dir/CheckFunctionExists.c.o -c /home/pgd/Workspace/rmos-odom/ws_livox/build/livox_ros_driver2/CMakeFiles/CMakeScratch/TryCompile-yTebcK/CheckFunctionExists.c
+        Linking C executable cmTC_c03dc
+        /usr/local/bin/cmake -E cmake_link_script CMakeFiles/cmTC_c03dc.dir/link.txt --verbose=1
+        /usr/bin/cc  -DCHECK_FUNCTION_EXISTS=connect CMakeFiles/cmTC_c03dc.dir/CheckFunctionExists.c.o -o cmTC_c03dc
+        gmake[1]: 离开目录“/home/pgd/Workspace/rmos-odom/ws_livox/build/livox_ros_driver2/CMakeFiles/CMakeScratch/TryCompile-yTebcK”
         
       exitCode: 0
   -
@@ -795,8 +795,8 @@ events:
       - "/opt/ros/humble/share/ament_cmake_auto/cmake/ament_auto_find_build_dependencies.cmake:67 (find_package)"
       - "CMakeLists.txt:225 (ament_auto_find_build_dependencies)"
     directories:
-      source: "/home/pgd/Workspace/rmos-odom/ws_livox/build/livox_ros_driver2/CMakeFiles/CMakeScratch/TryCompile-4H13gh"
-      binary: "/home/pgd/Workspace/rmos-odom/ws_livox/build/livox_ros_driver2/CMakeFiles/CMakeScratch/TryCompile-4H13gh"
+      source: "/home/pgd/Workspace/rmos-odom/ws_livox/build/livox_ros_driver2/CMakeFiles/CMakeScratch/TryCompile-Sm9zvP"
+      binary: "/home/pgd/Workspace/rmos-odom/ws_livox/build/livox_ros_driver2/CMakeFiles/CMakeScratch/TryCompile-Sm9zvP"
     cmakeVariables:
       CMAKE_C_FLAGS: ""
       CMAKE_C_FLAGS_DEBUG: "-g"
@@ -806,17 +806,17 @@ events:
       variable: "CMAKE_HAVE_REMOVE"
       cached: true
       stdout: |
-        Change Dir: '/home/pgd/Workspace/rmos-odom/ws_livox/build/livox_ros_driver2/CMakeFiles/CMakeScratch/TryCompile-4H13gh'
+        Change Dir: '/home/pgd/Workspace/rmos-odom/ws_livox/build/livox_ros_driver2/CMakeFiles/CMakeScratch/TryCompile-Sm9zvP'
         
-        Run Build Command(s): /usr/local/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_5dc72/fast
-        /usr/bin/gmake  -f CMakeFiles/cmTC_5dc72.dir/build.make CMakeFiles/cmTC_5dc72.dir/build
-        gmake[1]: 进入目录“/home/pgd/Workspace/rmos-odom/ws_livox/build/livox_ros_driver2/CMakeFiles/CMakeScratch/TryCompile-4H13gh”
-        Building C object CMakeFiles/cmTC_5dc72.dir/CheckFunctionExists.c.o
-        /usr/bin/cc   -DCHECK_FUNCTION_EXISTS=remove -std=gnu99 -o CMakeFiles/cmTC_5dc72.dir/CheckFunctionExists.c.o -c /home/pgd/Workspace/rmos-odom/ws_livox/build/livox_ros_driver2/CMakeFiles/CMakeScratch/TryCompile-4H13gh/CheckFunctionExists.c
-        Linking C executable cmTC_5dc72
-        /usr/local/bin/cmake -E cmake_link_script CMakeFiles/cmTC_5dc72.dir/link.txt --verbose=1
-        /usr/bin/cc  -DCHECK_FUNCTION_EXISTS=remove CMakeFiles/cmTC_5dc72.dir/CheckFunctionExists.c.o -o cmTC_5dc72
-        gmake[1]: 离开目录“/home/pgd/Workspace/rmos-odom/ws_livox/build/livox_ros_driver2/CMakeFiles/CMakeScratch/TryCompile-4H13gh”
+        Run Build Command(s): /usr/local/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_cff16/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_cff16.dir/build.make CMakeFiles/cmTC_cff16.dir/build
+        gmake[1]: 进入目录“/home/pgd/Workspace/rmos-odom/ws_livox/build/livox_ros_driver2/CMakeFiles/CMakeScratch/TryCompile-Sm9zvP”
+        Building C object CMakeFiles/cmTC_cff16.dir/CheckFunctionExists.c.o
+        /usr/bin/cc   -DCHECK_FUNCTION_EXISTS=remove -std=gnu99 -o CMakeFiles/cmTC_cff16.dir/CheckFunctionExists.c.o -c /home/pgd/Workspace/rmos-odom/ws_livox/build/livox_ros_driver2/CMakeFiles/CMakeScratch/TryCompile-Sm9zvP/CheckFunctionExists.c
+        Linking C executable cmTC_cff16
+        /usr/local/bin/cmake -E cmake_link_script CMakeFiles/cmTC_cff16.dir/link.txt --verbose=1
+        /usr/bin/cc  -DCHECK_FUNCTION_EXISTS=remove CMakeFiles/cmTC_cff16.dir/CheckFunctionExists.c.o -o cmTC_cff16
+        gmake[1]: 离开目录“/home/pgd/Workspace/rmos-odom/ws_livox/build/livox_ros_driver2/CMakeFiles/CMakeScratch/TryCompile-Sm9zvP”
         
       exitCode: 0
   -
@@ -834,8 +834,8 @@ events:
       - "/opt/ros/humble/share/ament_cmake_auto/cmake/ament_auto_find_build_dependencies.cmake:67 (find_package)"
       - "CMakeLists.txt:225 (ament_auto_find_build_dependencies)"
     directories:
-      source: "/home/pgd/Workspace/rmos-odom/ws_livox/build/livox_ros_driver2/CMakeFiles/CMakeScratch/TryCompile-4UU4bK"
-      binary: "/home/pgd/Workspace/rmos-odom/ws_livox/build/livox_ros_driver2/CMakeFiles/CMakeScratch/TryCompile-4UU4bK"
+      source: "/home/pgd/Workspace/rmos-odom/ws_livox/build/livox_ros_driver2/CMakeFiles/CMakeScratch/TryCompile-e4bV2T"
+      binary: "/home/pgd/Workspace/rmos-odom/ws_livox/build/livox_ros_driver2/CMakeFiles/CMakeScratch/TryCompile-e4bV2T"
     cmakeVariables:
       CMAKE_C_FLAGS: ""
       CMAKE_C_FLAGS_DEBUG: "-g"
@@ -845,17 +845,17 @@ events:
       variable: "CMAKE_HAVE_SHMAT"
       cached: true
       stdout: |
-        Change Dir: '/home/pgd/Workspace/rmos-odom/ws_livox/build/livox_ros_driver2/CMakeFiles/CMakeScratch/TryCompile-4UU4bK'
+        Change Dir: '/home/pgd/Workspace/rmos-odom/ws_livox/build/livox_ros_driver2/CMakeFiles/CMakeScratch/TryCompile-e4bV2T'
         
-        Run Build Command(s): /usr/local/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_0fb6c/fast
-        /usr/bin/gmake  -f CMakeFiles/cmTC_0fb6c.dir/build.make CMakeFiles/cmTC_0fb6c.dir/build
-        gmake[1]: 进入目录“/home/pgd/Workspace/rmos-odom/ws_livox/build/livox_ros_driver2/CMakeFiles/CMakeScratch/TryCompile-4UU4bK”
-        Building C object CMakeFiles/cmTC_0fb6c.dir/CheckFunctionExists.c.o
-        /usr/bin/cc   -DCHECK_FUNCTION_EXISTS=shmat -std=gnu99 -o CMakeFiles/cmTC_0fb6c.dir/CheckFunctionExists.c.o -c /home/pgd/Workspace/rmos-odom/ws_livox/build/livox_ros_driver2/CMakeFiles/CMakeScratch/TryCompile-4UU4bK/CheckFunctionExists.c
-        Linking C executable cmTC_0fb6c
-        /usr/local/bin/cmake -E cmake_link_script CMakeFiles/cmTC_0fb6c.dir/link.txt --verbose=1
-        /usr/bin/cc  -DCHECK_FUNCTION_EXISTS=shmat CMakeFiles/cmTC_0fb6c.dir/CheckFunctionExists.c.o -o cmTC_0fb6c
-        gmake[1]: 离开目录“/home/pgd/Workspace/rmos-odom/ws_livox/build/livox_ros_driver2/CMakeFiles/CMakeScratch/TryCompile-4UU4bK”
+        Run Build Command(s): /usr/local/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_cb523/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_cb523.dir/build.make CMakeFiles/cmTC_cb523.dir/build
+        gmake[1]: 进入目录“/home/pgd/Workspace/rmos-odom/ws_livox/build/livox_ros_driver2/CMakeFiles/CMakeScratch/TryCompile-e4bV2T”
+        Building C object CMakeFiles/cmTC_cb523.dir/CheckFunctionExists.c.o
+        /usr/bin/cc   -DCHECK_FUNCTION_EXISTS=shmat -std=gnu99 -o CMakeFiles/cmTC_cb523.dir/CheckFunctionExists.c.o -c /home/pgd/Workspace/rmos-odom/ws_livox/build/livox_ros_driver2/CMakeFiles/CMakeScratch/TryCompile-e4bV2T/CheckFunctionExists.c
+        Linking C executable cmTC_cb523
+        /usr/local/bin/cmake -E cmake_link_script CMakeFiles/cmTC_cb523.dir/link.txt --verbose=1
+        /usr/bin/cc  -DCHECK_FUNCTION_EXISTS=shmat CMakeFiles/cmTC_cb523.dir/CheckFunctionExists.c.o -o cmTC_cb523
+        gmake[1]: 离开目录“/home/pgd/Workspace/rmos-odom/ws_livox/build/livox_ros_driver2/CMakeFiles/CMakeScratch/TryCompile-e4bV2T”
         
       exitCode: 0
   -
@@ -873,8 +873,8 @@ events:
       - "/opt/ros/humble/share/ament_cmake_auto/cmake/ament_auto_find_build_dependencies.cmake:67 (find_package)"
       - "CMakeLists.txt:225 (ament_auto_find_build_dependencies)"
     directories:
-      source: "/home/pgd/Workspace/rmos-odom/ws_livox/build/livox_ros_driver2/CMakeFiles/CMakeScratch/TryCompile-I0EIMb"
-      binary: "/home/pgd/Workspace/rmos-odom/ws_livox/build/livox_ros_driver2/CMakeFiles/CMakeScratch/TryCompile-I0EIMb"
+      source: "/home/pgd/Workspace/rmos-odom/ws_livox/build/livox_ros_driver2/CMakeFiles/CMakeScratch/TryCompile-QzXvhR"
+      binary: "/home/pgd/Workspace/rmos-odom/ws_livox/build/livox_ros_driver2/CMakeFiles/CMakeScratch/TryCompile-QzXvhR"
     cmakeVariables:
       CMAKE_C_FLAGS: ""
       CMAKE_C_FLAGS_DEBUG: "-g"
@@ -884,17 +884,17 @@ events:
       variable: "CMAKE_LIB_ICE_HAS_ICECONNECTIONNUMBER"
       cached: true
       stdout: |
-        Change Dir: '/home/pgd/Workspace/rmos-odom/ws_livox/build/livox_ros_driver2/CMakeFiles/CMakeScratch/TryCompile-I0EIMb'
+        Change Dir: '/home/pgd/Workspace/rmos-odom/ws_livox/build/livox_ros_driver2/CMakeFiles/CMakeScratch/TryCompile-QzXvhR'
         
-        Run Build Command(s): /usr/local/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_f673a/fast
-        /usr/bin/gmake  -f CMakeFiles/cmTC_f673a.dir/build.make CMakeFiles/cmTC_f673a.dir/build
-        gmake[1]: 进入目录“/home/pgd/Workspace/rmos-odom/ws_livox/build/livox_ros_driver2/CMakeFiles/CMakeScratch/TryCompile-I0EIMb”
-        Building C object CMakeFiles/cmTC_f673a.dir/CheckFunctionExists.c.o
-        /usr/bin/cc   -DCHECK_FUNCTION_EXISTS=IceConnectionNumber -std=gnu99 -o CMakeFiles/cmTC_f673a.dir/CheckFunctionExists.c.o -c /home/pgd/Workspace/rmos-odom/ws_livox/build/livox_ros_driver2/CMakeFiles/CMakeScratch/TryCompile-I0EIMb/CheckFunctionExists.c
-        Linking C executable cmTC_f673a
-        /usr/local/bin/cmake -E cmake_link_script CMakeFiles/cmTC_f673a.dir/link.txt --verbose=1
-        /usr/bin/cc  -DCHECK_FUNCTION_EXISTS=IceConnectionNumber CMakeFiles/cmTC_f673a.dir/CheckFunctionExists.c.o -o cmTC_f673a  -lICE
-        gmake[1]: 离开目录“/home/pgd/Workspace/rmos-odom/ws_livox/build/livox_ros_driver2/CMakeFiles/CMakeScratch/TryCompile-I0EIMb”
+        Run Build Command(s): /usr/local/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_94459/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_94459.dir/build.make CMakeFiles/cmTC_94459.dir/build
+        gmake[1]: 进入目录“/home/pgd/Workspace/rmos-odom/ws_livox/build/livox_ros_driver2/CMakeFiles/CMakeScratch/TryCompile-QzXvhR”
+        Building C object CMakeFiles/cmTC_94459.dir/CheckFunctionExists.c.o
+        /usr/bin/cc   -DCHECK_FUNCTION_EXISTS=IceConnectionNumber -std=gnu99 -o CMakeFiles/cmTC_94459.dir/CheckFunctionExists.c.o -c /home/pgd/Workspace/rmos-odom/ws_livox/build/livox_ros_driver2/CMakeFiles/CMakeScratch/TryCompile-QzXvhR/CheckFunctionExists.c
+        Linking C executable cmTC_94459
+        /usr/local/bin/cmake -E cmake_link_script CMakeFiles/cmTC_94459.dir/link.txt --verbose=1
+        /usr/bin/cc  -DCHECK_FUNCTION_EXISTS=IceConnectionNumber CMakeFiles/cmTC_94459.dir/CheckFunctionExists.c.o -o cmTC_94459  -lICE
+        gmake[1]: 离开目录“/home/pgd/Workspace/rmos-odom/ws_livox/build/livox_ros_driver2/CMakeFiles/CMakeScratch/TryCompile-QzXvhR”
         
       exitCode: 0
 ...

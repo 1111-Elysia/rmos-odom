@@ -1,0 +1,1064 @@
+[0.000000] (-) TimerEvent: {}
+[0.000312] (fast_lio) JobQueued: {'identifier': 'fast_lio', 'dependencies': OrderedDict()}
+[0.000362] (fast_lio) JobStarted: {'identifier': 'fast_lio'}
+[0.007797] (fast_lio) JobProgress: {'identifier': 'fast_lio', 'progress': 'cmake'}
+[0.008648] (fast_lio) Command: {'cmd': ['/usr/local/bin/cmake', '/home/pgd/Workspace/rmos-odom/FAST_LIO-ROS2', '-DCMAKE_INSTALL_PREFIX=/home/pgd/Workspace/rmos-odom/FAST_LIO-ROS2/install/fast_lio'], 'cwd': '/home/pgd/Workspace/rmos-odom/FAST_LIO-ROS2/build/fast_lio', 'env': OrderedDict([('GJS_DEBUG_TOPICS', 'JS ERROR;JS LOG'), ('LESSOPEN', '| /usr/bin/lesspipe %s'), ('LANGUAGE', 'zh_CN:en_US:en'), ('USER', 'pgd'), ('LC_TIME', 'zh_CN.UTF-8'), ('XDG_SESSION_TYPE', 'wayland'), ('GIT_ASKPASS', '/usr/share/code/resources/app/extensions/git/dist/askpass.sh'), ('SHLVL', '2'), ('LD_LIBRARY_PATH', '/opt/intel/openvino_2025.0.0/runtime/3rdparty/tbb/lib:/opt/intel/openvino_2025.0.0/runtime/lib/intel64:/opt/intel/openvino_2025.0.0/runtime/3rdparty/tbb/lib:/opt/intel/openvino_2025.0.0/runtime/lib/intel64:/home/pgd/Workspace/RMUA/RMUA2025/devel/lib:/opt/intel/openvino_2025.0.0/runtime/3rdparty/tbb/lib:/opt/intel/openvino_2025.0.0/runtime/lib/intel64:/opt/intel/openvino_2025.0.0/runtime/3rdparty/tbb/lib:/opt/intel/openvino_2025.0.0/runtime/lib/intel64:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/opt/openvdb_vendor/lib:/opt/ros/humble/lib'), ('TBB_DIR', '/opt/intel/openvino_2025.0.0/runtime/3rdparty/tbb/lib/cmake/TBB'), ('HOME', '/home/pgd'), ('CHROME_DESKTOP', 'code.desktop'), ('OLDPWD', '/home/pgd/Workspace/rmos-odom/ws_livox/src/livox_ros_driver2'), ('TERM_PROGRAM_VERSION', '1.99.3'), ('DESKTOP_SESSION', 'ubuntu'), ('GIO_LAUNCHED_DESKTOP_FILE', '/usr/share/applications/code.desktop'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('INTEL_OPENVINO_DIR', '/opt/intel/openvino_2025.0.0'), ('VSCODE_GIT_ASKPASS_MAIN', '/usr/share/code/resources/app/extensions/git/dist/askpass-main.js'), ('LC_MONETARY', 'zh_CN.UTF-8'), ('VSCODE_GIT_ASKPASS_NODE', '/usr/share/code/code'), ('MANAGERPID', '2721'), ('SYSTEMD_EXEC_PID', '2930'), ('IM_CONFIG_CHECK_ENV', '1'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('GIO_LAUNCHED_DESKTOP_FILE_PID', '3758'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('ROS_DISTRO', 'humble'), ('GTK_IM_MODULE', 'fcitx'), ('LOGNAME', 'pgd'), ('JOURNAL_STREAM', '8:22111'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('PKG_CONFIG_PATH', '/opt/intel/openvino_2025.0.0/runtime/lib/intel64/pkgconfig:/opt/intel/openvino_2025.0.0/runtime/lib/intel64/pkgconfig:/home/pgd/Workspace/RMUA/RMUA2025/devel/lib/pkgconfig:/opt/intel/openvino_2025.0.0/runtime/lib/intel64/pkgconfig:/opt/intel/openvino_2025.0.0/runtime/lib/intel64/pkgconfig'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'pgd'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin:/home/pgd/.config/Code/User/globalStorage/github.copilot-chat/debugCommand'), ('SESSION_MANAGER', 'local/pgd-ASUS-TUF-Gaming-A15-FA507NU-FA507NU:@/tmp/.ICE-unix/2902,unix/pgd-ASUS-TUF-Gaming-A15-FA507NU-FA507NU:/tmp/.ICE-unix/2902'), ('INVOCATION_ID', '25e847f420344fc8a9eca273d4a8e6c7'), ('PAPERSIZE', 'a4'), ('XDG_MENU_PREFIX', 'gnome-'), ('LC_ADDRESS', 'zh_CN.UTF-8'), ('GNOME_SETUP_DISPLAY', ':1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('GDK_BACKEND', 'x11'), ('DISPLAY', ':0'), ('LANG', 'zh_CN.UTF-8'), ('XDG_CURRENT_DESKTOP', 'Unity'), ('LC_TELEPHONE', 'zh_CN.UTF-8'), ('XMODIFIERS', '@im=fcitx'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.SDGG52'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('VSCODE_GIT_IPC_HANDLE', '/run/user/1000/vscode-git-4f0b7627b7.sock'), ('TERM_PROGRAM', 'vscode'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/opt/ros/humble'), ('ORIGINAL_XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('SHELL', '/bin/bash'), ('LC_NAME', 'zh_CN.UTF-8'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('LC_MEASUREMENT', 'zh_CN.UTF-8'), ('GJS_DEBUG_OUTPUT', 'stderr'), ('LC_IDENTIFICATION', 'zh_CN.UTF-8'), ('VSCODE_GIT_ASKPASS_EXTRA_ARGS', ''), ('QT_IM_MODULE', 'fcitx'), ('PWD', '/home/pgd/Workspace/rmos-odom/FAST_LIO-ROS2/build/fast_lio'), ('LC_ALL', 'en_US.UTF-8'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('CLUTTER_IM_MODULE', 'fcitx'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop:/opt/apps/amber-ce-bookworm/files/ace-env/amber-ce-tools/data-dir/'), ('PYTHONPATH', '/opt/intel/openvino_2025.0.0/python:/opt/intel/openvino_2025.0.0/python/python3:/opt/intel/openvino_2025.0.0/python:/opt/intel/openvino_2025.0.0/python/python3:/home/pgd/Workspace/RMUA/RMUA2025/devel/lib/python3/dist-packages:/opt/intel/openvino_2025.0.0/python:/opt/intel/openvino_2025.0.0/python/python3:/opt/intel/openvino_2025.0.0/python:/opt/intel/openvino_2025.0.0/python/python3:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('LC_NUMERIC', 'zh_CN.UTF-8'), ('LC_PAPER', 'zh_CN.UTF-8'), ('COLCON', '1'), ('OpenVINO_DIR', '/opt/intel/openvino_2025.0.0/runtime/cmake'), ('CMAKE_PREFIX_PATH', '/opt/ros/humble:/home/pgd/Workspace/RMUA/RMUA2025/devel')]), 'shell': False}
+[0.051565] (fast_lio) StdoutLine: {'line': b'-- The C compiler identification is GNU 11.4.0\n'}
+[0.099337] (-) TimerEvent: {}
+[0.099598] (fast_lio) StdoutLine: {'line': b'-- The CXX compiler identification is GNU 11.4.0\n'}
+[0.109432] (fast_lio) StdoutLine: {'line': b'-- Detecting C compiler ABI info\n'}
+[0.172114] (fast_lio) StdoutLine: {'line': b'-- Detecting C compiler ABI info - done\n'}
+[0.187619] (fast_lio) StdoutLine: {'line': b'-- Check for working C compiler: /usr/bin/cc - skipped\n'}
+[0.188210] (fast_lio) StdoutLine: {'line': b'-- Detecting C compile features\n'}
+[0.188706] (fast_lio) StdoutLine: {'line': b'-- Detecting C compile features - done\n'}
+[0.192852] (fast_lio) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info\n'}
+[0.199408] (-) TimerEvent: {}
+[0.262774] (fast_lio) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info - done\n'}
+[0.279860] (fast_lio) StdoutLine: {'line': b'-- Check for working CXX compiler: /usr/bin/c++ - skipped\n'}
+[0.280158] (fast_lio) StdoutLine: {'line': b'-- Detecting CXX compile features\n'}
+[0.280730] (fast_lio) StdoutLine: {'line': b'-- Detecting CXX compile features - done\n'}
+[0.281707] (fast_lio) StderrLine: {'line': b'\x1b[0mCurrent CPU archtecture: x86_64\x1b[0m\n'}
+[0.288174] (fast_lio) StderrLine: {'line': b'\x1b[0mProcesser number:  16\x1b[0m\n'}
+[0.288365] (fast_lio) StderrLine: {'line': b'\x1b[0mcore for MP: 3\x1b[0m\n'}
+[0.299505] (-) TimerEvent: {}
+[0.399793] (-) TimerEvent: {}
+[0.500149] (-) TimerEvent: {}
+[0.600475] (-) TimerEvent: {}
+[0.603721] (fast_lio) StderrLine: {'line': b'\x1b[33mCMake Warning (dev) at CMakeLists.txt:50 (find_package):\n'}
+[0.603927] (fast_lio) StderrLine: {'line': b'  Policy CMP0148 is not set: The FindPythonInterp and FindPythonLibs modules\n'}
+[0.604030] (fast_lio) StderrLine: {'line': b'  are removed.  Run "cmake --help-policy CMP0148" for policy details.  Use\n'}
+[0.604111] (fast_lio) StderrLine: {'line': b'  the cmake_policy command to set the policy and suppress this warning.\n'}
+[0.604190] (fast_lio) StderrLine: {'line': b'\n'}
+[0.604265] (fast_lio) StderrLine: {'line': b'This warning is for project developers.  Use -Wno-dev to suppress it.\n'}
+[0.604336] (fast_lio) StderrLine: {'line': b'\x1b[0m\n'}
+[0.639296] (fast_lio) StdoutLine: {'line': b'-- Found PythonLibs: /usr/lib/x86_64-linux-gnu/libpython3.10.so (found version "3.10.12")\n'}
+[0.641286] (fast_lio) StdoutLine: {'line': b'-- Found ament_cmake: 1.3.11 (/opt/ros/humble/share/ament_cmake/cmake)\n'}
+[0.700572] (-) TimerEvent: {}
+[0.749231] (fast_lio) StdoutLine: {'line': b'-- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter\n'}
+[0.800680] (-) TimerEvent: {}
+[0.824837] (fast_lio) StdoutLine: {'line': b'-- Found rclcpp: 16.0.11 (/opt/ros/humble/share/rclcpp/cmake)\n'}
+[0.857124] (fast_lio) StdoutLine: {'line': b'-- Found rosidl_generator_c: 3.1.6 (/opt/ros/humble/share/rosidl_generator_c/cmake)\n'}
+[0.861787] (fast_lio) StdoutLine: {'line': b'-- Found rosidl_adapter: 3.1.6 (/opt/ros/humble/share/rosidl_adapter/cmake)\n'}
+[0.868854] (fast_lio) StdoutLine: {'line': b'-- Found rosidl_generator_cpp: 3.1.6 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)\n'}
+[0.879272] (fast_lio) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[0.893288] (fast_lio) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[0.900742] (-) TimerEvent: {}
+[0.932876] (fast_lio) StdoutLine: {'line': b'-- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)\n'}
+[0.935051] (fast_lio) StdoutLine: {'line': b'-- Found rmw_fastrtps_cpp: 6.2.7 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)\n'}
+[1.000849] (-) TimerEvent: {}
+[1.022984] (fast_lio) StdoutLine: {'line': b'-- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.2")\n'}
+[1.047213] (fast_lio) StdoutLine: {'line': b'-- Found FastRTPS: /opt/ros/humble/include\n'}
+[1.091501] (fast_lio) StdoutLine: {'line': b"-- Using RMW implementation 'rmw_fastrtps_cpp' as default\n"}
+[1.099044] (fast_lio) StdoutLine: {'line': b'-- Performing Test CMAKE_HAVE_LIBC_PTHREAD\n'}
+[1.100906] (-) TimerEvent: {}
+[1.163476] (fast_lio) StdoutLine: {'line': b'-- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success\n'}
+[1.164344] (fast_lio) StdoutLine: {'line': b'-- Found Threads: TRUE\n'}
+[1.201017] (-) TimerEvent: {}
+[1.214252] (fast_lio) StdoutLine: {'line': b'-- Found rclcpp_components: 16.0.11 (/opt/ros/humble/share/rclcpp_components/cmake)\n'}
+[1.241720] (fast_lio) StdoutLine: {'line': b'-- Found geometry_msgs: 4.2.4 (/opt/ros/humble/share/geometry_msgs/cmake)\n'}
+[1.254854] (fast_lio) StdoutLine: {'line': b'-- Found nav_msgs: 4.2.4 (/opt/ros/humble/share/nav_msgs/cmake)\n'}
+[1.273770] (fast_lio) StdoutLine: {'line': b'-- Found sensor_msgs: 4.2.4 (/opt/ros/humble/share/sensor_msgs/cmake)\n'}
+[1.301143] (-) TimerEvent: {}
+[1.304777] (fast_lio) StdoutLine: {'line': b'-- Found std_srvs: 4.2.4 (/opt/ros/humble/share/std_srvs/cmake)\n'}
+[1.316879] (fast_lio) StdoutLine: {'line': b'-- Found visualization_msgs: 4.2.4 (/opt/ros/humble/share/visualization_msgs/cmake)\n'}
+[1.341754] (fast_lio) StdoutLine: {'line': b'-- Found pcl_ros: 2.4.5 (/opt/ros/humble/share/pcl_ros/cmake)\n'}
+[1.383674] (fast_lio) StderrLine: {'line': b'\x1b[33mCMake Warning (dev) at /usr/lib/x86_64-linux-gnu/cmake/pcl/PCLConfig.cmake:146 (find_package):\n'}
+[1.383917] (fast_lio) StderrLine: {'line': b'  Policy CMP0144 is not set: find_package uses upper-case <PACKAGENAME>_ROOT\n'}
+[1.384022] (fast_lio) StderrLine: {'line': b'  variables.  Run "cmake --help-policy CMP0144" for policy details.  Use the\n'}
+[1.384112] (fast_lio) StderrLine: {'line': b'  cmake_policy command to set the policy and suppress this warning.\n'}
+[1.384194] (fast_lio) StderrLine: {'line': b'\n'}
+[1.384274] (fast_lio) StderrLine: {'line': b'  CMake variable EIGEN_ROOT is set to:\n'}
+[1.384357] (fast_lio) StderrLine: {'line': b'\n'}
+[1.384417] (fast_lio) StderrLine: {'line': b'    /usr/include/eigen3\n'}
+[1.384455] (fast_lio) StderrLine: {'line': b'\n'}
+[1.384488] (fast_lio) StderrLine: {'line': b'  For compatibility, find_package is ignoring the variable, but code in a\n'}
+[1.384522] (fast_lio) StderrLine: {'line': b'  .cmake module might still use it.\n'}
+[1.384556] (fast_lio) StderrLine: {'line': b'Call Stack (most recent call first):\n'}
+[1.384590] (fast_lio) StderrLine: {'line': b'  /usr/lib/x86_64-linux-gnu/cmake/pcl/PCLConfig.cmake:299 (find_eigen)\n'}
+[1.384633] (fast_lio) StderrLine: {'line': b'  /usr/lib/x86_64-linux-gnu/cmake/pcl/PCLConfig.cmake:543 (find_external_library)\n'}
+[1.384669] (fast_lio) StderrLine: {'line': b'  /opt/ros/humble/share/pcl_conversions/cmake/ament_cmake_export_dependencies-extras.cmake:21 (find_package)\n'}
+[1.384704] (fast_lio) StderrLine: {'line': b'  /opt/ros/humble/share/pcl_conversions/cmake/pcl_conversionsConfig.cmake:41 (include)\n'}
+[1.384737] (fast_lio) StderrLine: {'line': b'  /opt/ros/humble/share/pcl_ros/cmake/ament_cmake_export_dependencies-extras.cmake:21 (find_package)\n'}
+[1.384777] (fast_lio) StderrLine: {'line': b'  /opt/ros/humble/share/pcl_ros/cmake/pcl_rosConfig.cmake:41 (include)\n'}
+[1.384821] (fast_lio) StderrLine: {'line': b'  CMakeLists.txt:63 (find_package)\n'}
+[1.384856] (fast_lio) StderrLine: {'line': b'This warning is for project developers.  Use -Wno-dev to suppress it.\n'}
+[1.384893] (fast_lio) StderrLine: {'line': b'\x1b[0m\n'}
+[1.388971] (fast_lio) StdoutLine: {'line': b"-- Checking for module 'eigen3'\n"}
+[1.400681] (fast_lio) StdoutLine: {'line': b'--   Found eigen3, version 3.4.0\n'}
+[1.401243] (-) TimerEvent: {}
+[1.429717] (fast_lio) StdoutLine: {'line': b'-- Found Eigen: /usr/include/eigen3 (Required is at least version "3.1")\n'}
+[1.430045] (fast_lio) StdoutLine: {'line': b'-- Eigen found (include: /usr/include/eigen3, version: 3.4.0)\n'}
+[1.430154] (fast_lio) StderrLine: {'line': b'\x1b[33mCMake Warning (dev) at /usr/lib/x86_64-linux-gnu/cmake/pcl/PCLConfig.cmake:128 (find_package):\n'}
+[1.430264] (fast_lio) StderrLine: {'line': b'  Policy CMP0167 is not set: The FindBoost module is removed.  Run "cmake\n'}
+[1.430348] (fast_lio) StderrLine: {'line': b'  --help-policy CMP0167" for policy details.  Use the cmake_policy command to\n'}
+[1.430429] (fast_lio) StderrLine: {'line': b'  set the policy and suppress this warning.\n'}
+[1.430506] (fast_lio) StderrLine: {'line': b'\n'}
+[1.430580] (fast_lio) StderrLine: {'line': b'Call Stack (most recent call first):\n'}
+[1.430654] (fast_lio) StderrLine: {'line': b'  /usr/lib/x86_64-linux-gnu/cmake/pcl/PCLConfig.cmake:297 (find_boost)\n'}
+[1.430729] (fast_lio) StderrLine: {'line': b'  /usr/lib/x86_64-linux-gnu/cmake/pcl/PCLConfig.cmake:543 (find_external_library)\n'}
+[1.430824] (fast_lio) StderrLine: {'line': b'  /opt/ros/humble/share/pcl_conversions/cmake/ament_cmake_export_dependencies-extras.cmake:21 (find_package)\n'}
+[1.430908] (fast_lio) StderrLine: {'line': b'  /opt/ros/humble/share/pcl_conversions/cmake/pcl_conversionsConfig.cmake:41 (include)\n'}
+[1.430985] (fast_lio) StderrLine: {'line': b'  /opt/ros/humble/share/pcl_ros/cmake/ament_cmake_export_dependencies-extras.cmake:21 (find_package)\n'}
+[1.431070] (fast_lio) StderrLine: {'line': b'  /opt/ros/humble/share/pcl_ros/cmake/pcl_rosConfig.cmake:41 (include)\n'}
+[1.431143] (fast_lio) StderrLine: {'line': b'  CMakeLists.txt:63 (find_package)\n'}
+[1.431217] (fast_lio) StderrLine: {'line': b'This warning is for project developers.  Use -Wno-dev to suppress it.\n'}
+[1.431254] (fast_lio) StderrLine: {'line': b'\x1b[0m\n'}
+[1.449421] (fast_lio) StderrLine: {'line': b'\x1b[33mCMake Warning (dev) at /usr/lib/x86_64-linux-gnu/cmake/pcl/Modules/FindFLANN.cmake:44 (find_package):\n'}
+[1.449611] (fast_lio) StderrLine: {'line': b'  Policy CMP0144 is not set: find_package uses upper-case <PACKAGENAME>_ROOT\n'}
+[1.449710] (fast_lio) StderrLine: {'line': b'  variables.  Run "cmake --help-policy CMP0144" for policy details.  Use the\n'}
+[1.449826] (fast_lio) StderrLine: {'line': b'  cmake_policy command to set the policy and suppress this warning.\n'}
+[1.449917] (fast_lio) StderrLine: {'line': b'\n'}
+[1.449993] (fast_lio) StderrLine: {'line': b'  CMake variable FLANN_ROOT is set to:\n'}
+[1.450071] (fast_lio) StderrLine: {'line': b'\n'}
+[1.450148] (fast_lio) StderrLine: {'line': b'    /usr\n'}
+[1.450224] (fast_lio) StderrLine: {'line': b'\n'}
+[1.450298] (fast_lio) StderrLine: {'line': b'  For compatibility, find_package is ignoring the variable, but code in a\n'}
+[1.450372] (fast_lio) StderrLine: {'line': b'  .cmake module might still use it.\n'}
+[1.450410] (fast_lio) StderrLine: {'line': b'Call Stack (most recent call first):\n'}
+[1.450446] (fast_lio) StderrLine: {'line': b'  /usr/lib/x86_64-linux-gnu/cmake/pcl/PCLConfig.cmake:256 (find_package)\n'}
+[1.450481] (fast_lio) StderrLine: {'line': b'  /usr/lib/x86_64-linux-gnu/cmake/pcl/PCLConfig.cmake:301 (find_flann)\n'}
+[1.450515] (fast_lio) StderrLine: {'line': b'  /usr/lib/x86_64-linux-gnu/cmake/pcl/PCLConfig.cmake:543 (find_external_library)\n'}
+[1.450549] (fast_lio) StderrLine: {'line': b'  /opt/ros/humble/share/pcl_conversions/cmake/ament_cmake_export_dependencies-extras.cmake:21 (find_package)\n'}
+[1.450584] (fast_lio) StderrLine: {'line': b'  /opt/ros/humble/share/pcl_conversions/cmake/pcl_conversionsConfig.cmake:41 (include)\n'}
+[1.450618] (fast_lio) StderrLine: {'line': b'  /opt/ros/humble/share/pcl_ros/cmake/ament_cmake_export_dependencies-extras.cmake:21 (find_package)\n'}
+[1.450652] (fast_lio) StderrLine: {'line': b'  /opt/ros/humble/share/pcl_ros/cmake/pcl_rosConfig.cmake:41 (include)\n'}
+[1.450686] (fast_lio) StderrLine: {'line': b'  CMakeLists.txt:63 (find_package)\n'}
+[1.450720] (fast_lio) StderrLine: {'line': b'This warning is for project developers.  Use -Wno-dev to suppress it.\n'}
+[1.450760] (fast_lio) StderrLine: {'line': b'\x1b[0m\n'}
+[1.463682] (fast_lio) StdoutLine: {'line': b"-- Checking for module 'flann'\n"}
+[1.476691] (fast_lio) StdoutLine: {'line': b'--   Found flann, version 1.9.1\n'}
+[1.501372] (-) TimerEvent: {}
+[1.518539] (fast_lio) StdoutLine: {'line': b'-- Found FLANN: /usr/lib/x86_64-linux-gnu/libflann_cpp.so\n'}
+[1.518809] (fast_lio) StdoutLine: {'line': b'-- FLANN found (include: /usr/include, lib: /usr/lib/x86_64-linux-gnu/libflann_cpp.so)\n'}
+[1.601509] (-) TimerEvent: {}
+[1.701827] (-) TimerEvent: {}
+[1.802152] (-) TimerEvent: {}
+[1.902455] (-) TimerEvent: {}
+[2.002796] (-) TimerEvent: {}
+[2.103120] (-) TimerEvent: {}
+[2.203421] (-) TimerEvent: {}
+[2.303721] (-) TimerEvent: {}
+[2.404071] (-) TimerEvent: {}
+[2.436556] (fast_lio) StdoutLine: {'line': b"-- Checking for module 'libusb-1.0'\n"}
+[2.448516] (fast_lio) StdoutLine: {'line': b'--   Found libusb-1.0, version 1.0.25\n'}
+[2.485598] (fast_lio) StdoutLine: {'line': b'-- Found libusb: /usr/lib/x86_64-linux-gnu/libusb-1.0.so\n'}
+[2.486370] (fast_lio) StdoutLine: {'line': b'-- OpenNI found (version: 1.5.4.0, include: /usr/include/ni, lib: /usr/lib/libOpenNI.so;libusb::libusb)\n'}
+[2.504162] (-) TimerEvent: {}
+[2.542113] (fast_lio) StdoutLine: {'line': b'-- OpenNI2 found (version: 2.2.0.33, include: /usr/include/openni2, lib: /usr/lib/x86_64-linux-gnu/libOpenNI2.so;libusb::libusb)\n'}
+[2.604296] (-) TimerEvent: {}
+[2.704628] (-) TimerEvent: {}
+[2.722564] (fast_lio) StderrLine: {'line': b'\x1b[33mCMake Warning (dev) at /usr/lib/x86_64-linux-gnu/cmake/pcl/PCLConfig.cmake:128 (find_package):\n'}
+[2.722787] (fast_lio) StderrLine: {'line': b'  Policy CMP0167 is not set: The FindBoost module is removed.  Run "cmake\n'}
+[2.722891] (fast_lio) StderrLine: {'line': b'  --help-policy CMP0167" for policy details.  Use the cmake_policy command to\n'}
+[2.722971] (fast_lio) StderrLine: {'line': b'  set the policy and suppress this warning.\n'}
+[2.723060] (fast_lio) StderrLine: {'line': b'\n'}
+[2.723137] (fast_lio) StderrLine: {'line': b'Call Stack (most recent call first):\n'}
+[2.723216] (fast_lio) StderrLine: {'line': b'  /usr/lib/x86_64-linux-gnu/cmake/pcl/PCLConfig.cmake:297 (find_boost)\n'}
+[2.723289] (fast_lio) StderrLine: {'line': b'  /usr/lib/x86_64-linux-gnu/cmake/pcl/PCLConfig.cmake:543 (find_external_library)\n'}
+[2.723359] (fast_lio) StderrLine: {'line': b'  /opt/ros/humble/share/pcl_conversions/cmake/ament_cmake_export_dependencies-extras.cmake:21 (find_package)\n'}
+[2.723428] (fast_lio) StderrLine: {'line': b'  /opt/ros/humble/share/pcl_conversions/cmake/pcl_conversionsConfig.cmake:41 (include)\n'}
+[2.723495] (fast_lio) StderrLine: {'line': b'  /opt/ros/humble/share/pcl_ros/cmake/ament_cmake_export_dependencies-extras.cmake:21 (find_package)\n'}
+[2.723561] (fast_lio) StderrLine: {'line': b'  /opt/ros/humble/share/pcl_ros/cmake/pcl_rosConfig.cmake:41 (include)\n'}
+[2.723620] (fast_lio) StderrLine: {'line': b'  CMakeLists.txt:63 (find_package)\n'}
+[2.723656] (fast_lio) StderrLine: {'line': b'This warning is for project developers.  Use -Wno-dev to suppress it.\n'}
+[2.723690] (fast_lio) StderrLine: {'line': b'\x1b[0m\n'}
+[2.733931] (fast_lio) StdoutLine: {'line': b'-- Eigen found (include: /usr/include/eigen3, version: 3.4.0)\n'}
+[2.740118] (fast_lio) StdoutLine: {'line': b'-- OpenNI found (version: 1.5.4.0, include: /usr/include/ni, lib: /usr/lib/libOpenNI.so;libusb::libusb)\n'}
+[2.746100] (fast_lio) StdoutLine: {'line': b'-- OpenNI2 found (version: 2.2.0.33, include: /usr/include/openni2, lib: /usr/lib/x86_64-linux-gnu/libOpenNI2.so;libusb::libusb)\n'}
+[2.804921] (-) TimerEvent: {}
+[2.905273] (-) TimerEvent: {}
+[2.937568] (fast_lio) StdoutLine: {'line': b'-- Found Qhull version 8.0.2\n'}
+[3.005462] (-) TimerEvent: {}
+[3.105805] (-) TimerEvent: {}
+[3.126834] (fast_lio) StdoutLine: {'line': b'-- OpenNI found (version: 1.5.4.0, include: /usr/include/ni, lib: /usr/lib/libOpenNI.so;libusb::libusb)\n'}
+[3.205932] (-) TimerEvent: {}
+[3.306265] (-) TimerEvent: {}
+[3.308845] (fast_lio) StdoutLine: {'line': b'-- Found PCL_COMMON: /usr/lib/x86_64-linux-gnu/libpcl_common.so\n'}
+[3.309911] (fast_lio) StdoutLine: {'line': b'-- Found PCL_KDTREE: /usr/lib/x86_64-linux-gnu/libpcl_kdtree.so\n'}
+[3.310806] (fast_lio) StdoutLine: {'line': b'-- Found PCL_OCTREE: /usr/lib/x86_64-linux-gnu/libpcl_octree.so\n'}
+[3.311754] (fast_lio) StdoutLine: {'line': b'-- Found PCL_SEARCH: /usr/lib/x86_64-linux-gnu/libpcl_search.so\n'}
+[3.313015] (fast_lio) StdoutLine: {'line': b'-- Found PCL_SAMPLE_CONSENSUS: /usr/lib/x86_64-linux-gnu/libpcl_sample_consensus.so\n'}
+[3.314140] (fast_lio) StdoutLine: {'line': b'-- Found PCL_FILTERS: /usr/lib/x86_64-linux-gnu/libpcl_filters.so\n'}
+[3.314521] (fast_lio) StdoutLine: {'line': b'-- Found PCL_2D: /usr/include/pcl-1.12\n'}
+[3.314816] (fast_lio) StdoutLine: {'line': b'-- Found PCL_GEOMETRY: /usr/include/pcl-1.12\n'}
+[3.315745] (fast_lio) StdoutLine: {'line': b'-- Found PCL_IO: /usr/lib/x86_64-linux-gnu/libpcl_io.so\n'}
+[3.316707] (fast_lio) StdoutLine: {'line': b'-- Found PCL_FEATURES: /usr/lib/x86_64-linux-gnu/libpcl_features.so\n'}
+[3.317736] (fast_lio) StdoutLine: {'line': b'-- Found PCL_ML: /usr/lib/x86_64-linux-gnu/libpcl_ml.so\n'}
+[3.318897] (fast_lio) StdoutLine: {'line': b'-- Found PCL_SEGMENTATION: /usr/lib/x86_64-linux-gnu/libpcl_segmentation.so\n'}
+[3.320022] (fast_lio) StdoutLine: {'line': b'-- Found PCL_VISUALIZATION: /usr/lib/x86_64-linux-gnu/libpcl_visualization.so\n'}
+[3.321048] (fast_lio) StdoutLine: {'line': b'-- Found PCL_SURFACE: /usr/lib/x86_64-linux-gnu/libpcl_surface.so\n'}
+[3.321991] (fast_lio) StdoutLine: {'line': b'-- Found PCL_REGISTRATION: /usr/lib/x86_64-linux-gnu/libpcl_registration.so\n'}
+[3.322952] (fast_lio) StdoutLine: {'line': b'-- Found PCL_KEYPOINTS: /usr/lib/x86_64-linux-gnu/libpcl_keypoints.so\n'}
+[3.323859] (fast_lio) StdoutLine: {'line': b'-- Found PCL_TRACKING: /usr/lib/x86_64-linux-gnu/libpcl_tracking.so\n'}
+[3.324777] (fast_lio) StdoutLine: {'line': b'-- Found PCL_RECOGNITION: /usr/lib/x86_64-linux-gnu/libpcl_recognition.so\n'}
+[3.325793] (fast_lio) StdoutLine: {'line': b'-- Found PCL_STEREO: /usr/lib/x86_64-linux-gnu/libpcl_stereo.so\n'}
+[3.326669] (fast_lio) StdoutLine: {'line': b'-- Found PCL_APPS: /usr/lib/x86_64-linux-gnu/libpcl_apps.so\n'}
+[3.327290] (fast_lio) StdoutLine: {'line': b'-- Found PCL_IN_HAND_SCANNER: /usr/include/pcl-1.12\n'}
+[3.327575] (fast_lio) StdoutLine: {'line': b'-- Found PCL_MODELER: /usr/include/pcl-1.12\n'}
+[3.327890] (fast_lio) StdoutLine: {'line': b'-- Found PCL_POINT_CLOUD_EDITOR: /usr/include/pcl-1.12\n'}
+[3.328761] (fast_lio) StdoutLine: {'line': b'-- Found PCL_OUTOFCORE: /usr/lib/x86_64-linux-gnu/libpcl_outofcore.so\n'}
+[3.329688] (fast_lio) StdoutLine: {'line': b'-- Found PCL_PEOPLE: /usr/lib/x86_64-linux-gnu/libpcl_people.so\n'}
+[3.372534] (fast_lio) StdoutLine: {'line': b'-- Found eigen3_cmake_module: 0.1.1 (/opt/ros/humble/share/eigen3_cmake_module/cmake)\n'}
+[3.373590] (fast_lio) StdoutLine: {'line': b'-- Found Eigen3: TRUE (found version "3.4.0")\n'}
+[3.373712] (fast_lio) StdoutLine: {'line': b'-- Ensuring Eigen3 include directory is part of orocos-kdl CMake target\n'}
+[3.406340] (-) TimerEvent: {}
+[3.461964] (fast_lio) StdoutLine: {'line': b'-- Found livox_ros_driver2: 1.0.0 (/home/pgd/Workspace/rmos-odom/ws_livox/install/livox_ros_driver2/share/livox_ros_driver2/cmake)\n'}
+[3.484205] (fast_lio) StdoutLine: {'line': b'-- Found rosidl_default_generators: 1.2.0 (/opt/ros/humble/share/rosidl_default_generators/cmake)\n'}
+[3.491867] (fast_lio) StderrLine: {'line': b'\x1b[33mCMake Warning (dev) at CMakeLists.txt:84 (find_package):\n'}
+[3.491985] (fast_lio) StderrLine: {'line': b'  Policy CMP0074 is not set: find_package uses <PackageName>_ROOT variables.\n'}
+[3.492050] (fast_lio) StderrLine: {'line': b'  Run "cmake --help-policy CMP0074" for policy details.  Use the cmake_policy\n'}
+[3.492215] (fast_lio) StderrLine: {'line': b'  command to set the policy and suppress this warning.\n'}
+[3.492332] (fast_lio) StderrLine: {'line': b'\n'}
+[3.492423] (fast_lio) StderrLine: {'line': b'  CMake variable PCL_ROOT is set to:\n'}
+[3.492506] (fast_lio) StderrLine: {'line': b'\n'}
+[3.492586] (fast_lio) StderrLine: {'line': b'    /usr\n'}
+[3.492663] (fast_lio) StderrLine: {'line': b'\n'}
+[3.492738] (fast_lio) StderrLine: {'line': b'  For compatibility, CMake is ignoring the variable.\n'}
+[3.492841] (fast_lio) StderrLine: {'line': b'This warning is for project developers.  Use -Wno-dev to suppress it.\n'}
+[3.492920] (fast_lio) StderrLine: {'line': b'\x1b[0m\n'}
+[3.499659] (fast_lio) StderrLine: {'line': b'\x1b[0mEigen:/usr/include/eigen3\x1b[0m\n'}
+[3.499839] (fast_lio) StdoutLine: {'line': b'-- PCL: /usr/include/pcl-1.12\n'}
+[3.506452] (-) TimerEvent: {}
+[3.606739] (-) TimerEvent: {}
+[3.707058] (-) TimerEvent: {}
+[3.807313] (-) TimerEvent: {}
+[3.818565] (fast_lio) StdoutLine: {'line': b'-- Found ament_cmake_ros: 0.10.0 (/opt/ros/humble/share/ament_cmake_ros/cmake)\n'}
+[3.907411] (-) TimerEvent: {}
+[4.007726] (-) TimerEvent: {}
+[4.108102] (-) TimerEvent: {}
+[4.208361] (-) TimerEvent: {}
+[4.308653] (-) TimerEvent: {}
+[4.395525] (fast_lio) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[4.408781] (-) TimerEvent: {}
+[4.509086] (-) TimerEvent: {}
+[4.609398] (-) TimerEvent: {}
+[4.622813] (fast_lio) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[4.624660] (fast_lio) StderrLine: {'line': b'\x1b[33mCMake Warning (dev) at /opt/ros/humble/share/rosidl_generator_py/cmake/rosidl_generator_py_generate_interfaces.cmake:20 (find_package):\n'}
+[4.624783] (fast_lio) StderrLine: {'line': b'  Policy CMP0148 is not set: The FindPythonInterp and FindPythonLibs modules\n'}
+[4.624839] (fast_lio) StderrLine: {'line': b'  are removed.  Run "cmake --help-policy CMP0148" for policy details.  Use\n'}
+[4.624882] (fast_lio) StderrLine: {'line': b'  the cmake_policy command to set the policy and suppress this warning.\n'}
+[4.624923] (fast_lio) StderrLine: {'line': b'\n'}
+[4.624962] (fast_lio) StderrLine: {'line': b'Call Stack (most recent call first):\n'}
+[4.625003] (fast_lio) StderrLine: {'line': b'  /opt/ros/humble/share/ament_cmake_core/cmake/core/ament_execute_extensions.cmake:48 (include)\n'}
+[4.625040] (fast_lio) StderrLine: {'line': b'  /opt/ros/humble/share/rosidl_cmake/cmake/rosidl_generate_interfaces.cmake:286 (ament_execute_extensions)\n'}
+[4.625078] (fast_lio) StderrLine: {'line': b'  CMakeLists.txt:93 (rosidl_generate_interfaces)\n'}
+[4.625114] (fast_lio) StderrLine: {'line': b'This warning is for project developers.  Use -Wno-dev to suppress it.\n'}
+[4.625150] (fast_lio) StderrLine: {'line': b'\x1b[0m\n'}
+[4.643045] (fast_lio) StdoutLine: {'line': b'-- Found PythonInterp: /usr/bin/python3 (found suitable version "3.10.12", minimum required is "3.6")\n'}
+[4.644642] (fast_lio) StdoutLine: {'line': b'-- Found python_cmake_module: 0.10.0 (/opt/ros/humble/share/python_cmake_module/cmake)\n'}
+[4.645317] (fast_lio) StderrLine: {'line': b'\x1b[33mCMake Warning (dev) at /opt/ros/humble/share/python_cmake_module/cmake/Modules/FindPythonExtra.cmake:52 (find_package):\n'}
+[4.645435] (fast_lio) StderrLine: {'line': b'  Policy CMP0148 is not set: The FindPythonInterp and FindPythonLibs modules\n'}
+[4.645526] (fast_lio) StderrLine: {'line': b'  are removed.  Run "cmake --help-policy CMP0148" for policy details.  Use\n'}
+[4.645606] (fast_lio) StderrLine: {'line': b'  the cmake_policy command to set the policy and suppress this warning.\n'}
+[4.645693] (fast_lio) StderrLine: {'line': b'\n'}
+[4.645775] (fast_lio) StderrLine: {'line': b'Call Stack (most recent call first):\n'}
+[4.645863] (fast_lio) StderrLine: {'line': b'  /opt/ros/humble/share/rosidl_generator_py/cmake/rosidl_generator_py_generate_interfaces.cmake:23 (find_package)\n'}
+[4.645936] (fast_lio) StderrLine: {'line': b'  /opt/ros/humble/share/ament_cmake_core/cmake/core/ament_execute_extensions.cmake:48 (include)\n'}
+[4.646009] (fast_lio) StderrLine: {'line': b'  /opt/ros/humble/share/rosidl_cmake/cmake/rosidl_generate_interfaces.cmake:286 (ament_execute_extensions)\n'}
+[4.646078] (fast_lio) StderrLine: {'line': b'  CMakeLists.txt:93 (rosidl_generate_interfaces)\n'}
+[4.646136] (fast_lio) StderrLine: {'line': b'This warning is for project developers.  Use -Wno-dev to suppress it.\n'}
+[4.646173] (fast_lio) StderrLine: {'line': b'\x1b[0m\n'}
+[4.663636] (fast_lio) StderrLine: {'line': b'\x1b[33mCMake Warning (dev) at /opt/ros/humble/share/python_cmake_module/cmake/Modules/FindPythonExtra.cmake:140 (find_package):\n'}
+[4.663846] (fast_lio) StderrLine: {'line': b'  Policy CMP0148 is not set: The FindPythonInterp and FindPythonLibs modules\n'}
+[4.663938] (fast_lio) StderrLine: {'line': b'  are removed.  Run "cmake --help-policy CMP0148" for policy details.  Use\n'}
+[4.664013] (fast_lio) StderrLine: {'line': b'  the cmake_policy command to set the policy and suppress this warning.\n'}
+[4.664089] (fast_lio) StderrLine: {'line': b'\n'}
+[4.664161] (fast_lio) StderrLine: {'line': b'Call Stack (most recent call first):\n'}
+[4.664232] (fast_lio) StderrLine: {'line': b'  /opt/ros/humble/share/rosidl_generator_py/cmake/rosidl_generator_py_generate_interfaces.cmake:23 (find_package)\n'}
+[4.664301] (fast_lio) StderrLine: {'line': b'  /opt/ros/humble/share/ament_cmake_core/cmake/core/ament_execute_extensions.cmake:48 (include)\n'}
+[4.664372] (fast_lio) StderrLine: {'line': b'  /opt/ros/humble/share/rosidl_cmake/cmake/rosidl_generate_interfaces.cmake:286 (ament_execute_extensions)\n'}
+[4.664456] (fast_lio) StderrLine: {'line': b'  CMakeLists.txt:93 (rosidl_generate_interfaces)\n'}
+[4.664525] (fast_lio) StderrLine: {'line': b'This warning is for project developers.  Use -Wno-dev to suppress it.\n'}
+[4.664593] (fast_lio) StderrLine: {'line': b'\x1b[0m\n'}
+[4.665353] (fast_lio) StdoutLine: {'line': b'-- Found PythonLibs: /usr/lib/x86_64-linux-gnu/libpython3.10.so (found suitable version "3.10.12", minimum required is "3.5")\n'}
+[4.665513] (fast_lio) StdoutLine: {'line': b'-- Using PYTHON_EXECUTABLE: /usr/bin/python3\n'}
+[4.665658] (fast_lio) StdoutLine: {'line': b'-- Using PYTHON_INCLUDE_DIRS: /usr/include/python3.10\n'}
+[4.665749] (fast_lio) StdoutLine: {'line': b'-- Using PYTHON_LIBRARIES: /usr/lib/x86_64-linux-gnu/libpython3.10.so\n'}
+[4.683650] (fast_lio) StdoutLine: {'line': b'-- Found PythonExtra: .so\n'}
+[4.709503] (-) TimerEvent: {}
+[4.726942] (fast_lio) StdoutLine: {'line': b'-- Configuring done (4.7s)\n'}
+[4.809634] (-) TimerEvent: {}
+[4.813683] (fast_lio) StdoutLine: {'line': b'-- Generating done (0.1s)\n'}
+[4.823502] (fast_lio) StdoutLine: {'line': b'-- Build files have been written to: /home/pgd/Workspace/rmos-odom/FAST_LIO-ROS2/build/fast_lio\n'}
+[4.843494] (fast_lio) CommandEnded: {'returncode': 0}
+[4.844210] (fast_lio) JobProgress: {'identifier': 'fast_lio', 'progress': 'build'}
+[4.845485] (fast_lio) Command: {'cmd': ['/usr/local/bin/cmake', '--build', '/home/pgd/Workspace/rmos-odom/FAST_LIO-ROS2/build/fast_lio', '--', '-j16', '-l16'], 'cwd': '/home/pgd/Workspace/rmos-odom/FAST_LIO-ROS2/build/fast_lio', 'env': OrderedDict([('GJS_DEBUG_TOPICS', 'JS ERROR;JS LOG'), ('LESSOPEN', '| /usr/bin/lesspipe %s'), ('LANGUAGE', 'zh_CN:en_US:en'), ('USER', 'pgd'), ('LC_TIME', 'zh_CN.UTF-8'), ('XDG_SESSION_TYPE', 'wayland'), ('GIT_ASKPASS', '/usr/share/code/resources/app/extensions/git/dist/askpass.sh'), ('SHLVL', '2'), ('LD_LIBRARY_PATH', '/opt/intel/openvino_2025.0.0/runtime/3rdparty/tbb/lib:/opt/intel/openvino_2025.0.0/runtime/lib/intel64:/opt/intel/openvino_2025.0.0/runtime/3rdparty/tbb/lib:/opt/intel/openvino_2025.0.0/runtime/lib/intel64:/home/pgd/Workspace/RMUA/RMUA2025/devel/lib:/opt/intel/openvino_2025.0.0/runtime/3rdparty/tbb/lib:/opt/intel/openvino_2025.0.0/runtime/lib/intel64:/opt/intel/openvino_2025.0.0/runtime/3rdparty/tbb/lib:/opt/intel/openvino_2025.0.0/runtime/lib/intel64:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/opt/openvdb_vendor/lib:/opt/ros/humble/lib'), ('TBB_DIR', '/opt/intel/openvino_2025.0.0/runtime/3rdparty/tbb/lib/cmake/TBB'), ('HOME', '/home/pgd'), ('CHROME_DESKTOP', 'code.desktop'), ('OLDPWD', '/home/pgd/Workspace/rmos-odom/ws_livox/src/livox_ros_driver2'), ('TERM_PROGRAM_VERSION', '1.99.3'), ('DESKTOP_SESSION', 'ubuntu'), ('GIO_LAUNCHED_DESKTOP_FILE', '/usr/share/applications/code.desktop'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('INTEL_OPENVINO_DIR', '/opt/intel/openvino_2025.0.0'), ('VSCODE_GIT_ASKPASS_MAIN', '/usr/share/code/resources/app/extensions/git/dist/askpass-main.js'), ('LC_MONETARY', 'zh_CN.UTF-8'), ('VSCODE_GIT_ASKPASS_NODE', '/usr/share/code/code'), ('MANAGERPID', '2721'), ('SYSTEMD_EXEC_PID', '2930'), ('IM_CONFIG_CHECK_ENV', '1'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('GIO_LAUNCHED_DESKTOP_FILE_PID', '3758'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('ROS_DISTRO', 'humble'), ('GTK_IM_MODULE', 'fcitx'), ('LOGNAME', 'pgd'), ('JOURNAL_STREAM', '8:22111'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('PKG_CONFIG_PATH', '/opt/intel/openvino_2025.0.0/runtime/lib/intel64/pkgconfig:/opt/intel/openvino_2025.0.0/runtime/lib/intel64/pkgconfig:/home/pgd/Workspace/RMUA/RMUA2025/devel/lib/pkgconfig:/opt/intel/openvino_2025.0.0/runtime/lib/intel64/pkgconfig:/opt/intel/openvino_2025.0.0/runtime/lib/intel64/pkgconfig'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'pgd'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin:/home/pgd/.config/Code/User/globalStorage/github.copilot-chat/debugCommand'), ('SESSION_MANAGER', 'local/pgd-ASUS-TUF-Gaming-A15-FA507NU-FA507NU:@/tmp/.ICE-unix/2902,unix/pgd-ASUS-TUF-Gaming-A15-FA507NU-FA507NU:/tmp/.ICE-unix/2902'), ('INVOCATION_ID', '25e847f420344fc8a9eca273d4a8e6c7'), ('PAPERSIZE', 'a4'), ('XDG_MENU_PREFIX', 'gnome-'), ('LC_ADDRESS', 'zh_CN.UTF-8'), ('GNOME_SETUP_DISPLAY', ':1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('GDK_BACKEND', 'x11'), ('DISPLAY', ':0'), ('LANG', 'zh_CN.UTF-8'), ('XDG_CURRENT_DESKTOP', 'Unity'), ('LC_TELEPHONE', 'zh_CN.UTF-8'), ('XMODIFIERS', '@im=fcitx'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.SDGG52'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('VSCODE_GIT_IPC_HANDLE', '/run/user/1000/vscode-git-4f0b7627b7.sock'), ('TERM_PROGRAM', 'vscode'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/opt/ros/humble'), ('ORIGINAL_XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('SHELL', '/bin/bash'), ('LC_NAME', 'zh_CN.UTF-8'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('LC_MEASUREMENT', 'zh_CN.UTF-8'), ('GJS_DEBUG_OUTPUT', 'stderr'), ('LC_IDENTIFICATION', 'zh_CN.UTF-8'), ('VSCODE_GIT_ASKPASS_EXTRA_ARGS', ''), ('QT_IM_MODULE', 'fcitx'), ('PWD', '/home/pgd/Workspace/rmos-odom/FAST_LIO-ROS2/build/fast_lio'), ('LC_ALL', 'en_US.UTF-8'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('CLUTTER_IM_MODULE', 'fcitx'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop:/opt/apps/amber-ce-bookworm/files/ace-env/amber-ce-tools/data-dir/'), ('PYTHONPATH', '/opt/intel/openvino_2025.0.0/python:/opt/intel/openvino_2025.0.0/python/python3:/opt/intel/openvino_2025.0.0/python:/opt/intel/openvino_2025.0.0/python/python3:/home/pgd/Workspace/RMUA/RMUA2025/devel/lib/python3/dist-packages:/opt/intel/openvino_2025.0.0/python:/opt/intel/openvino_2025.0.0/python/python3:/opt/intel/openvino_2025.0.0/python:/opt/intel/openvino_2025.0.0/python/python3:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('LC_NUMERIC', 'zh_CN.UTF-8'), ('LC_PAPER', 'zh_CN.UTF-8'), ('COLCON', '1'), ('OpenVINO_DIR', '/opt/intel/openvino_2025.0.0/runtime/cmake'), ('CMAKE_PREFIX_PATH', '/opt/ros/humble:/home/pgd/Workspace/RMUA/RMUA2025/devel')]), 'shell': False}
+[4.873179] (fast_lio) StdoutLine: {'line': b'[  2%] \x1b[34m\x1b[1mGenerating C code for ROS interfaces\x1b[0m\n'}
+[4.878190] (fast_lio) StdoutLine: {'line': b'[  5%] \x1b[34m\x1b[1mGenerating C++ code for ROS interfaces\x1b[0m\n'}
+[4.881704] (fast_lio) StdoutLine: {'line': b'[  5%] Built target ament_cmake_python_copy_fast_lio\n'}
+[4.909732] (-) TimerEvent: {}
+[5.010062] (-) TimerEvent: {}
+[5.074510] (fast_lio) StdoutLine: {'line': b'running egg_info\n'}
+[5.075147] (fast_lio) StdoutLine: {'line': b'creating fast_lio.egg-info\n'}
+[5.075349] (fast_lio) StdoutLine: {'line': b'writing fast_lio.egg-info/PKG-INFO\n'}
+[5.075475] (fast_lio) StdoutLine: {'line': b'writing dependency_links to fast_lio.egg-info/dependency_links.txt\n'}
+[5.075615] (fast_lio) StdoutLine: {'line': b'writing top-level names to fast_lio.egg-info/top_level.txt\n'}
+[5.075793] (fast_lio) StdoutLine: {'line': b"writing manifest file 'fast_lio.egg-info/SOURCES.txt'\n"}
+[5.077789] (fast_lio) StdoutLine: {'line': b"reading manifest file 'fast_lio.egg-info/SOURCES.txt'\n"}
+[5.078249] (fast_lio) StdoutLine: {'line': b"writing manifest file 'fast_lio.egg-info/SOURCES.txt'\n"}
+[5.110174] (-) TimerEvent: {}
+[5.113344] (fast_lio) StdoutLine: {'line': b'[  5%] Built target ament_cmake_python_build_fast_lio_egg\n'}
+[5.113614] (fast_lio) StdoutLine: {'line': b'[  5%] Built target fast_lio__cpp\n'}
+[5.113959] (fast_lio) StdoutLine: {'line': b'[  8%] \x1b[32mBuilding C object CMakeFiles/fast_lio__rosidl_generator_c.dir/rosidl_generator_c/fast_lio/msg/detail/pose6_d__functions.c.o\x1b[0m\n'}
+[5.118799] (fast_lio) StdoutLine: {'line': b'[ 11%] \x1b[34m\x1b[1mGenerating C++ type support dispatch for ROS interfaces\x1b[0m\n'}
+[5.119004] (fast_lio) StdoutLine: {'line': b'[ 14%] \x1b[34m\x1b[1mGenerating C++ introspection for ROS interfaces\x1b[0m\n'}
+[5.119146] (fast_lio) StdoutLine: {'line': b'[ 17%] \x1b[34m\x1b[1mGenerating C++ type support for eProsima Fast-RTPS\x1b[0m\n'}
+[5.201249] (fast_lio) StdoutLine: {'line': b'[ 20%] \x1b[32m\x1b[1mLinking C shared library libfast_lio__rosidl_generator_c.so\x1b[0m\n'}
+[5.210291] (-) TimerEvent: {}
+[5.228702] (fast_lio) StdoutLine: {'line': b'[ 20%] Built target fast_lio__rosidl_generator_c\n'}
+[5.234040] (fast_lio) StdoutLine: {'line': b'[ 28%] \x1b[34m\x1b[1mGenerating C introspection for ROS interfaces\x1b[0m\n'}
+[5.234245] (fast_lio) StdoutLine: {'line': b'[ 28%] \x1b[34m\x1b[1mGenerating C type support dispatch for ROS interfaces\x1b[0m\n'}
+[5.234346] (fast_lio) StdoutLine: {'line': b'[ 28%] \x1b[34m\x1b[1mGenerating C type support for eProsima Fast-RTPS\x1b[0m\n'}
+[5.310427] (-) TimerEvent: {}
+[5.342374] (fast_lio) StdoutLine: {'line': b'[ 31%] \x1b[32mBuilding CXX object CMakeFiles/fast_lio__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/fast_lio/msg/pose6_d__type_support.cpp.o\x1b[0m\n'}
+[5.350807] (fast_lio) StdoutLine: {'line': b'[ 34%] \x1b[32mBuilding CXX object CMakeFiles/fast_lio__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/fast_lio/msg/detail/pose6_d__type_support.cpp.o\x1b[0m\n'}
+[5.355684] (fast_lio) StdoutLine: {'line': b'[ 37%] \x1b[32mBuilding CXX object CMakeFiles/fast_lio__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/fast_lio/msg/detail/dds_fastrtps/pose6_d__type_support.cpp.o\x1b[0m\n'}
+[5.410532] (-) TimerEvent: {}
+[5.467805] (fast_lio) StdoutLine: {'line': b'[ 40%] \x1b[32mBuilding CXX object CMakeFiles/fast_lio__rosidl_typesupport_c.dir/rosidl_typesupport_c/fast_lio/msg/pose6_d__type_support.cpp.o\x1b[0m\n'}
+[5.484300] (fast_lio) StdoutLine: {'line': b'[ 42%] \x1b[32mBuilding C object CMakeFiles/fast_lio__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/fast_lio/msg/detail/pose6_d__type_support.c.o\x1b[0m\n'}
+[5.484973] (fast_lio) StdoutLine: {'line': b'[ 45%] \x1b[32mBuilding CXX object CMakeFiles/fast_lio__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/fast_lio/msg/detail/pose6_d__type_support_c.cpp.o\x1b[0m\n'}
+[5.506573] (fast_lio) StdoutLine: {'line': b'[ 48%] \x1b[32m\x1b[1mLinking CXX shared library libfast_lio__rosidl_typesupport_c.so\x1b[0m\n'}
+[5.510668] (-) TimerEvent: {}
+[5.536154] (fast_lio) StdoutLine: {'line': b'[ 51%] \x1b[32m\x1b[1mLinking C shared library libfast_lio__rosidl_typesupport_introspection_c.so\x1b[0m\n'}
+[5.539679] (fast_lio) StdoutLine: {'line': b'[ 51%] Built target fast_lio__rosidl_typesupport_c\n'}
+[5.556511] (fast_lio) StdoutLine: {'line': b'[ 51%] Built target fast_lio__rosidl_typesupport_introspection_c\n'}
+[5.573182] (fast_lio) StdoutLine: {'line': b'[ 54%] \x1b[32m\x1b[1mLinking CXX shared library libfast_lio__rosidl_typesupport_cpp.so\x1b[0m\n'}
+[5.603884] (fast_lio) StdoutLine: {'line': b'[ 54%] Built target fast_lio__rosidl_typesupport_cpp\n'}
+[5.610774] (-) TimerEvent: {}
+[5.618070] (fast_lio) StdoutLine: {'line': b'[ 60%] \x1b[32mBuilding CXX object CMakeFiles/fastlio_mapping.dir/include/ikd-Tree/ikd_Tree.cpp.o\x1b[0m\n'}
+[5.618467] (fast_lio) StdoutLine: {'line': b'[ 60%] \x1b[32mBuilding CXX object CMakeFiles/fastlio_mapping.dir/src/laserMapping.cpp.o\x1b[0m\n'}
+[5.618626] (fast_lio) StdoutLine: {'line': b'[ 62%] \x1b[32mBuilding CXX object CMakeFiles/fastlio_mapping.dir/src/preprocess.cpp.o\x1b[0m\n'}
+[5.686251] (fast_lio) StdoutLine: {'line': b'[ 65%] \x1b[32m\x1b[1mLinking CXX shared library libfast_lio__rosidl_typesupport_introspection_cpp.so\x1b[0m\n'}
+[5.697297] (fast_lio) StdoutLine: {'line': b'[ 68%] \x1b[32m\x1b[1mLinking CXX shared library libfast_lio__rosidl_typesupport_fastrtps_cpp.so\x1b[0m\n'}
+[5.710837] (-) TimerEvent: {}
+[5.715404] (fast_lio) StdoutLine: {'line': b'[ 68%] Built target fast_lio__rosidl_typesupport_introspection_cpp\n'}
+[5.774105] (fast_lio) StdoutLine: {'line': b'[ 71%] \x1b[32m\x1b[1mLinking CXX shared library libfast_lio__rosidl_typesupport_fastrtps_c.so\x1b[0m\n'}
+[5.776337] (fast_lio) StdoutLine: {'line': b'[ 71%] Built target fast_lio__rosidl_typesupport_fastrtps_cpp\n'}
+[5.810954] (-) TimerEvent: {}
+[5.837266] (fast_lio) StdoutLine: {'line': b'[ 71%] Built target fast_lio__rosidl_typesupport_fastrtps_c\n'}
+[5.848851] (fast_lio) StdoutLine: {'line': b'[ 71%] Built target fast_lio\n'}
+[5.861463] (fast_lio) StdoutLine: {'line': b'[ 74%] \x1b[34m\x1b[1mGenerating Python code for ROS interfaces\x1b[0m\n'}
+[5.911048] (-) TimerEvent: {}
+[6.011366] (-) TimerEvent: {}
+[6.111683] (-) TimerEvent: {}
+[6.212007] (-) TimerEvent: {}
+[6.232943] (fast_lio) StdoutLine: {'line': b'[ 74%] Built target fast_lio__py\n'}
+[6.244358] (fast_lio) StdoutLine: {'line': b'[ 77%] \x1b[32mBuilding C object CMakeFiles/fast_lio__rosidl_generator_py.dir/rosidl_generator_py/fast_lio/msg/_pose6_d_s.c.o\x1b[0m\n'}
+[6.312150] (-) TimerEvent: {}
+[6.351470] (fast_lio) StdoutLine: {'line': b'[ 80%] \x1b[32m\x1b[1mLinking C shared library rosidl_generator_py/fast_lio/libfast_lio__rosidl_generator_py.so\x1b[0m\n'}
+[6.381178] (fast_lio) StdoutLine: {'line': b'[ 80%] Built target fast_lio__rosidl_generator_py\n'}
+[6.392646] (fast_lio) StdoutLine: {'line': b'[ 88%] \x1b[32mBuilding C object CMakeFiles/fast_lio__rosidl_typesupport_fastrtps_c__pyext.dir/rosidl_generator_py/fast_lio/_fast_lio_s.ep.rosidl_typesupport_fastrtps_c.c.o\x1b[0m\n'}
+[6.392860] (fast_lio) StdoutLine: {'line': b'[ 88%] \x1b[32mBuilding C object CMakeFiles/fast_lio__rosidl_typesupport_c__pyext.dir/rosidl_generator_py/fast_lio/_fast_lio_s.ep.rosidl_typesupport_c.c.o\x1b[0m\n'}
+[6.392927] (fast_lio) StdoutLine: {'line': b'[ 88%] \x1b[32mBuilding C object CMakeFiles/fast_lio__rosidl_typesupport_introspection_c__pyext.dir/rosidl_generator_py/fast_lio/_fast_lio_s.ep.rosidl_typesupport_introspection_c.c.o\x1b[0m\n'}
+[6.412259] (-) TimerEvent: {}
+[6.478978] (fast_lio) StdoutLine: {'line': b'[ 94%] \x1b[32m\x1b[1mLinking C shared library rosidl_generator_py/fast_lio/fast_lio_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so\x1b[0m\n'}
+[6.479239] (fast_lio) StdoutLine: {'line': b'[ 94%] \x1b[32m\x1b[1mLinking C shared library rosidl_generator_py/fast_lio/fast_lio_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so\x1b[0m\n'}
+[6.485752] (fast_lio) StdoutLine: {'line': b'[ 97%] \x1b[32m\x1b[1mLinking C shared library rosidl_generator_py/fast_lio/fast_lio_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so\x1b[0m\n'}
+[6.502495] (fast_lio) StdoutLine: {'line': b'[ 97%] Built target fast_lio__rosidl_typesupport_c__pyext\n'}
+[6.503001] (fast_lio) StdoutLine: {'line': b'[ 97%] Built target fast_lio__rosidl_typesupport_introspection_c__pyext\n'}
+[6.512366] (-) TimerEvent: {}
+[6.514489] (fast_lio) StdoutLine: {'line': b'[ 97%] Built target fast_lio__rosidl_typesupport_fastrtps_c__pyext\n'}
+[6.612482] (-) TimerEvent: {}
+[6.712807] (-) TimerEvent: {}
+[6.813176] (-) TimerEvent: {}
+[6.913549] (-) TimerEvent: {}
+[7.013899] (-) TimerEvent: {}
+[7.114221] (-) TimerEvent: {}
+[7.214593] (-) TimerEvent: {}
+[7.314966] (-) TimerEvent: {}
+[7.415420] (-) TimerEvent: {}
+[7.515765] (-) TimerEvent: {}
+[7.616080] (-) TimerEvent: {}
+[7.716444] (-) TimerEvent: {}
+[7.816823] (-) TimerEvent: {}
+[7.917164] (-) TimerEvent: {}
+[8.017473] (-) TimerEvent: {}
+[8.117834] (-) TimerEvent: {}
+[8.218219] (-) TimerEvent: {}
+[8.318581] (-) TimerEvent: {}
+[8.418976] (-) TimerEvent: {}
+[8.519300] (-) TimerEvent: {}
+[8.619610] (-) TimerEvent: {}
+[8.719953] (-) TimerEvent: {}
+[8.820331] (-) TimerEvent: {}
+[8.920661] (-) TimerEvent: {}
+[9.021037] (-) TimerEvent: {}
+[9.121372] (-) TimerEvent: {}
+[9.221724] (-) TimerEvent: {}
+[9.322130] (-) TimerEvent: {}
+[9.422499] (-) TimerEvent: {}
+[9.522860] (-) TimerEvent: {}
+[9.623229] (-) TimerEvent: {}
+[9.723591] (-) TimerEvent: {}
+[9.823974] (-) TimerEvent: {}
+[9.924307] (-) TimerEvent: {}
+[10.024617] (-) TimerEvent: {}
+[10.124994] (-) TimerEvent: {}
+[10.225351] (-) TimerEvent: {}
+[10.325713] (-) TimerEvent: {}
+[10.426056] (-) TimerEvent: {}
+[10.526417] (-) TimerEvent: {}
+[10.626788] (-) TimerEvent: {}
+[10.727163] (-) TimerEvent: {}
+[10.827536] (-) TimerEvent: {}
+[10.927928] (-) TimerEvent: {}
+[11.028182] (-) TimerEvent: {}
+[11.034825] (fast_lio) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/usr/include/boost/smart_ptr/detail/sp_thread_sleep.hpp:22\x1b[m\x1b[K,\n'}
+[11.035050] (fast_lio) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/usr/include/boost/smart_ptr/detail/yield_k.hpp:23\x1b[m\x1b[K,\n'}
+[11.035135] (fast_lio) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/usr/include/boost/smart_ptr/detail/spinlock_gcc_atomic.hpp:14\x1b[m\x1b[K,\n'}
+[11.035181] (fast_lio) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/usr/include/boost/smart_ptr/detail/spinlock.hpp:42\x1b[m\x1b[K,\n'}
+[11.035222] (fast_lio) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/usr/include/boost/smart_ptr/detail/spinlock_pool.hpp:25\x1b[m\x1b[K,\n'}
+[11.035261] (fast_lio) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/usr/include/boost/smart_ptr/shared_ptr.hpp:29\x1b[m\x1b[K,\n'}
+[11.035314] (fast_lio) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/usr/include/boost/shared_ptr.hpp:17\x1b[m\x1b[K,\n'}
+[11.035355] (fast_lio) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/usr/include/boost/date_time/microsec_time_clock.hpp:18\x1b[m\x1b[K,\n'}
+[11.035394] (fast_lio) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/usr/include/boost/interprocess/detail/posix_time_types_wrk.hpp:31\x1b[m\x1b[K,\n'}
+[11.035432] (fast_lio) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/usr/include/boost/interprocess/detail/os_thread_functions.hpp:36\x1b[m\x1b[K,\n'}
+[11.035470] (fast_lio) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/usr/include/boost/interprocess/sync/file_lock.hpp:26\x1b[m\x1b[K,\n'}
+[11.035507] (fast_lio) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/usr/include/pcl-1.12/pcl/io/pcd_io.h:46\x1b[m\x1b[K,\n'}
+[11.035543] (fast_lio) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/pcl_conversions/pcl_conversions/pcl_conversions.h:73\x1b[m\x1b[K,\n'}
+[11.035581] (fast_lio) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/pgd/Workspace/rmos-odom/FAST_LIO-ROS2/src/IMU_Processing.hpp:18\x1b[m\x1b[K,\n'}
+[11.035625] (fast_lio) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/pgd/Workspace/rmos-odom/FAST_LIO-ROS2/src/laserMapping.cpp:47\x1b[m\x1b[K:\n'}
+[11.035660] (fast_lio) StderrLine: {'line': b'\x1b[01m\x1b[K/usr/include/boost/bind.hpp:36:1:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[K#pragma message: The practice of declaring the Bind placeholders (_1, _2, ...) in the global namespace is deprecated. Please use <boost/bind/bind.hpp> + using namespace boost::placeholders, or define BOOST_BIND_GLOBAL_PLACEHOLDERS to retain the current behavior.\x1b[m\x1b[K\xe2\x80\x99\n'}
+[11.035703] (fast_lio) StderrLine: {'line': b'   36 | \x1b[01;36m\x1b[KBOOST_PRAGMA_MESSAGE\x1b[m\x1b[K(\n'}
+[11.035740] (fast_lio) StderrLine: {'line': b'      | \x1b[01;36m\x1b[K^~~~~~~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[11.128292] (-) TimerEvent: {}
+[11.228641] (-) TimerEvent: {}
+[11.328981] (-) TimerEvent: {}
+[11.429297] (-) TimerEvent: {}
+[11.529606] (-) TimerEvent: {}
+[11.629972] (-) TimerEvent: {}
+[11.730305] (-) TimerEvent: {}
+[11.830673] (-) TimerEvent: {}
+[11.931006] (-) TimerEvent: {}
+[12.031353] (-) TimerEvent: {}
+[12.131686] (-) TimerEvent: {}
+[12.232143] (-) TimerEvent: {}
+[12.332492] (-) TimerEvent: {}
+[12.432841] (-) TimerEvent: {}
+[12.533193] (-) TimerEvent: {}
+[12.633547] (-) TimerEvent: {}
+[12.733893] (-) TimerEvent: {}
+[12.834245] (-) TimerEvent: {}
+[12.934600] (-) TimerEvent: {}
+[13.034964] (-) TimerEvent: {}
+[13.135318] (-) TimerEvent: {}
+[13.235675] (-) TimerEvent: {}
+[13.336047] (-) TimerEvent: {}
+[13.436817] (-) TimerEvent: {}
+[13.537522] (-) TimerEvent: {}
+[13.637880] (-) TimerEvent: {}
+[13.738232] (-) TimerEvent: {}
+[13.838510] (-) TimerEvent: {}
+[13.938845] (-) TimerEvent: {}
+[14.039141] (-) TimerEvent: {}
+[14.139541] (-) TimerEvent: {}
+[14.239904] (-) TimerEvent: {}
+[14.340268] (-) TimerEvent: {}
+[14.440637] (-) TimerEvent: {}
+[14.541016] (-) TimerEvent: {}
+[14.641350] (-) TimerEvent: {}
+[14.741621] (-) TimerEvent: {}
+[14.841943] (-) TimerEvent: {}
+[14.942277] (-) TimerEvent: {}
+[15.042637] (-) TimerEvent: {}
+[15.142999] (-) TimerEvent: {}
+[15.243339] (-) TimerEvent: {}
+[15.343687] (-) TimerEvent: {}
+[15.444069] (-) TimerEvent: {}
+[15.544429] (-) TimerEvent: {}
+[15.644755] (-) TimerEvent: {}
+[15.745109] (-) TimerEvent: {}
+[15.845472] (-) TimerEvent: {}
+[15.945888] (-) TimerEvent: {}
+[16.046235] (-) TimerEvent: {}
+[16.146535] (-) TimerEvent: {}
+[16.246854] (-) TimerEvent: {}
+[16.347202] (-) TimerEvent: {}
+[16.447557] (-) TimerEvent: {}
+[16.547919] (-) TimerEvent: {}
+[16.648264] (-) TimerEvent: {}
+[16.748605] (-) TimerEvent: {}
+[16.849030] (-) TimerEvent: {}
+[16.949375] (-) TimerEvent: {}
+[17.049710] (-) TimerEvent: {}
+[17.149967] (-) TimerEvent: {}
+[17.250242] (-) TimerEvent: {}
+[17.350533] (-) TimerEvent: {}
+[17.450876] (-) TimerEvent: {}
+[17.551219] (-) TimerEvent: {}
+[17.651535] (-) TimerEvent: {}
+[17.752177] (-) TimerEvent: {}
+[17.852539] (-) TimerEvent: {}
+[17.952888] (-) TimerEvent: {}
+[18.053542] (-) TimerEvent: {}
+[18.153894] (-) TimerEvent: {}
+[18.254210] (-) TimerEvent: {}
+[18.354556] (-) TimerEvent: {}
+[18.454943] (-) TimerEvent: {}
+[18.555287] (-) TimerEvent: {}
+[18.655638] (-) TimerEvent: {}
+[18.756027] (-) TimerEvent: {}
+[18.856378] (-) TimerEvent: {}
+[18.956722] (-) TimerEvent: {}
+[19.057091] (-) TimerEvent: {}
+[19.157440] (-) TimerEvent: {}
+[19.257803] (-) TimerEvent: {}
+[19.358146] (-) TimerEvent: {}
+[19.458491] (-) TimerEvent: {}
+[19.559494] (-) TimerEvent: {}
+[19.659832] (-) TimerEvent: {}
+[19.760310] (-) TimerEvent: {}
+[19.860661] (-) TimerEvent: {}
+[19.961026] (-) TimerEvent: {}
+[20.061377] (-) TimerEvent: {}
+[20.161719] (-) TimerEvent: {}
+[20.262289] (-) TimerEvent: {}
+[20.362679] (-) TimerEvent: {}
+[20.463162] (-) TimerEvent: {}
+[20.563479] (-) TimerEvent: {}
+[20.663746] (-) TimerEvent: {}
+[20.764024] (-) TimerEvent: {}
+[20.864334] (-) TimerEvent: {}
+[20.964638] (-) TimerEvent: {}
+[21.064945] (-) TimerEvent: {}
+[21.165220] (-) TimerEvent: {}
+[21.265503] (-) TimerEvent: {}
+[21.365826] (-) TimerEvent: {}
+[21.466142] (-) TimerEvent: {}
+[21.566450] (-) TimerEvent: {}
+[21.666778] (-) TimerEvent: {}
+[21.767086] (-) TimerEvent: {}
+[21.867433] (-) TimerEvent: {}
+[21.967796] (-) TimerEvent: {}
+[22.068183] (-) TimerEvent: {}
+[22.168482] (-) TimerEvent: {}
+[22.268829] (-) TimerEvent: {}
+[22.369156] (-) TimerEvent: {}
+[22.469462] (-) TimerEvent: {}
+[22.569832] (-) TimerEvent: {}
+[22.670149] (-) TimerEvent: {}
+[22.770451] (-) TimerEvent: {}
+[22.870809] (-) TimerEvent: {}
+[22.971109] (-) TimerEvent: {}
+[23.071398] (-) TimerEvent: {}
+[23.171738] (-) TimerEvent: {}
+[23.272069] (-) TimerEvent: {}
+[23.372406] (-) TimerEvent: {}
+[23.472754] (-) TimerEvent: {}
+[23.573165] (-) TimerEvent: {}
+[23.673459] (-) TimerEvent: {}
+[23.773791] (-) TimerEvent: {}
+[23.874129] (-) TimerEvent: {}
+[23.974459] (-) TimerEvent: {}
+[24.074782] (-) TimerEvent: {}
+[24.175102] (-) TimerEvent: {}
+[24.275399] (-) TimerEvent: {}
+[24.376092] (-) TimerEvent: {}
+[24.476445] (-) TimerEvent: {}
+[24.576807] (-) TimerEvent: {}
+[24.677121] (-) TimerEvent: {}
+[24.777424] (-) TimerEvent: {}
+[24.877693] (-) TimerEvent: {}
+[24.978040] (-) TimerEvent: {}
+[25.078379] (-) TimerEvent: {}
+[25.178722] (-) TimerEvent: {}
+[25.279074] (-) TimerEvent: {}
+[25.379393] (-) TimerEvent: {}
+[25.479684] (-) TimerEvent: {}
+[25.580020] (-) TimerEvent: {}
+[25.680341] (-) TimerEvent: {}
+[25.780640] (-) TimerEvent: {}
+[25.880966] (-) TimerEvent: {}
+[25.981310] (-) TimerEvent: {}
+[26.081647] (-) TimerEvent: {}
+[26.182489] (-) TimerEvent: {}
+[26.282857] (-) TimerEvent: {}
+[26.383163] (-) TimerEvent: {}
+[26.483487] (-) TimerEvent: {}
+[26.583803] (-) TimerEvent: {}
+[26.684111] (-) TimerEvent: {}
+[26.784405] (-) TimerEvent: {}
+[26.884789] (-) TimerEvent: {}
+[26.985217] (-) TimerEvent: {}
+[27.085562] (-) TimerEvent: {}
+[27.185853] (-) TimerEvent: {}
+[27.286196] (-) TimerEvent: {}
+[27.386539] (-) TimerEvent: {}
+[27.486881] (-) TimerEvent: {}
+[27.587227] (-) TimerEvent: {}
+[27.687572] (-) TimerEvent: {}
+[27.787927] (-) TimerEvent: {}
+[27.888275] (-) TimerEvent: {}
+[27.988620] (-) TimerEvent: {}
+[28.088990] (-) TimerEvent: {}
+[28.189673] (-) TimerEvent: {}
+[28.290044] (-) TimerEvent: {}
+[28.390383] (-) TimerEvent: {}
+[28.490734] (-) TimerEvent: {}
+[28.591092] (-) TimerEvent: {}
+[28.691429] (-) TimerEvent: {}
+[28.791826] (-) TimerEvent: {}
+[28.892175] (-) TimerEvent: {}
+[28.992518] (-) TimerEvent: {}
+[29.092859] (-) TimerEvent: {}
+[29.193205] (-) TimerEvent: {}
+[29.293716] (-) TimerEvent: {}
+[29.394092] (-) TimerEvent: {}
+[29.494441] (-) TimerEvent: {}
+[29.594905] (-) TimerEvent: {}
+[29.695255] (-) TimerEvent: {}
+[29.795605] (-) TimerEvent: {}
+[29.895976] (-) TimerEvent: {}
+[29.996317] (-) TimerEvent: {}
+[30.096642] (-) TimerEvent: {}
+[30.197060] (-) TimerEvent: {}
+[30.297408] (-) TimerEvent: {}
+[30.397778] (-) TimerEvent: {}
+[30.498117] (-) TimerEvent: {}
+[30.598437] (-) TimerEvent: {}
+[30.698754] (-) TimerEvent: {}
+[30.799112] (-) TimerEvent: {}
+[30.899437] (-) TimerEvent: {}
+[30.999702] (-) TimerEvent: {}
+[31.100026] (-) TimerEvent: {}
+[31.200374] (-) TimerEvent: {}
+[31.300694] (-) TimerEvent: {}
+[31.401042] (-) TimerEvent: {}
+[31.501381] (-) TimerEvent: {}
+[31.601695] (-) TimerEvent: {}
+[31.701966] (-) TimerEvent: {}
+[31.802297] (-) TimerEvent: {}
+[31.902641] (-) TimerEvent: {}
+[32.003000] (-) TimerEvent: {}
+[32.103317] (-) TimerEvent: {}
+[32.203608] (-) TimerEvent: {}
+[32.303922] (-) TimerEvent: {}
+[32.404225] (-) TimerEvent: {}
+[32.504535] (-) TimerEvent: {}
+[32.604846] (-) TimerEvent: {}
+[32.705147] (-) TimerEvent: {}
+[32.805438] (-) TimerEvent: {}
+[32.905772] (-) TimerEvent: {}
+[33.006121] (-) TimerEvent: {}
+[33.106470] (-) TimerEvent: {}
+[33.206825] (-) TimerEvent: {}
+[33.307141] (-) TimerEvent: {}
+[33.407447] (-) TimerEvent: {}
+[33.507734] (-) TimerEvent: {}
+[33.608074] (-) TimerEvent: {}
+[33.708412] (-) TimerEvent: {}
+[33.808778] (-) TimerEvent: {}
+[33.909107] (-) TimerEvent: {}
+[34.009455] (-) TimerEvent: {}
+[34.109828] (-) TimerEvent: {}
+[34.210179] (-) TimerEvent: {}
+[34.310524] (-) TimerEvent: {}
+[34.410878] (-) TimerEvent: {}
+[34.511225] (-) TimerEvent: {}
+[34.611570] (-) TimerEvent: {}
+[34.711938] (-) TimerEvent: {}
+[34.812285] (-) TimerEvent: {}
+[34.912649] (-) TimerEvent: {}
+[35.013005] (-) TimerEvent: {}
+[35.113322] (-) TimerEvent: {}
+[35.213615] (-) TimerEvent: {}
+[35.313967] (-) TimerEvent: {}
+[35.414307] (-) TimerEvent: {}
+[35.514650] (-) TimerEvent: {}
+[35.615038] (-) TimerEvent: {}
+[35.715388] (-) TimerEvent: {}
+[35.815736] (-) TimerEvent: {}
+[35.916090] (-) TimerEvent: {}
+[36.016838] (-) TimerEvent: {}
+[36.117208] (-) TimerEvent: {}
+[36.217661] (-) TimerEvent: {}
+[36.318035] (-) TimerEvent: {}
+[36.418379] (-) TimerEvent: {}
+[36.518724] (-) TimerEvent: {}
+[36.619082] (-) TimerEvent: {}
+[36.719438] (-) TimerEvent: {}
+[36.819857] (-) TimerEvent: {}
+[36.920185] (-) TimerEvent: {}
+[37.020534] (-) TimerEvent: {}
+[37.120826] (-) TimerEvent: {}
+[37.221128] (-) TimerEvent: {}
+[37.321420] (-) TimerEvent: {}
+[37.421791] (-) TimerEvent: {}
+[37.522146] (-) TimerEvent: {}
+[37.622489] (-) TimerEvent: {}
+[37.722834] (-) TimerEvent: {}
+[37.823140] (-) TimerEvent: {}
+[37.923484] (-) TimerEvent: {}
+[38.023826] (-) TimerEvent: {}
+[38.124145] (-) TimerEvent: {}
+[38.224446] (-) TimerEvent: {}
+[38.324811] (-) TimerEvent: {}
+[38.425174] (-) TimerEvent: {}
+[38.525569] (-) TimerEvent: {}
+[38.625936] (-) TimerEvent: {}
+[38.726289] (-) TimerEvent: {}
+[38.826583] (-) TimerEvent: {}
+[38.926837] (-) TimerEvent: {}
+[39.027132] (-) TimerEvent: {}
+[39.127449] (-) TimerEvent: {}
+[39.227788] (-) TimerEvent: {}
+[39.328138] (-) TimerEvent: {}
+[39.428495] (-) TimerEvent: {}
+[39.528855] (-) TimerEvent: {}
+[39.629558] (-) TimerEvent: {}
+[39.729859] (-) TimerEvent: {}
+[39.830218] (-) TimerEvent: {}
+[39.930521] (-) TimerEvent: {}
+[40.030877] (-) TimerEvent: {}
+[40.131247] (-) TimerEvent: {}
+[40.231557] (-) TimerEvent: {}
+[40.331840] (-) TimerEvent: {}
+[40.432170] (-) TimerEvent: {}
+[40.532474] (-) TimerEvent: {}
+[40.632830] (-) TimerEvent: {}
+[40.733175] (-) TimerEvent: {}
+[40.833543] (-) TimerEvent: {}
+[40.933915] (-) TimerEvent: {}
+[41.034274] (-) TimerEvent: {}
+[41.134592] (-) TimerEvent: {}
+[41.234855] (-) TimerEvent: {}
+[41.335203] (-) TimerEvent: {}
+[41.435565] (-) TimerEvent: {}
+[41.535908] (-) TimerEvent: {}
+[41.636251] (-) TimerEvent: {}
+[41.736637] (-) TimerEvent: {}
+[41.837651] (-) TimerEvent: {}
+[41.938002] (-) TimerEvent: {}
+[42.038347] (-) TimerEvent: {}
+[42.138692] (-) TimerEvent: {}
+[42.239040] (-) TimerEvent: {}
+[42.339333] (-) TimerEvent: {}
+[42.439674] (-) TimerEvent: {}
+[42.540043] (-) TimerEvent: {}
+[42.640346] (-) TimerEvent: {}
+[42.740637] (-) TimerEvent: {}
+[42.840998] (-) TimerEvent: {}
+[42.941458] (-) TimerEvent: {}
+[43.041837] (-) TimerEvent: {}
+[43.142178] (-) TimerEvent: {}
+[43.242517] (-) TimerEvent: {}
+[43.342859] (-) TimerEvent: {}
+[43.443203] (-) TimerEvent: {}
+[43.543559] (-) TimerEvent: {}
+[43.643857] (-) TimerEvent: {}
+[43.744201] (-) TimerEvent: {}
+[43.844697] (-) TimerEvent: {}
+[43.945154] (-) TimerEvent: {}
+[44.045467] (-) TimerEvent: {}
+[44.145737] (-) TimerEvent: {}
+[44.246044] (-) TimerEvent: {}
+[44.346352] (-) TimerEvent: {}
+[44.446665] (-) TimerEvent: {}
+[44.546984] (-) TimerEvent: {}
+[44.647322] (-) TimerEvent: {}
+[44.747668] (-) TimerEvent: {}
+[44.847999] (-) TimerEvent: {}
+[44.948292] (-) TimerEvent: {}
+[45.048635] (-) TimerEvent: {}
+[45.148991] (-) TimerEvent: {}
+[45.249329] (-) TimerEvent: {}
+[45.349671] (-) TimerEvent: {}
+[45.450027] (-) TimerEvent: {}
+[45.550371] (-) TimerEvent: {}
+[45.650712] (-) TimerEvent: {}
+[45.751078] (-) TimerEvent: {}
+[45.851427] (-) TimerEvent: {}
+[45.951805] (-) TimerEvent: {}
+[46.052145] (-) TimerEvent: {}
+[46.152471] (-) TimerEvent: {}
+[46.252828] (-) TimerEvent: {}
+[46.353180] (-) TimerEvent: {}
+[46.453501] (-) TimerEvent: {}
+[46.553820] (-) TimerEvent: {}
+[46.654174] (-) TimerEvent: {}
+[46.754533] (-) TimerEvent: {}
+[46.855224] (-) TimerEvent: {}
+[46.955592] (-) TimerEvent: {}
+[47.055957] (-) TimerEvent: {}
+[47.156294] (-) TimerEvent: {}
+[47.256649] (-) TimerEvent: {}
+[47.356971] (-) TimerEvent: {}
+[47.457269] (-) TimerEvent: {}
+[47.557608] (-) TimerEvent: {}
+[47.657923] (-) TimerEvent: {}
+[47.758210] (-) TimerEvent: {}
+[47.858548] (-) TimerEvent: {}
+[47.958945] (-) TimerEvent: {}
+[48.059286] (-) TimerEvent: {}
+[48.159645] (-) TimerEvent: {}
+[48.260020] (-) TimerEvent: {}
+[48.360364] (-) TimerEvent: {}
+[48.460722] (-) TimerEvent: {}
+[48.561073] (-) TimerEvent: {}
+[48.661421] (-) TimerEvent: {}
+[48.761772] (-) TimerEvent: {}
+[48.862101] (-) TimerEvent: {}
+[48.962439] (-) TimerEvent: {}
+[49.062784] (-) TimerEvent: {}
+[49.163163] (-) TimerEvent: {}
+[49.263671] (-) TimerEvent: {}
+[49.364022] (-) TimerEvent: {}
+[49.464366] (-) TimerEvent: {}
+[49.564715] (-) TimerEvent: {}
+[49.665064] (-) TimerEvent: {}
+[49.765410] (-) TimerEvent: {}
+[49.865745] (-) TimerEvent: {}
+[49.966091] (-) TimerEvent: {}
+[50.066433] (-) TimerEvent: {}
+[50.166795] (-) TimerEvent: {}
+[50.267209] (-) TimerEvent: {}
+[50.367570] (-) TimerEvent: {}
+[50.467929] (-) TimerEvent: {}
+[50.568275] (-) TimerEvent: {}
+[50.668616] (-) TimerEvent: {}
+[50.768938] (-) TimerEvent: {}
+[50.869274] (-) TimerEvent: {}
+[50.969583] (-) TimerEvent: {}
+[51.070232] (-) TimerEvent: {}
+[51.170567] (-) TimerEvent: {}
+[51.270898] (-) TimerEvent: {}
+[51.371236] (-) TimerEvent: {}
+[51.471573] (-) TimerEvent: {}
+[51.571853] (-) TimerEvent: {}
+[51.672188] (-) TimerEvent: {}
+[51.772524] (-) TimerEvent: {}
+[51.872837] (-) TimerEvent: {}
+[51.973156] (-) TimerEvent: {}
+[52.073445] (-) TimerEvent: {}
+[52.173764] (-) TimerEvent: {}
+[52.274097] (-) TimerEvent: {}
+[52.374438] (-) TimerEvent: {}
+[52.474789] (-) TimerEvent: {}
+[52.575125] (-) TimerEvent: {}
+[52.675466] (-) TimerEvent: {}
+[52.775819] (-) TimerEvent: {}
+[52.876162] (-) TimerEvent: {}
+[52.976516] (-) TimerEvent: {}
+[53.076829] (-) TimerEvent: {}
+[53.177117] (-) TimerEvent: {}
+[53.277463] (-) TimerEvent: {}
+[53.377816] (-) TimerEvent: {}
+[53.478172] (-) TimerEvent: {}
+[53.578586] (-) TimerEvent: {}
+[53.678940] (-) TimerEvent: {}
+[53.779281] (-) TimerEvent: {}
+[53.879622] (-) TimerEvent: {}
+[53.979974] (-) TimerEvent: {}
+[54.080313] (-) TimerEvent: {}
+[54.180632] (-) TimerEvent: {}
+[54.281029] (-) TimerEvent: {}
+[54.381364] (-) TimerEvent: {}
+[54.481701] (-) TimerEvent: {}
+[54.582072] (-) TimerEvent: {}
+[54.682414] (-) TimerEvent: {}
+[54.782752] (-) TimerEvent: {}
+[54.883071] (-) TimerEvent: {}
+[54.983370] (-) TimerEvent: {}
+[55.083676] (-) TimerEvent: {}
+[55.183942] (-) TimerEvent: {}
+[55.284273] (-) TimerEvent: {}
+[55.384625] (-) TimerEvent: {}
+[55.484979] (-) TimerEvent: {}
+[55.585258] (-) TimerEvent: {}
+[55.685599] (-) TimerEvent: {}
+[55.785953] (-) TimerEvent: {}
+[55.886289] (-) TimerEvent: {}
+[55.986727] (-) TimerEvent: {}
+[56.087107] (-) TimerEvent: {}
+[56.187584] (-) TimerEvent: {}
+[56.287986] (-) TimerEvent: {}
+[56.388332] (-) TimerEvent: {}
+[56.488677] (-) TimerEvent: {}
+[56.589044] (-) TimerEvent: {}
+[56.689406] (-) TimerEvent: {}
+[56.789749] (-) TimerEvent: {}
+[56.890098] (-) TimerEvent: {}
+[56.990421] (-) TimerEvent: {}
+[57.090720] (-) TimerEvent: {}
+[57.191120] (-) TimerEvent: {}
+[57.291701] (-) TimerEvent: {}
+[57.392169] (-) TimerEvent: {}
+[57.492525] (-) TimerEvent: {}
+[57.592855] (-) TimerEvent: {}
+[57.693165] (-) TimerEvent: {}
+[57.793531] (-) TimerEvent: {}
+[57.893878] (-) TimerEvent: {}
+[57.994229] (-) TimerEvent: {}
+[58.094573] (-) TimerEvent: {}
+[58.194902] (-) TimerEvent: {}
+[58.295253] (-) TimerEvent: {}
+[58.395635] (-) TimerEvent: {}
+[58.496031] (-) TimerEvent: {}
+[58.596418] (-) TimerEvent: {}
+[58.696796] (-) TimerEvent: {}
+[58.797148] (-) TimerEvent: {}
+[58.815030] (fast_lio) StdoutLine: {'line': b'[100%] \x1b[32m\x1b[1mLinking CXX executable fastlio_mapping\x1b[0m\n'}
+[58.897276] (-) TimerEvent: {}
+[58.997629] (-) TimerEvent: {}
+[59.097989] (-) TimerEvent: {}
+[59.198358] (-) TimerEvent: {}
+[59.298714] (-) TimerEvent: {}
+[59.399091] (-) TimerEvent: {}
+[59.499427] (-) TimerEvent: {}
+[59.599727] (-) TimerEvent: {}
+[59.700075] (-) TimerEvent: {}
+[59.745401] (fast_lio) StdoutLine: {'line': b'[100%] Built target fastlio_mapping\n'}
+[59.760663] (fast_lio) CommandEnded: {'returncode': 0}
+[59.761846] (fast_lio) JobProgress: {'identifier': 'fast_lio', 'progress': 'install'}
+[59.765535] (fast_lio) Command: {'cmd': ['/usr/local/bin/cmake', '--install', '/home/pgd/Workspace/rmos-odom/FAST_LIO-ROS2/build/fast_lio'], 'cwd': '/home/pgd/Workspace/rmos-odom/FAST_LIO-ROS2/build/fast_lio', 'env': OrderedDict([('GJS_DEBUG_TOPICS', 'JS ERROR;JS LOG'), ('LESSOPEN', '| /usr/bin/lesspipe %s'), ('LANGUAGE', 'zh_CN:en_US:en'), ('USER', 'pgd'), ('LC_TIME', 'zh_CN.UTF-8'), ('XDG_SESSION_TYPE', 'wayland'), ('GIT_ASKPASS', '/usr/share/code/resources/app/extensions/git/dist/askpass.sh'), ('SHLVL', '2'), ('LD_LIBRARY_PATH', '/opt/intel/openvino_2025.0.0/runtime/3rdparty/tbb/lib:/opt/intel/openvino_2025.0.0/runtime/lib/intel64:/opt/intel/openvino_2025.0.0/runtime/3rdparty/tbb/lib:/opt/intel/openvino_2025.0.0/runtime/lib/intel64:/home/pgd/Workspace/RMUA/RMUA2025/devel/lib:/opt/intel/openvino_2025.0.0/runtime/3rdparty/tbb/lib:/opt/intel/openvino_2025.0.0/runtime/lib/intel64:/opt/intel/openvino_2025.0.0/runtime/3rdparty/tbb/lib:/opt/intel/openvino_2025.0.0/runtime/lib/intel64:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/opt/openvdb_vendor/lib:/opt/ros/humble/lib'), ('TBB_DIR', '/opt/intel/openvino_2025.0.0/runtime/3rdparty/tbb/lib/cmake/TBB'), ('HOME', '/home/pgd'), ('CHROME_DESKTOP', 'code.desktop'), ('OLDPWD', '/home/pgd/Workspace/rmos-odom/ws_livox/src/livox_ros_driver2'), ('TERM_PROGRAM_VERSION', '1.99.3'), ('DESKTOP_SESSION', 'ubuntu'), ('GIO_LAUNCHED_DESKTOP_FILE', '/usr/share/applications/code.desktop'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('INTEL_OPENVINO_DIR', '/opt/intel/openvino_2025.0.0'), ('VSCODE_GIT_ASKPASS_MAIN', '/usr/share/code/resources/app/extensions/git/dist/askpass-main.js'), ('LC_MONETARY', 'zh_CN.UTF-8'), ('VSCODE_GIT_ASKPASS_NODE', '/usr/share/code/code'), ('MANAGERPID', '2721'), ('SYSTEMD_EXEC_PID', '2930'), ('IM_CONFIG_CHECK_ENV', '1'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('GIO_LAUNCHED_DESKTOP_FILE_PID', '3758'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('ROS_DISTRO', 'humble'), ('GTK_IM_MODULE', 'fcitx'), ('LOGNAME', 'pgd'), ('JOURNAL_STREAM', '8:22111'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('PKG_CONFIG_PATH', '/opt/intel/openvino_2025.0.0/runtime/lib/intel64/pkgconfig:/opt/intel/openvino_2025.0.0/runtime/lib/intel64/pkgconfig:/home/pgd/Workspace/RMUA/RMUA2025/devel/lib/pkgconfig:/opt/intel/openvino_2025.0.0/runtime/lib/intel64/pkgconfig:/opt/intel/openvino_2025.0.0/runtime/lib/intel64/pkgconfig'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'pgd'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin:/home/pgd/.config/Code/User/globalStorage/github.copilot-chat/debugCommand'), ('SESSION_MANAGER', 'local/pgd-ASUS-TUF-Gaming-A15-FA507NU-FA507NU:@/tmp/.ICE-unix/2902,unix/pgd-ASUS-TUF-Gaming-A15-FA507NU-FA507NU:/tmp/.ICE-unix/2902'), ('INVOCATION_ID', '25e847f420344fc8a9eca273d4a8e6c7'), ('PAPERSIZE', 'a4'), ('XDG_MENU_PREFIX', 'gnome-'), ('LC_ADDRESS', 'zh_CN.UTF-8'), ('GNOME_SETUP_DISPLAY', ':1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('GDK_BACKEND', 'x11'), ('DISPLAY', ':0'), ('LANG', 'zh_CN.UTF-8'), ('XDG_CURRENT_DESKTOP', 'Unity'), ('LC_TELEPHONE', 'zh_CN.UTF-8'), ('XMODIFIERS', '@im=fcitx'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.SDGG52'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('VSCODE_GIT_IPC_HANDLE', '/run/user/1000/vscode-git-4f0b7627b7.sock'), ('TERM_PROGRAM', 'vscode'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/opt/ros/humble'), ('ORIGINAL_XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('SHELL', '/bin/bash'), ('LC_NAME', 'zh_CN.UTF-8'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('LC_MEASUREMENT', 'zh_CN.UTF-8'), ('GJS_DEBUG_OUTPUT', 'stderr'), ('LC_IDENTIFICATION', 'zh_CN.UTF-8'), ('VSCODE_GIT_ASKPASS_EXTRA_ARGS', ''), ('QT_IM_MODULE', 'fcitx'), ('PWD', '/home/pgd/Workspace/rmos-odom/FAST_LIO-ROS2/build/fast_lio'), ('LC_ALL', 'en_US.UTF-8'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('CLUTTER_IM_MODULE', 'fcitx'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop:/opt/apps/amber-ce-bookworm/files/ace-env/amber-ce-tools/data-dir/'), ('PYTHONPATH', '/opt/intel/openvino_2025.0.0/python:/opt/intel/openvino_2025.0.0/python/python3:/opt/intel/openvino_2025.0.0/python:/opt/intel/openvino_2025.0.0/python/python3:/home/pgd/Workspace/RMUA/RMUA2025/devel/lib/python3/dist-packages:/opt/intel/openvino_2025.0.0/python:/opt/intel/openvino_2025.0.0/python/python3:/opt/intel/openvino_2025.0.0/python:/opt/intel/openvino_2025.0.0/python/python3:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('LC_NUMERIC', 'zh_CN.UTF-8'), ('LC_PAPER', 'zh_CN.UTF-8'), ('COLCON', '1'), ('OpenVINO_DIR', '/opt/intel/openvino_2025.0.0/runtime/cmake'), ('CMAKE_PREFIX_PATH', '/opt/ros/humble:/home/pgd/Workspace/RMUA/RMUA2025/devel')]), 'shell': False}
+[59.770567] (fast_lio) StdoutLine: {'line': b'-- Install configuration: "Release"\n'}
+[59.770734] (fast_lio) StdoutLine: {'line': b'-- Installing: /home/pgd/Workspace/rmos-odom/FAST_LIO-ROS2/install/fast_lio/share/ament_index/resource_index/rosidl_interfaces/fast_lio\n'}
+[59.770934] (fast_lio) StdoutLine: {'line': b'-- Up-to-date: /home/pgd/Workspace/rmos-odom/FAST_LIO-ROS2/install/fast_lio/include/fast_lio/fast_lio\n'}
+[59.771081] (fast_lio) StdoutLine: {'line': b'-- Up-to-date: /home/pgd/Workspace/rmos-odom/FAST_LIO-ROS2/install/fast_lio/include/fast_lio/fast_lio/msg\n'}
+[59.771193] (fast_lio) StdoutLine: {'line': b'-- Up-to-date: /home/pgd/Workspace/rmos-odom/FAST_LIO-ROS2/install/fast_lio/include/fast_lio/fast_lio/msg/detail\n'}
+[59.771275] (fast_lio) StdoutLine: {'line': b'-- Installing: /home/pgd/Workspace/rmos-odom/FAST_LIO-ROS2/install/fast_lio/include/fast_lio/fast_lio/msg/detail/pose6_d__functions.h\n'}
+[59.771425] (fast_lio) StdoutLine: {'line': b'-- Installing: /home/pgd/Workspace/rmos-odom/FAST_LIO-ROS2/install/fast_lio/include/fast_lio/fast_lio/msg/detail/pose6_d__struct.h\n'}
+[59.771694] (fast_lio) StdoutLine: {'line': b'-- Installing: /home/pgd/Workspace/rmos-odom/FAST_LIO-ROS2/install/fast_lio/include/fast_lio/fast_lio/msg/detail/pose6_d__functions.c\n'}
+[59.772000] (fast_lio) StdoutLine: {'line': b'-- Installing: /home/pgd/Workspace/rmos-odom/FAST_LIO-ROS2/install/fast_lio/include/fast_lio/fast_lio/msg/detail/pose6_d__type_support.h\n'}
+[59.772259] (fast_lio) StdoutLine: {'line': b'-- Installing: /home/pgd/Workspace/rmos-odom/FAST_LIO-ROS2/install/fast_lio/include/fast_lio/fast_lio/msg/rosidl_generator_c__visibility_control.h\n'}
+[59.772415] (fast_lio) StdoutLine: {'line': b'-- Installing: /home/pgd/Workspace/rmos-odom/FAST_LIO-ROS2/install/fast_lio/include/fast_lio/fast_lio/msg/pose6_d.h\n'}
+[59.772560] (fast_lio) StdoutLine: {'line': b'-- Up-to-date: /home/pgd/Workspace/rmos-odom/FAST_LIO-ROS2/install/fast_lio/share/fast_lio/environment/library_path.sh\n'}
+[59.772662] (fast_lio) StdoutLine: {'line': b'-- Installing: /home/pgd/Workspace/rmos-odom/FAST_LIO-ROS2/install/fast_lio/share/fast_lio/environment/library_path.dsv\n'}
+[59.772858] (fast_lio) StdoutLine: {'line': b'-- Installing: /home/pgd/Workspace/rmos-odom/FAST_LIO-ROS2/install/fast_lio/lib/libfast_lio__rosidl_generator_c.so\n'}
+[59.773166] (fast_lio) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/home/pgd/Workspace/rmos-odom/FAST_LIO-ROS2/install/fast_lio/lib/libfast_lio__rosidl_generator_c.so" to ""\n'}
+[59.773266] (fast_lio) StdoutLine: {'line': b'-- Up-to-date: /home/pgd/Workspace/rmos-odom/FAST_LIO-ROS2/install/fast_lio/include/fast_lio/fast_lio\n'}
+[59.773367] (fast_lio) StdoutLine: {'line': b'-- Up-to-date: /home/pgd/Workspace/rmos-odom/FAST_LIO-ROS2/install/fast_lio/include/fast_lio/fast_lio/msg\n'}
+[59.773457] (fast_lio) StdoutLine: {'line': b'-- Up-to-date: /home/pgd/Workspace/rmos-odom/FAST_LIO-ROS2/install/fast_lio/include/fast_lio/fast_lio/msg/detail\n'}
+[59.773532] (fast_lio) StdoutLine: {'line': b'-- Installing: /home/pgd/Workspace/rmos-odom/FAST_LIO-ROS2/install/fast_lio/include/fast_lio/fast_lio/msg/detail/pose6_d__rosidl_typesupport_fastrtps_c.h\n'}
+[59.773583] (fast_lio) StdoutLine: {'line': b'-- Installing: /home/pgd/Workspace/rmos-odom/FAST_LIO-ROS2/install/fast_lio/include/fast_lio/fast_lio/msg/rosidl_typesupport_fastrtps_c__visibility_control.h\n'}
+[59.773659] (fast_lio) StdoutLine: {'line': b'-- Installing: /home/pgd/Workspace/rmos-odom/FAST_LIO-ROS2/install/fast_lio/lib/libfast_lio__rosidl_typesupport_fastrtps_c.so\n'}
+[59.773991] (fast_lio) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/home/pgd/Workspace/rmos-odom/FAST_LIO-ROS2/install/fast_lio/lib/libfast_lio__rosidl_typesupport_fastrtps_c.so" to ""\n'}
+[59.774077] (fast_lio) StdoutLine: {'line': b'-- Up-to-date: /home/pgd/Workspace/rmos-odom/FAST_LIO-ROS2/install/fast_lio/include/fast_lio/fast_lio\n'}
+[59.774138] (fast_lio) StdoutLine: {'line': b'-- Up-to-date: /home/pgd/Workspace/rmos-odom/FAST_LIO-ROS2/install/fast_lio/include/fast_lio/fast_lio/msg\n'}
+[59.774178] (fast_lio) StdoutLine: {'line': b'-- Installing: /home/pgd/Workspace/rmos-odom/FAST_LIO-ROS2/install/fast_lio/include/fast_lio/fast_lio/msg/pose6_d.hpp\n'}
+[59.774237] (fast_lio) StdoutLine: {'line': b'-- Up-to-date: /home/pgd/Workspace/rmos-odom/FAST_LIO-ROS2/install/fast_lio/include/fast_lio/fast_lio/msg/detail\n'}
+[59.774294] (fast_lio) StdoutLine: {'line': b'-- Installing: /home/pgd/Workspace/rmos-odom/FAST_LIO-ROS2/install/fast_lio/include/fast_lio/fast_lio/msg/detail/pose6_d__type_support.hpp\n'}
+[59.774377] (fast_lio) StdoutLine: {'line': b'-- Installing: /home/pgd/Workspace/rmos-odom/FAST_LIO-ROS2/install/fast_lio/include/fast_lio/fast_lio/msg/detail/pose6_d__traits.hpp\n'}
+[59.774508] (fast_lio) StdoutLine: {'line': b'-- Installing: /home/pgd/Workspace/rmos-odom/FAST_LIO-ROS2/install/fast_lio/include/fast_lio/fast_lio/msg/detail/pose6_d__builder.hpp\n'}
+[59.774628] (fast_lio) StdoutLine: {'line': b'-- Installing: /home/pgd/Workspace/rmos-odom/FAST_LIO-ROS2/install/fast_lio/include/fast_lio/fast_lio/msg/detail/pose6_d__struct.hpp\n'}
+[59.774753] (fast_lio) StdoutLine: {'line': b'-- Installing: /home/pgd/Workspace/rmos-odom/FAST_LIO-ROS2/install/fast_lio/include/fast_lio/fast_lio/msg/rosidl_generator_cpp__visibility_control.hpp\n'}
+[59.774901] (fast_lio) StdoutLine: {'line': b'-- Up-to-date: /home/pgd/Workspace/rmos-odom/FAST_LIO-ROS2/install/fast_lio/include/fast_lio/fast_lio\n'}
+[59.774951] (fast_lio) StdoutLine: {'line': b'-- Up-to-date: /home/pgd/Workspace/rmos-odom/FAST_LIO-ROS2/install/fast_lio/include/fast_lio/fast_lio/msg\n'}
+[59.775003] (fast_lio) StdoutLine: {'line': b'-- Up-to-date: /home/pgd/Workspace/rmos-odom/FAST_LIO-ROS2/install/fast_lio/include/fast_lio/fast_lio/msg/detail\n'}
+[59.775063] (fast_lio) StdoutLine: {'line': b'-- Up-to-date: /home/pgd/Workspace/rmos-odom/FAST_LIO-ROS2/install/fast_lio/include/fast_lio/fast_lio/msg/detail/dds_fastrtps\n'}
+[59.775102] (fast_lio) StdoutLine: {'line': b'-- Installing: /home/pgd/Workspace/rmos-odom/FAST_LIO-ROS2/install/fast_lio/include/fast_lio/fast_lio/msg/detail/pose6_d__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[59.775180] (fast_lio) StdoutLine: {'line': b'-- Installing: /home/pgd/Workspace/rmos-odom/FAST_LIO-ROS2/install/fast_lio/include/fast_lio/fast_lio/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h\n'}
+[59.775413] (fast_lio) StdoutLine: {'line': b'-- Installing: /home/pgd/Workspace/rmos-odom/FAST_LIO-ROS2/install/fast_lio/lib/libfast_lio__rosidl_typesupport_fastrtps_cpp.so\n'}
+[59.775725] (fast_lio) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/home/pgd/Workspace/rmos-odom/FAST_LIO-ROS2/install/fast_lio/lib/libfast_lio__rosidl_typesupport_fastrtps_cpp.so" to ""\n'}
+[59.775779] (fast_lio) StdoutLine: {'line': b'-- Up-to-date: /home/pgd/Workspace/rmos-odom/FAST_LIO-ROS2/install/fast_lio/include/fast_lio/fast_lio\n'}
+[59.775846] (fast_lio) StdoutLine: {'line': b'-- Up-to-date: /home/pgd/Workspace/rmos-odom/FAST_LIO-ROS2/install/fast_lio/include/fast_lio/fast_lio/msg\n'}
+[59.775888] (fast_lio) StdoutLine: {'line': b'-- Up-to-date: /home/pgd/Workspace/rmos-odom/FAST_LIO-ROS2/install/fast_lio/include/fast_lio/fast_lio/msg/detail\n'}
+[59.775942] (fast_lio) StdoutLine: {'line': b'-- Installing: /home/pgd/Workspace/rmos-odom/FAST_LIO-ROS2/install/fast_lio/include/fast_lio/fast_lio/msg/detail/pose6_d__rosidl_typesupport_introspection_c.h\n'}
+[59.776011] (fast_lio) StdoutLine: {'line': b'-- Installing: /home/pgd/Workspace/rmos-odom/FAST_LIO-ROS2/install/fast_lio/include/fast_lio/fast_lio/msg/detail/pose6_d__type_support.c\n'}
+[59.776155] (fast_lio) StdoutLine: {'line': b'-- Installing: /home/pgd/Workspace/rmos-odom/FAST_LIO-ROS2/install/fast_lio/include/fast_lio/fast_lio/msg/rosidl_typesupport_introspection_c__visibility_control.h\n'}
+[59.776383] (fast_lio) StdoutLine: {'line': b'-- Installing: /home/pgd/Workspace/rmos-odom/FAST_LIO-ROS2/install/fast_lio/lib/libfast_lio__rosidl_typesupport_introspection_c.so\n'}
+[59.776687] (fast_lio) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/home/pgd/Workspace/rmos-odom/FAST_LIO-ROS2/install/fast_lio/lib/libfast_lio__rosidl_typesupport_introspection_c.so" to ""\n'}
+[59.776807] (fast_lio) StdoutLine: {'line': b'-- Installing: /home/pgd/Workspace/rmos-odom/FAST_LIO-ROS2/install/fast_lio/lib/libfast_lio__rosidl_typesupport_c.so\n'}
+[59.777086] (fast_lio) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/home/pgd/Workspace/rmos-odom/FAST_LIO-ROS2/install/fast_lio/lib/libfast_lio__rosidl_typesupport_c.so" to ""\n'}
+[59.777159] (fast_lio) StdoutLine: {'line': b'-- Up-to-date: /home/pgd/Workspace/rmos-odom/FAST_LIO-ROS2/install/fast_lio/include/fast_lio/fast_lio\n'}
+[59.777210] (fast_lio) StdoutLine: {'line': b'-- Up-to-date: /home/pgd/Workspace/rmos-odom/FAST_LIO-ROS2/install/fast_lio/include/fast_lio/fast_lio/msg\n'}
+[59.777261] (fast_lio) StdoutLine: {'line': b'-- Up-to-date: /home/pgd/Workspace/rmos-odom/FAST_LIO-ROS2/install/fast_lio/include/fast_lio/fast_lio/msg/detail\n'}
+[59.777297] (fast_lio) StdoutLine: {'line': b'-- Installing: /home/pgd/Workspace/rmos-odom/FAST_LIO-ROS2/install/fast_lio/include/fast_lio/fast_lio/msg/detail/pose6_d__type_support.cpp\n'}
+[59.777364] (fast_lio) StdoutLine: {'line': b'-- Installing: /home/pgd/Workspace/rmos-odom/FAST_LIO-ROS2/install/fast_lio/include/fast_lio/fast_lio/msg/detail/pose6_d__rosidl_typesupport_introspection_cpp.hpp\n'}
+[59.777590] (fast_lio) StdoutLine: {'line': b'-- Installing: /home/pgd/Workspace/rmos-odom/FAST_LIO-ROS2/install/fast_lio/lib/libfast_lio__rosidl_typesupport_introspection_cpp.so\n'}
+[59.777900] (fast_lio) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/home/pgd/Workspace/rmos-odom/FAST_LIO-ROS2/install/fast_lio/lib/libfast_lio__rosidl_typesupport_introspection_cpp.so" to ""\n'}
+[59.778019] (fast_lio) StdoutLine: {'line': b'-- Installing: /home/pgd/Workspace/rmos-odom/FAST_LIO-ROS2/install/fast_lio/lib/libfast_lio__rosidl_typesupport_cpp.so\n'}
+[59.778308] (fast_lio) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/home/pgd/Workspace/rmos-odom/FAST_LIO-ROS2/install/fast_lio/lib/libfast_lio__rosidl_typesupport_cpp.so" to ""\n'}
+[59.778362] (fast_lio) StdoutLine: {'line': b'-- Installing: /home/pgd/Workspace/rmos-odom/FAST_LIO-ROS2/install/fast_lio/share/fast_lio/environment/pythonpath.sh\n'}
+[59.778495] (fast_lio) StdoutLine: {'line': b'-- Installing: /home/pgd/Workspace/rmos-odom/FAST_LIO-ROS2/install/fast_lio/share/fast_lio/environment/pythonpath.dsv\n'}
+[59.778635] (fast_lio) StdoutLine: {'line': b'-- Up-to-date: /home/pgd/Workspace/rmos-odom/FAST_LIO-ROS2/install/fast_lio/local/lib/python3.10/dist-packages/fast_lio-0.0.0-py3.10.egg-info\n'}
+[59.778680] (fast_lio) StdoutLine: {'line': b'-- Installing: /home/pgd/Workspace/rmos-odom/FAST_LIO-ROS2/install/fast_lio/local/lib/python3.10/dist-packages/fast_lio-0.0.0-py3.10.egg-info/SOURCES.txt\n'}
+[59.778816] (fast_lio) StdoutLine: {'line': b'-- Installing: /home/pgd/Workspace/rmos-odom/FAST_LIO-ROS2/install/fast_lio/local/lib/python3.10/dist-packages/fast_lio-0.0.0-py3.10.egg-info/top_level.txt\n'}
+[59.778940] (fast_lio) StdoutLine: {'line': b'-- Installing: /home/pgd/Workspace/rmos-odom/FAST_LIO-ROS2/install/fast_lio/local/lib/python3.10/dist-packages/fast_lio-0.0.0-py3.10.egg-info/dependency_links.txt\n'}
+[59.779064] (fast_lio) StdoutLine: {'line': b'-- Installing: /home/pgd/Workspace/rmos-odom/FAST_LIO-ROS2/install/fast_lio/local/lib/python3.10/dist-packages/fast_lio-0.0.0-py3.10.egg-info/PKG-INFO\n'}
+[59.779219] (fast_lio) StdoutLine: {'line': b'-- Up-to-date: /home/pgd/Workspace/rmos-odom/FAST_LIO-ROS2/install/fast_lio/local/lib/python3.10/dist-packages/fast_lio\n'}
+[59.779272] (fast_lio) StdoutLine: {'line': b'-- Installing: /home/pgd/Workspace/rmos-odom/FAST_LIO-ROS2/install/fast_lio/local/lib/python3.10/dist-packages/fast_lio/_fast_lio_s.ep.rosidl_typesupport_fastrtps_c.c\n'}
+[59.779400] (fast_lio) StdoutLine: {'line': b'-- Installing: /home/pgd/Workspace/rmos-odom/FAST_LIO-ROS2/install/fast_lio/local/lib/python3.10/dist-packages/fast_lio/_fast_lio_s.ep.rosidl_typesupport_introspection_c.c\n'}
+[59.779537] (fast_lio) StdoutLine: {'line': b'-- Installing: /home/pgd/Workspace/rmos-odom/FAST_LIO-ROS2/install/fast_lio/local/lib/python3.10/dist-packages/fast_lio/_fast_lio_s.ep.rosidl_typesupport_c.c\n'}
+[59.779664] (fast_lio) StdoutLine: {'line': b'-- Installing: /home/pgd/Workspace/rmos-odom/FAST_LIO-ROS2/install/fast_lio/local/lib/python3.10/dist-packages/fast_lio/__init__.py\n'}
+[59.779790] (fast_lio) StdoutLine: {'line': b'-- Installing: /home/pgd/Workspace/rmos-odom/FAST_LIO-ROS2/install/fast_lio/local/lib/python3.10/dist-packages/fast_lio/libfast_lio__rosidl_generator_py.so\n'}
+[59.779929] (fast_lio) StdoutLine: {'line': b'-- Installing: /home/pgd/Workspace/rmos-odom/FAST_LIO-ROS2/install/fast_lio/local/lib/python3.10/dist-packages/fast_lio/fast_lio_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so\n'}
+[59.780080] (fast_lio) StdoutLine: {'line': b'-- Installing: /home/pgd/Workspace/rmos-odom/FAST_LIO-ROS2/install/fast_lio/local/lib/python3.10/dist-packages/fast_lio/fast_lio_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so\n'}
+[59.780226] (fast_lio) StdoutLine: {'line': b'-- Up-to-date: /home/pgd/Workspace/rmos-odom/FAST_LIO-ROS2/install/fast_lio/local/lib/python3.10/dist-packages/fast_lio/msg\n'}
+[59.780279] (fast_lio) StdoutLine: {'line': b'-- Installing: /home/pgd/Workspace/rmos-odom/FAST_LIO-ROS2/install/fast_lio/local/lib/python3.10/dist-packages/fast_lio/msg/_pose6_d_s.c\n'}
+[59.780405] (fast_lio) StdoutLine: {'line': b'-- Installing: /home/pgd/Workspace/rmos-odom/FAST_LIO-ROS2/install/fast_lio/local/lib/python3.10/dist-packages/fast_lio/msg/_pose6_d.py\n'}
+[59.780554] (fast_lio) StdoutLine: {'line': b'-- Installing: /home/pgd/Workspace/rmos-odom/FAST_LIO-ROS2/install/fast_lio/local/lib/python3.10/dist-packages/fast_lio/msg/__init__.py\n'}
+[59.780694] (fast_lio) StdoutLine: {'line': b'-- Installing: /home/pgd/Workspace/rmos-odom/FAST_LIO-ROS2/install/fast_lio/local/lib/python3.10/dist-packages/fast_lio/fast_lio_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so\n'}
+[59.800179] (-) TimerEvent: {}
+[59.808302] (fast_lio) StdoutLine: {'line': b"Listing '/home/pgd/Workspace/rmos-odom/FAST_LIO-ROS2/install/fast_lio/local/lib/python3.10/dist-packages/fast_lio'...\n"}
+[59.808559] (fast_lio) StdoutLine: {'line': b"Compiling '/home/pgd/Workspace/rmos-odom/FAST_LIO-ROS2/install/fast_lio/local/lib/python3.10/dist-packages/fast_lio/__init__.py'...\n"}
+[59.808635] (fast_lio) StdoutLine: {'line': b"Listing '/home/pgd/Workspace/rmos-odom/FAST_LIO-ROS2/install/fast_lio/local/lib/python3.10/dist-packages/fast_lio/msg'...\n"}
+[59.808715] (fast_lio) StdoutLine: {'line': b"Compiling '/home/pgd/Workspace/rmos-odom/FAST_LIO-ROS2/install/fast_lio/local/lib/python3.10/dist-packages/fast_lio/msg/__init__.py'...\n"}
+[59.808789] (fast_lio) StdoutLine: {'line': b"Compiling '/home/pgd/Workspace/rmos-odom/FAST_LIO-ROS2/install/fast_lio/local/lib/python3.10/dist-packages/fast_lio/msg/_pose6_d.py'...\n"}
+[59.813066] (fast_lio) StdoutLine: {'line': b'-- Installing: /home/pgd/Workspace/rmos-odom/FAST_LIO-ROS2/install/fast_lio/local/lib/python3.10/dist-packages/fast_lio/fast_lio_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so\n'}
+[59.813363] (fast_lio) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/home/pgd/Workspace/rmos-odom/FAST_LIO-ROS2/install/fast_lio/local/lib/python3.10/dist-packages/fast_lio/fast_lio_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so" to ""\n'}
+[59.813558] (fast_lio) StdoutLine: {'line': b'-- Installing: /home/pgd/Workspace/rmos-odom/FAST_LIO-ROS2/install/fast_lio/local/lib/python3.10/dist-packages/fast_lio/fast_lio_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so\n'}
+[59.813851] (fast_lio) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/home/pgd/Workspace/rmos-odom/FAST_LIO-ROS2/install/fast_lio/local/lib/python3.10/dist-packages/fast_lio/fast_lio_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so" to ""\n'}
+[59.814027] (fast_lio) StdoutLine: {'line': b'-- Installing: /home/pgd/Workspace/rmos-odom/FAST_LIO-ROS2/install/fast_lio/local/lib/python3.10/dist-packages/fast_lio/fast_lio_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so\n'}
+[59.814324] (fast_lio) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/home/pgd/Workspace/rmos-odom/FAST_LIO-ROS2/install/fast_lio/local/lib/python3.10/dist-packages/fast_lio/fast_lio_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so" to ""\n'}
+[59.814468] (fast_lio) StdoutLine: {'line': b'-- Installing: /home/pgd/Workspace/rmos-odom/FAST_LIO-ROS2/install/fast_lio/lib/libfast_lio__rosidl_generator_py.so\n'}
+[59.814839] (fast_lio) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/home/pgd/Workspace/rmos-odom/FAST_LIO-ROS2/install/fast_lio/lib/libfast_lio__rosidl_generator_py.so" to ""\n'}
+[59.814908] (fast_lio) StdoutLine: {'line': b'-- Installing: /home/pgd/Workspace/rmos-odom/FAST_LIO-ROS2/install/fast_lio/share/fast_lio/msg/Pose6D.idl\n'}
+[59.814991] (fast_lio) StdoutLine: {'line': b'-- Up-to-date: /home/pgd/Workspace/rmos-odom/FAST_LIO-ROS2/install/fast_lio/share/fast_lio/msg/Pose6D.msg\n'}
+[59.815169] (fast_lio) StdoutLine: {'line': b'-- Installing: /home/pgd/Workspace/rmos-odom/FAST_LIO-ROS2/install/fast_lio/lib/fast_lio/fastlio_mapping\n'}
+[59.817975] (fast_lio) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/home/pgd/Workspace/rmos-odom/FAST_LIO-ROS2/install/fast_lio/lib/fast_lio/fastlio_mapping" to ""\n'}
+[59.818188] (fast_lio) StdoutLine: {'line': b'-- Up-to-date: /home/pgd/Workspace/rmos-odom/FAST_LIO-ROS2/install/fast_lio/share/fast_lio/config\n'}
+[59.818278] (fast_lio) StdoutLine: {'line': b'-- Up-to-date: /home/pgd/Workspace/rmos-odom/FAST_LIO-ROS2/install/fast_lio/share/fast_lio/config/velodyne.yaml\n'}
+[59.818365] (fast_lio) StdoutLine: {'line': b'-- Up-to-date: /home/pgd/Workspace/rmos-odom/FAST_LIO-ROS2/install/fast_lio/share/fast_lio/config/mid360.yaml\n'}
+[59.818445] (fast_lio) StdoutLine: {'line': b'-- Up-to-date: /home/pgd/Workspace/rmos-odom/FAST_LIO-ROS2/install/fast_lio/share/fast_lio/config/ouster64.yaml\n'}
+[59.818521] (fast_lio) StdoutLine: {'line': b'-- Up-to-date: /home/pgd/Workspace/rmos-odom/FAST_LIO-ROS2/install/fast_lio/share/fast_lio/config/avia.yaml\n'}
+[59.818593] (fast_lio) StdoutLine: {'line': b'-- Up-to-date: /home/pgd/Workspace/rmos-odom/FAST_LIO-ROS2/install/fast_lio/share/fast_lio/config/horizon.yaml\n'}
+[59.818662] (fast_lio) StdoutLine: {'line': b'-- Up-to-date: /home/pgd/Workspace/rmos-odom/FAST_LIO-ROS2/install/fast_lio/share/fast_lio/launch\n'}
+[59.818732] (fast_lio) StdoutLine: {'line': b'-- Up-to-date: /home/pgd/Workspace/rmos-odom/FAST_LIO-ROS2/install/fast_lio/share/fast_lio/launch/__pycache__\n'}
+[59.818888] (fast_lio) StdoutLine: {'line': b'-- Up-to-date: /home/pgd/Workspace/rmos-odom/FAST_LIO-ROS2/install/fast_lio/share/fast_lio/launch/__pycache__/mapping.launch.cpython-310.pyc\n'}
+[59.818979] (fast_lio) StdoutLine: {'line': b'-- Up-to-date: /home/pgd/Workspace/rmos-odom/FAST_LIO-ROS2/install/fast_lio/share/fast_lio/launch/gdb_debug_example.launch\n'}
+[59.819055] (fast_lio) StdoutLine: {'line': b'-- Up-to-date: /home/pgd/Workspace/rmos-odom/FAST_LIO-ROS2/install/fast_lio/share/fast_lio/launch/mapping.launch.py\n'}
+[59.819127] (fast_lio) StdoutLine: {'line': b'-- Up-to-date: /home/pgd/Workspace/rmos-odom/FAST_LIO-ROS2/install/fast_lio/share/fast_lio/rviz\n'}
+[59.819187] (fast_lio) StdoutLine: {'line': b'-- Up-to-date: /home/pgd/Workspace/rmos-odom/FAST_LIO-ROS2/install/fast_lio/share/fast_lio/rviz/fastlio.rviz\n'}
+[59.819241] (fast_lio) StdoutLine: {'line': b'-- Installing: /home/pgd/Workspace/rmos-odom/FAST_LIO-ROS2/install/fast_lio/share/ament_index/resource_index/package_run_dependencies/fast_lio\n'}
+[59.819305] (fast_lio) StdoutLine: {'line': b'-- Installing: /home/pgd/Workspace/rmos-odom/FAST_LIO-ROS2/install/fast_lio/share/ament_index/resource_index/parent_prefix_path/fast_lio\n'}
+[59.819356] (fast_lio) StdoutLine: {'line': b'-- Up-to-date: /home/pgd/Workspace/rmos-odom/FAST_LIO-ROS2/install/fast_lio/share/fast_lio/environment/ament_prefix_path.sh\n'}
+[59.819397] (fast_lio) StdoutLine: {'line': b'-- Installing: /home/pgd/Workspace/rmos-odom/FAST_LIO-ROS2/install/fast_lio/share/fast_lio/environment/ament_prefix_path.dsv\n'}
+[59.819438] (fast_lio) StdoutLine: {'line': b'-- Up-to-date: /home/pgd/Workspace/rmos-odom/FAST_LIO-ROS2/install/fast_lio/share/fast_lio/environment/path.sh\n'}
+[59.819519] (fast_lio) StdoutLine: {'line': b'-- Installing: /home/pgd/Workspace/rmos-odom/FAST_LIO-ROS2/install/fast_lio/share/fast_lio/environment/path.dsv\n'}
+[59.819558] (fast_lio) StdoutLine: {'line': b'-- Installing: /home/pgd/Workspace/rmos-odom/FAST_LIO-ROS2/install/fast_lio/share/fast_lio/local_setup.bash\n'}
+[59.819601] (fast_lio) StdoutLine: {'line': b'-- Installing: /home/pgd/Workspace/rmos-odom/FAST_LIO-ROS2/install/fast_lio/share/fast_lio/local_setup.sh\n'}
+[59.819641] (fast_lio) StdoutLine: {'line': b'-- Installing: /home/pgd/Workspace/rmos-odom/FAST_LIO-ROS2/install/fast_lio/share/fast_lio/local_setup.zsh\n'}
+[59.819680] (fast_lio) StdoutLine: {'line': b'-- Installing: /home/pgd/Workspace/rmos-odom/FAST_LIO-ROS2/install/fast_lio/share/fast_lio/local_setup.dsv\n'}
+[59.819737] (fast_lio) StdoutLine: {'line': b'-- Installing: /home/pgd/Workspace/rmos-odom/FAST_LIO-ROS2/install/fast_lio/share/fast_lio/package.dsv\n'}
+[59.819806] (fast_lio) StdoutLine: {'line': b'-- Installing: /home/pgd/Workspace/rmos-odom/FAST_LIO-ROS2/install/fast_lio/share/ament_index/resource_index/packages/fast_lio\n'}
+[59.819946] (fast_lio) StdoutLine: {'line': b'-- Installing: /home/pgd/Workspace/rmos-odom/FAST_LIO-ROS2/install/fast_lio/share/fast_lio/cmake/export_fast_lio__rosidl_generator_cExport.cmake\n'}
+[59.820103] (fast_lio) StdoutLine: {'line': b'-- Installing: /home/pgd/Workspace/rmos-odom/FAST_LIO-ROS2/install/fast_lio/share/fast_lio/cmake/export_fast_lio__rosidl_generator_cExport-release.cmake\n'}
+[59.820296] (fast_lio) StdoutLine: {'line': b'-- Installing: /home/pgd/Workspace/rmos-odom/FAST_LIO-ROS2/install/fast_lio/share/fast_lio/cmake/export_fast_lio__rosidl_typesupport_fastrtps_cExport.cmake\n'}
+[59.820448] (fast_lio) StdoutLine: {'line': b'-- Installing: /home/pgd/Workspace/rmos-odom/FAST_LIO-ROS2/install/fast_lio/share/fast_lio/cmake/export_fast_lio__rosidl_typesupport_fastrtps_cExport-release.cmake\n'}
+[59.820626] (fast_lio) StdoutLine: {'line': b'-- Installing: /home/pgd/Workspace/rmos-odom/FAST_LIO-ROS2/install/fast_lio/share/fast_lio/cmake/export_fast_lio__rosidl_generator_cppExport.cmake\n'}
+[59.820845] (fast_lio) StdoutLine: {'line': b'-- Installing: /home/pgd/Workspace/rmos-odom/FAST_LIO-ROS2/install/fast_lio/share/fast_lio/cmake/export_fast_lio__rosidl_typesupport_fastrtps_cppExport.cmake\n'}
+[59.820997] (fast_lio) StdoutLine: {'line': b'-- Installing: /home/pgd/Workspace/rmos-odom/FAST_LIO-ROS2/install/fast_lio/share/fast_lio/cmake/export_fast_lio__rosidl_typesupport_fastrtps_cppExport-release.cmake\n'}
+[59.821182] (fast_lio) StdoutLine: {'line': b'-- Installing: /home/pgd/Workspace/rmos-odom/FAST_LIO-ROS2/install/fast_lio/share/fast_lio/cmake/fast_lio__rosidl_typesupport_introspection_cExport.cmake\n'}
+[59.821330] (fast_lio) StdoutLine: {'line': b'-- Installing: /home/pgd/Workspace/rmos-odom/FAST_LIO-ROS2/install/fast_lio/share/fast_lio/cmake/fast_lio__rosidl_typesupport_introspection_cExport-release.cmake\n'}
+[59.821515] (fast_lio) StdoutLine: {'line': b'-- Installing: /home/pgd/Workspace/rmos-odom/FAST_LIO-ROS2/install/fast_lio/share/fast_lio/cmake/fast_lio__rosidl_typesupport_cExport.cmake\n'}
+[59.821669] (fast_lio) StdoutLine: {'line': b'-- Installing: /home/pgd/Workspace/rmos-odom/FAST_LIO-ROS2/install/fast_lio/share/fast_lio/cmake/fast_lio__rosidl_typesupport_cExport-release.cmake\n'}
+[59.821860] (fast_lio) StdoutLine: {'line': b'-- Installing: /home/pgd/Workspace/rmos-odom/FAST_LIO-ROS2/install/fast_lio/share/fast_lio/cmake/fast_lio__rosidl_typesupport_introspection_cppExport.cmake\n'}
+[59.822014] (fast_lio) StdoutLine: {'line': b'-- Installing: /home/pgd/Workspace/rmos-odom/FAST_LIO-ROS2/install/fast_lio/share/fast_lio/cmake/fast_lio__rosidl_typesupport_introspection_cppExport-release.cmake\n'}
+[59.822198] (fast_lio) StdoutLine: {'line': b'-- Installing: /home/pgd/Workspace/rmos-odom/FAST_LIO-ROS2/install/fast_lio/share/fast_lio/cmake/fast_lio__rosidl_typesupport_cppExport.cmake\n'}
+[59.822353] (fast_lio) StdoutLine: {'line': b'-- Installing: /home/pgd/Workspace/rmos-odom/FAST_LIO-ROS2/install/fast_lio/share/fast_lio/cmake/fast_lio__rosidl_typesupport_cppExport-release.cmake\n'}
+[59.822536] (fast_lio) StdoutLine: {'line': b'-- Installing: /home/pgd/Workspace/rmos-odom/FAST_LIO-ROS2/install/fast_lio/share/fast_lio/cmake/export_fast_lio__rosidl_generator_pyExport.cmake\n'}
+[59.822690] (fast_lio) StdoutLine: {'line': b'-- Installing: /home/pgd/Workspace/rmos-odom/FAST_LIO-ROS2/install/fast_lio/share/fast_lio/cmake/export_fast_lio__rosidl_generator_pyExport-release.cmake\n'}
+[59.822855] (fast_lio) StdoutLine: {'line': b'-- Installing: /home/pgd/Workspace/rmos-odom/FAST_LIO-ROS2/install/fast_lio/share/fast_lio/cmake/rosidl_cmake-extras.cmake\n'}
+[59.823014] (fast_lio) StdoutLine: {'line': b'-- Installing: /home/pgd/Workspace/rmos-odom/FAST_LIO-ROS2/install/fast_lio/share/fast_lio/cmake/ament_cmake_export_include_directories-extras.cmake\n'}
+[59.823160] (fast_lio) StdoutLine: {'line': b'-- Installing: /home/pgd/Workspace/rmos-odom/FAST_LIO-ROS2/install/fast_lio/share/fast_lio/cmake/ament_cmake_export_libraries-extras.cmake\n'}
+[59.823316] (fast_lio) StdoutLine: {'line': b'-- Installing: /home/pgd/Workspace/rmos-odom/FAST_LIO-ROS2/install/fast_lio/share/fast_lio/cmake/ament_cmake_export_targets-extras.cmake\n'}
+[59.823468] (fast_lio) StdoutLine: {'line': b'-- Installing: /home/pgd/Workspace/rmos-odom/FAST_LIO-ROS2/install/fast_lio/share/fast_lio/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake\n'}
+[59.823616] (fast_lio) StdoutLine: {'line': b'-- Installing: /home/pgd/Workspace/rmos-odom/FAST_LIO-ROS2/install/fast_lio/share/fast_lio/cmake/ament_cmake_export_dependencies-extras.cmake\n'}
+[59.823797] (fast_lio) StdoutLine: {'line': b'-- Installing: /home/pgd/Workspace/rmos-odom/FAST_LIO-ROS2/install/fast_lio/share/fast_lio/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake\n'}
+[59.823957] (fast_lio) StdoutLine: {'line': b'-- Installing: /home/pgd/Workspace/rmos-odom/FAST_LIO-ROS2/install/fast_lio/share/fast_lio/cmake/fast_lioConfig.cmake\n'}
+[59.824090] (fast_lio) StdoutLine: {'line': b'-- Installing: /home/pgd/Workspace/rmos-odom/FAST_LIO-ROS2/install/fast_lio/share/fast_lio/cmake/fast_lioConfig-version.cmake\n'}
+[59.824236] (fast_lio) StdoutLine: {'line': b'-- Up-to-date: /home/pgd/Workspace/rmos-odom/FAST_LIO-ROS2/install/fast_lio/share/fast_lio/package.xml\n'}
+[59.825855] (fast_lio) CommandEnded: {'returncode': 0}
+[59.841928] (fast_lio) JobEnded: {'identifier': 'fast_lio', 'rc': 0}
+[59.842844] (-) EventReactorShutdown: {}
