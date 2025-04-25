@@ -1,0 +1,21 @@
+[ 50%] [32mBuilding CXX object CMakeFiles/usb_com.dir/src/usb_com.cpp.o[0m
+[100%] [32m[1mLinking CXX executable usb_com[0m
+[100%] Built target usb_com
+-- Install configuration: ""
+-- Installing: /home/pgd/Workspace/rmos-odom/usb_com/install/usb_com/lib/usb_com/usb_com
+-- Set non-toolchain portion of runtime path of "/home/pgd/Workspace/rmos-odom/usb_com/install/usb_com/lib/usb_com/usb_com" to ""
+-- Up-to-date: /home/pgd/Workspace/rmos-odom/usb_com/install/usb_com/share/ament_index/resource_index/package_run_dependencies/usb_com
+-- Up-to-date: /home/pgd/Workspace/rmos-odom/usb_com/install/usb_com/share/ament_index/resource_index/parent_prefix_path/usb_com
+-- Up-to-date: /home/pgd/Workspace/rmos-odom/usb_com/install/usb_com/share/usb_com/environment/ament_prefix_path.sh
+-- Up-to-date: /home/pgd/Workspace/rmos-odom/usb_com/install/usb_com/share/usb_com/environment/ament_prefix_path.dsv
+-- Up-to-date: /home/pgd/Workspace/rmos-odom/usb_com/install/usb_com/share/usb_com/environment/path.sh
+-- Up-to-date: /home/pgd/Workspace/rmos-odom/usb_com/install/usb_com/share/usb_com/environment/path.dsv
+-- Up-to-date: /home/pgd/Workspace/rmos-odom/usb_com/install/usb_com/share/usb_com/local_setup.bash
+-- Up-to-date: /home/pgd/Workspace/rmos-odom/usb_com/install/usb_com/share/usb_com/local_setup.sh
+-- Up-to-date: /home/pgd/Workspace/rmos-odom/usb_com/install/usb_com/share/usb_com/local_setup.zsh
+-- Up-to-date: /home/pgd/Workspace/rmos-odom/usb_com/install/usb_com/share/usb_com/local_setup.dsv
+-- Installing: /home/pgd/Workspace/rmos-odom/usb_com/install/usb_com/share/usb_com/package.dsv
+-- Up-to-date: /home/pgd/Workspace/rmos-odom/usb_com/install/usb_com/share/ament_index/resource_index/packages/usb_com
+-- Up-to-date: /home/pgd/Workspace/rmos-odom/usb_com/install/usb_com/share/usb_com/cmake/usb_comConfig.cmake
+-- Up-to-date: /home/pgd/Workspace/rmos-odom/usb_com/install/usb_com/share/usb_com/cmake/usb_comConfig-version.cmake
+-- Up-to-date: /home/pgd/Workspace/rmos-odom/usb_com/install/usb_com/share/usb_com/package.xml
