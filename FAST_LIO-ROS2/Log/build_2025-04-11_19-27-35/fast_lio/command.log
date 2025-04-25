@@ -1,0 +1,4 @@
+Invoking command in '/home/nuc/Desktop/Autoaim-main/rmos_odom/FAST_LIO-ROS2/build/fast_lio': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/local/bin/cmake --build /home/nuc/Desktop/Autoaim-main/rmos_odom/FAST_LIO-ROS2/build/fast_lio -- -j16 -l16
+Invoked command in '/home/nuc/Desktop/Autoaim-main/rmos_odom/FAST_LIO-ROS2/build/fast_lio' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/local/bin/cmake --build /home/nuc/Desktop/Autoaim-main/rmos_odom/FAST_LIO-ROS2/build/fast_lio -- -j16 -l16
+Invoking command in '/home/nuc/Desktop/Autoaim-main/rmos_odom/FAST_LIO-ROS2/build/fast_lio': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/local/bin/cmake --install /home/nuc/Desktop/Autoaim-main/rmos_odom/FAST_LIO-ROS2/build/fast_lio
+Invoked command in '/home/nuc/Desktop/Autoaim-main/rmos_odom/FAST_LIO-ROS2/build/fast_lio' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/local/bin/cmake --install /home/nuc/Desktop/Autoaim-main/rmos_odom/FAST_LIO-ROS2/build/fast_lio

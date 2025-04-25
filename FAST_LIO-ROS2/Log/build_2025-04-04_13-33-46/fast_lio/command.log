@@ -1,0 +1,2 @@
+Invoking command in '/home/pgd/Workspace/plane/FAST_LIO-ROS2/build/fast_lio': CMAKE_PREFIX_PATH=/opt/ros/humble:${CMAKE_PREFIX_PATH} /usr/bin/cmake /home/pgd/Workspace/plane/FAST_LIO-ROS2 -DCMAKE_INSTALL_PREFIX=/home/pgd/Workspace/plane/FAST_LIO-ROS2/install/fast_lio
+Invoked command in '/home/pgd/Workspace/plane/FAST_LIO-ROS2/build/fast_lio' returned '1': CMAKE_PREFIX_PATH=/opt/ros/humble:${CMAKE_PREFIX_PATH} /usr/bin/cmake /home/pgd/Workspace/plane/FAST_LIO-ROS2 -DCMAKE_INSTALL_PREFIX=/home/pgd/Workspace/plane/FAST_LIO-ROS2/install/fast_lio

@@ -1,0 +1,6 @@
+Invoking command in '/home/nuc/rmos_odom/FAST_LIO-ROS2/build/fast_lio': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/nuc/rmos_odom/FAST_LIO-ROS2 -DCMAKE_INSTALL_PREFIX=/home/nuc/rmos_odom/FAST_LIO-ROS2/install/fast_lio
+Invoked command in '/home/nuc/rmos_odom/FAST_LIO-ROS2/build/fast_lio' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/nuc/rmos_odom/FAST_LIO-ROS2 -DCMAKE_INSTALL_PREFIX=/home/nuc/rmos_odom/FAST_LIO-ROS2/install/fast_lio
+Invoking command in '/home/nuc/rmos_odom/FAST_LIO-ROS2/build/fast_lio': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/nuc/rmos_odom/FAST_LIO-ROS2/build/fast_lio -- -j16 -l16
+Invoked command in '/home/nuc/rmos_odom/FAST_LIO-ROS2/build/fast_lio' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/nuc/rmos_odom/FAST_LIO-ROS2/build/fast_lio -- -j16 -l16
+Invoking command in '/home/nuc/rmos_odom/FAST_LIO-ROS2/build/fast_lio': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/nuc/rmos_odom/FAST_LIO-ROS2/build/fast_lio --target install -- -j16 -l16
+Invoked command in '/home/nuc/rmos_odom/FAST_LIO-ROS2/build/fast_lio' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/nuc/rmos_odom/FAST_LIO-ROS2/build/fast_lio --target install -- -j16 -l16

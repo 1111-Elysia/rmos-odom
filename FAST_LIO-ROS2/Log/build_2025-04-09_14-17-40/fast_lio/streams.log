@@ -1,0 +1,65 @@
+[0.011s] Invoking command in '/home/nuc/Desktop/Autoaim-main/rmos_odom/FAST_LIO-ROS2/build/fast_lio': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/local/bin/cmake /home/nuc/Desktop/Autoaim-main/rmos_odom/FAST_LIO-ROS2 -DCMAKE_INSTALL_PREFIX=/home/nuc/Desktop/Autoaim-main/rmos_odom/FAST_LIO-ROS2/install/fast_lio
+[0.070s] -- The C compiler identification is GNU 11.4.0
+[0.138s] -- The CXX compiler identification is GNU 11.4.0
+[0.152s] -- Detecting C compiler ABI info
+[0.229s] -- Detecting C compiler ABI info - done
+[0.258s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.258s] -- Detecting C compile features
+[0.259s] -- Detecting C compile features - done
+[0.266s] -- Detecting CXX compiler ABI info
+[0.374s] -- Detecting CXX compiler ABI info - done
+[0.413s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.417s] -- Detecting CXX compile features
+[0.423s] -- Detecting CXX compile features - done
+[0.431s] [0mCurrent CPU archtecture: x86_64[0m
+[0.467s] [0mProcesser number:  16[0m
+[0.468s] [0mcore for MP: 3[0m
+[0.958s] [33mCMake Warning (dev) at CMakeLists.txt:48 (find_package):
+[0.959s]   Policy CMP0148 is not set: The FindPythonInterp and FindPythonLibs modules
+[0.959s]   are removed.  Run "cmake --help-policy CMP0148" for policy details.  Use
+[0.959s]   the cmake_policy command to set the policy and suppress this warning.
+[0.959s] 
+[0.959s] This warning is for project developers.  Use -Wno-dev to suppress it.
+[0.959s] [0m
+[1.014s] -- Found PythonLibs: /usr/lib/x86_64-linux-gnu/libpython3.10.so (found version "3.10.12")
+[1.017s] -- Found ament_cmake: 1.3.10 (/opt/ros/humble/share/ament_cmake/cmake)
+[1.202s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter
+[1.320s] -- Found rclcpp: 16.0.10 (/opt/ros/humble/share/rclcpp/cmake)
+[1.357s] -- Found rosidl_generator_c: 3.1.5 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[1.361s] -- Found rosidl_adapter: 3.1.5 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[1.370s] -- Found rosidl_generator_cpp: 3.1.5 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[1.384s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[1.401s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[1.452s] -- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[1.454s] -- Found rmw_fastrtps_cpp: 6.2.7 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+[1.571s] -- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.2")
+[1.603s] -- Found FastRTPS: /opt/ros/humble/include
+[1.656s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[1.668s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+[1.755s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+[1.755s] -- Found Threads: TRUE
+[1.814s] -- Found rclcpp_components: 16.0.10 (/opt/ros/humble/share/rclcpp_components/cmake)
+[1.844s] -- Found geometry_msgs: 4.2.4 (/opt/ros/humble/share/geometry_msgs/cmake)
+[1.862s] -- Found nav_msgs: 4.2.4 (/opt/ros/humble/share/nav_msgs/cmake)
+[1.889s] -- Found sensor_msgs: 4.2.4 (/opt/ros/humble/share/sensor_msgs/cmake)
+[1.912s] -- Found std_srvs: 4.2.4 (/opt/ros/humble/share/std_srvs/cmake)
+[1.932s] -- Found visualization_msgs: 4.2.4 (/opt/ros/humble/share/visualization_msgs/cmake)
+[1.990s] [31mCMake Error at CMakeLists.txt:61 (find_package):
+[1.990s]   By not providing "Findpcl_ros.cmake" in CMAKE_MODULE_PATH this project has
+[1.990s]   asked CMake to find a package configuration file provided by "pcl_ros", but
+[1.990s]   CMake did not find one.
+[1.990s] 
+[1.990s]   Could not find a package configuration file provided by "pcl_ros" with any
+[1.990s]   of the following names:
+[1.990s] 
+[1.990s]     pcl_rosConfig.cmake
+[1.990s]     pcl_ros-config.cmake
+[1.990s] 
+[1.990s]   Add the installation prefix of "pcl_ros" to CMAKE_PREFIX_PATH or set
+[1.990s]   "pcl_ros_DIR" to a directory containing one of the above files.  If
+[1.991s]   "pcl_ros" provides a separate development package or SDK, be sure it has
+[1.991s]   been installed.
+[1.991s] 
+[1.991s] [0m
+[1.991s] -- Configuring incomplete, errors occurred!
+[2.004s] Invoked command in '/home/nuc/Desktop/Autoaim-main/rmos_odom/FAST_LIO-ROS2/build/fast_lio' returned '1': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/local/bin/cmake /home/nuc/Desktop/Autoaim-main/rmos_odom/FAST_LIO-ROS2 -DCMAKE_INSTALL_PREFIX=/home/nuc/Desktop/Autoaim-main/rmos_odom/FAST_LIO-ROS2/install/fast_lio

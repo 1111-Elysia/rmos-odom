@@ -1,0 +1,1020 @@
+[0.000000] (-) TimerEvent: {}
+[0.000150] (fast_lio) JobQueued: {'identifier': 'fast_lio', 'dependencies': OrderedDict()}
+[0.000171] (fast_lio) JobStarted: {'identifier': 'fast_lio'}
+[0.004333] (fast_lio) JobProgress: {'identifier': 'fast_lio', 'progress': 'cmake'}
+[0.004436] (fast_lio) Command: {'cmd': ['/usr/bin/cmake', '/home/nuc/rmos_odom/FAST_LIO-ROS2', '-DCMAKE_INSTALL_PREFIX=/home/nuc/rmos_odom/FAST_LIO-ROS2/install/fast_lio'], 'cwd': '/home/nuc/rmos_odom/FAST_LIO-ROS2/build/fast_lio', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'nuc'), ('LC_TIME', 'zh_CN.UTF-8'), ('XDG_SESSION_TYPE', 'wayland'), ('GIT_ASKPASS', '/usr/share/code/resources/app/extensions/git/dist/askpass.sh'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/nuc'), ('CHROME_DESKTOP', 'code-url-handler.desktop'), ('OLDPWD', '/home/nuc/rmos_odom'), ('TERM_PROGRAM_VERSION', '1.93.0'), ('DESKTOP_SESSION', 'ubuntu'), ('GIO_LAUNCHED_DESKTOP_FILE', '/usr/share/applications/code.desktop'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('VSCODE_GIT_ASKPASS_MAIN', '/usr/share/code/resources/app/extensions/git/dist/askpass-main.js'), ('LC_MONETARY', 'zh_CN.UTF-8'), ('VSCODE_GIT_ASKPASS_NODE', '/usr/share/code/code'), ('MANAGERPID', '1186'), ('DBUS_STARTER_BUS_TYPE', 'session'), ('SYSTEMD_EXEC_PID', '1336'), ('IM_CONFIG_CHECK_ENV', '1'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus,guid=1def846c24083a5b8bb5be5e68027d31'), ('COLORTERM', 'truecolor'), ('GIO_LAUNCHED_DESKTOP_FILE_PID', '3032'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'nuc'), ('JOURNAL_STREAM', '8:34514'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'nuc'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/nuc:@/tmp/.ICE-unix/1336,unix/nuc:/tmp/.ICE-unix/1336'), ('INVOCATION_ID', 'bb545056d0d042f0bfdfc9b72519abb5'), ('XDG_MENU_PREFIX', 'gnome-'), ('LC_ADDRESS', 'zh_CN.UTF-8'), ('GNOME_SETUP_DISPLAY', ':1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('GDK_BACKEND', 'x11'), ('DISPLAY', ':0'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'Unity'), ('LC_TELEPHONE', 'zh_CN.UTF-8'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.PBG542'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('VSCODE_GIT_IPC_HANDLE', '/run/user/1000/vscode-git-bc875e8c82.sock'), ('TERM_PROGRAM', 'vscode'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/opt/ros/humble'), ('ORIGINAL_XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('SHELL', '/bin/bash'), ('LC_NAME', 'zh_CN.UTF-8'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('LC_MEASUREMENT', 'zh_CN.UTF-8'), ('LC_IDENTIFICATION', 'zh_CN.UTF-8'), ('VSCODE_GIT_ASKPASS_EXTRA_ARGS', ''), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/nuc/rmos_odom/FAST_LIO-ROS2/build/fast_lio'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('DBUS_STARTER_ADDRESS', 'unix:path=/run/user/1000/bus,guid=1def846c24083a5b8bb5be5e68027d31'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('LC_NUMERIC', 'zh_CN.UTF-8'), ('LC_PAPER', 'zh_CN.UTF-8'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/opt/ros/humble')]), 'shell': False}
+[0.006244] (fast_lio) StderrLine: {'line': b'/usr/bin/cmake: /usr/local/lib/libcurl.so.4: no version information available (required by /usr/bin/cmake)\n'}
+[0.037676] (fast_lio) StdoutLine: {'line': b'-- The C compiler identification is GNU 11.4.0\n'}
+[0.069668] (fast_lio) StdoutLine: {'line': b'-- The CXX compiler identification is GNU 11.4.0\n'}
+[0.073898] (fast_lio) StdoutLine: {'line': b'-- Detecting C compiler ABI info\n'}
+[0.099499] (-) TimerEvent: {}
+[0.108166] (fast_lio) StdoutLine: {'line': b'-- Detecting C compiler ABI info - done\n'}
+[0.112822] (fast_lio) StdoutLine: {'line': b'-- Check for working C compiler: /usr/bin/cc - skipped\n'}
+[0.113053] (fast_lio) StdoutLine: {'line': b'-- Detecting C compile features\n'}
+[0.113152] (fast_lio) StdoutLine: {'line': b'-- Detecting C compile features - done\n'}
+[0.115187] (fast_lio) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info\n'}
+[0.158023] (fast_lio) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info - done\n'}
+[0.163290] (fast_lio) StdoutLine: {'line': b'-- Check for working CXX compiler: /usr/bin/c++ - skipped\n'}
+[0.163497] (fast_lio) StdoutLine: {'line': b'-- Detecting CXX compile features\n'}
+[0.163661] (fast_lio) StdoutLine: {'line': b'-- Detecting CXX compile features - done\n'}
+[0.164185] (fast_lio) StderrLine: {'line': b'\x1b[0mCurrent CPU archtecture: x86_64\x1b[0m\n'}
+[0.168688] (fast_lio) StderrLine: {'line': b'\x1b[0mProcesser number:  16\x1b[0m\n'}
+[0.168835] (fast_lio) StderrLine: {'line': b'\x1b[0mcore for MP: 3\x1b[0m\n'}
+[0.199838] (-) TimerEvent: {}
+[0.300233] (-) TimerEvent: {}
+[0.363040] (fast_lio) StdoutLine: {'line': b'-- Found PythonLibs: /usr/lib/x86_64-linux-gnu/libpython3.10.so (found version "3.10.12") \n'}
+[0.364056] (fast_lio) StdoutLine: {'line': b'-- Found ament_cmake: 1.3.10 (/opt/ros/humble/share/ament_cmake/cmake)\n'}
+[0.400481] (-) TimerEvent: {}
+[0.452477] (fast_lio) StdoutLine: {'line': b'-- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter \n'}
+[0.500705] (-) TimerEvent: {}
+[0.504408] (fast_lio) StdoutLine: {'line': b'-- Found rclcpp: 16.0.10 (/opt/ros/humble/share/rclcpp/cmake)\n'}
+[0.523934] (fast_lio) StdoutLine: {'line': b'-- Found rosidl_generator_c: 3.1.5 (/opt/ros/humble/share/rosidl_generator_c/cmake)\n'}
+[0.526762] (fast_lio) StdoutLine: {'line': b'-- Found rosidl_adapter: 3.1.5 (/opt/ros/humble/share/rosidl_adapter/cmake)\n'}
+[0.531621] (fast_lio) StdoutLine: {'line': b'-- Found rosidl_generator_cpp: 3.1.5 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)\n'}
+[0.538774] (fast_lio) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[0.547760] (fast_lio) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[0.571773] (fast_lio) StdoutLine: {'line': b'-- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)\n'}
+[0.573110] (fast_lio) StdoutLine: {'line': b'-- Found rmw_fastrtps_cpp: 6.2.7 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)\n'}
+[0.600978] (-) TimerEvent: {}
+[0.619549] (fast_lio) StdoutLine: {'line': b'-- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.2")  \n'}
+[0.636843] (fast_lio) StdoutLine: {'line': b'-- Found FastRTPS: /opt/ros/humble/include  \n'}
+[0.660634] (fast_lio) StdoutLine: {'line': b"-- Using RMW implementation 'rmw_fastrtps_cpp' as default\n"}
+[0.665011] (fast_lio) StdoutLine: {'line': b'-- Looking for pthread.h\n'}
+[0.701243] (-) TimerEvent: {}
+[0.701722] (fast_lio) StdoutLine: {'line': b'-- Looking for pthread.h - found\n'}
+[0.701982] (fast_lio) StdoutLine: {'line': b'-- Performing Test CMAKE_HAVE_LIBC_PTHREAD\n'}
+[0.741901] (fast_lio) StdoutLine: {'line': b'-- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success\n'}
+[0.742639] (fast_lio) StdoutLine: {'line': b'-- Found Threads: TRUE  \n'}
+[0.771578] (fast_lio) StdoutLine: {'line': b'-- Found rclcpp_components: 16.0.10 (/opt/ros/humble/share/rclcpp_components/cmake)\n'}
+[0.787396] (fast_lio) StdoutLine: {'line': b'-- Found geometry_msgs: 4.2.4 (/opt/ros/humble/share/geometry_msgs/cmake)\n'}
+[0.798766] (fast_lio) StdoutLine: {'line': b'-- Found nav_msgs: 4.2.4 (/opt/ros/humble/share/nav_msgs/cmake)\n'}
+[0.801497] (-) TimerEvent: {}
+[0.819494] (fast_lio) StdoutLine: {'line': b'-- Found sensor_msgs: 4.2.4 (/opt/ros/humble/share/sensor_msgs/cmake)\n'}
+[0.830773] (fast_lio) StdoutLine: {'line': b'-- Found std_srvs: 4.2.4 (/opt/ros/humble/share/std_srvs/cmake)\n'}
+[0.841120] (fast_lio) StdoutLine: {'line': b'-- Found visualization_msgs: 4.2.4 (/opt/ros/humble/share/visualization_msgs/cmake)\n'}
+[0.857049] (fast_lio) StdoutLine: {'line': b'-- Found pcl_ros: 2.4.5 (/opt/ros/humble/share/pcl_ros/cmake)\n'}
+[0.882485] (fast_lio) StdoutLine: {'line': b"-- Checking for module 'eigen3'\n"}
+[0.888332] (fast_lio) StdoutLine: {'line': b'--   Found eigen3, version 3.4.0\n'}
+[0.901778] (-) TimerEvent: {}
+[0.902253] (fast_lio) StdoutLine: {'line': b'-- Found Eigen: /usr/include/eigen3 (Required is at least version "3.1") \n'}
+[0.902457] (fast_lio) StdoutLine: {'line': b'-- Eigen found (include: /usr/include/eigen3, version: 3.4.0)\n'}
+[0.923263] (fast_lio) StdoutLine: {'line': b"-- Checking for module 'flann'\n"}
+[0.930403] (fast_lio) StdoutLine: {'line': b'--   Found flann, version 1.9.1\n'}
+[0.948730] (fast_lio) StdoutLine: {'line': b'-- Found FLANN: /usr/lib/x86_64-linux-gnu/libflann_cpp.so  \n'}
+[0.948908] (fast_lio) StdoutLine: {'line': b'-- FLANN found (include: /usr/include, lib: /usr/lib/x86_64-linux-gnu/libflann_cpp.so)\n'}
+[1.002038] (-) TimerEvent: {}
+[1.102445] (-) TimerEvent: {}
+[1.202877] (-) TimerEvent: {}
+[1.303221] (-) TimerEvent: {}
+[1.403750] (-) TimerEvent: {}
+[1.467280] (fast_lio) StdoutLine: {'line': b"-- Checking for module 'libusb-1.0'\n"}
+[1.473546] (fast_lio) StdoutLine: {'line': b'--   Found libusb-1.0, version 1.0.25\n'}
+[1.489420] (fast_lio) StdoutLine: {'line': b'-- Found libusb: /usr/lib/x86_64-linux-gnu/libusb-1.0.so  \n'}
+[1.490120] (fast_lio) StdoutLine: {'line': b'-- OpenNI found (version: 1.5.4.0, include: /usr/include/ni, lib: /usr/lib/libOpenNI.so;libusb::libusb)\n'}
+[1.504093] (-) TimerEvent: {}
+[1.517322] (fast_lio) StdoutLine: {'line': b'-- OpenNI2 found (version: 2.2.0.33, include: /usr/include/openni2, lib: /usr/lib/x86_64-linux-gnu/libOpenNI2.so;libusb::libusb)\n'}
+[1.604403] (-) TimerEvent: {}
+[1.609070] (fast_lio) StdoutLine: {'line': b'-- Eigen found (include: /usr/include/eigen3, version: 3.4.0)\n'}
+[1.612809] (fast_lio) StdoutLine: {'line': b'-- OpenNI found (version: 1.5.4.0, include: /usr/include/ni, lib: /usr/lib/libOpenNI.so;libusb::libusb)\n'}
+[1.617489] (fast_lio) StdoutLine: {'line': b'-- OpenNI2 found (version: 2.2.0.33, include: /usr/include/openni2, lib: /usr/lib/x86_64-linux-gnu/libOpenNI2.so;libusb::libusb)\n'}
+[1.703408] (fast_lio) StdoutLine: {'line': b'-- Found Qhull version 8.0.2\n'}
+[1.704720] (-) TimerEvent: {}
+[1.792174] (fast_lio) StdoutLine: {'line': b'-- OpenNI found (version: 1.5.4.0, include: /usr/include/ni, lib: /usr/lib/libOpenNI.so;libusb::libusb)\n'}
+[1.805039] (-) TimerEvent: {}
+[1.879086] (fast_lio) StdoutLine: {'line': b'-- Found PCL_COMMON: /usr/lib/x86_64-linux-gnu/libpcl_common.so  \n'}
+[1.879695] (fast_lio) StdoutLine: {'line': b'-- Found PCL_KDTREE: /usr/lib/x86_64-linux-gnu/libpcl_kdtree.so  \n'}
+[1.880280] (fast_lio) StdoutLine: {'line': b'-- Found PCL_OCTREE: /usr/lib/x86_64-linux-gnu/libpcl_octree.so  \n'}
+[1.880768] (fast_lio) StdoutLine: {'line': b'-- Found PCL_SEARCH: /usr/lib/x86_64-linux-gnu/libpcl_search.so  \n'}
+[1.881181] (fast_lio) StdoutLine: {'line': b'-- Found PCL_SAMPLE_CONSENSUS: /usr/lib/x86_64-linux-gnu/libpcl_sample_consensus.so  \n'}
+[1.881745] (fast_lio) StdoutLine: {'line': b'-- Found PCL_FILTERS: /usr/lib/x86_64-linux-gnu/libpcl_filters.so  \n'}
+[1.881885] (fast_lio) StdoutLine: {'line': b'-- Found PCL_2D: /usr/include/pcl-1.12  \n'}
+[1.882018] (fast_lio) StdoutLine: {'line': b'-- Found PCL_GEOMETRY: /usr/include/pcl-1.12  \n'}
+[1.882611] (fast_lio) StdoutLine: {'line': b'-- Found PCL_IO: /usr/lib/x86_64-linux-gnu/libpcl_io.so  \n'}
+[1.883312] (fast_lio) StdoutLine: {'line': b'-- Found PCL_FEATURES: /usr/lib/x86_64-linux-gnu/libpcl_features.so  \n'}
+[1.883866] (fast_lio) StdoutLine: {'line': b'-- Found PCL_ML: /usr/lib/x86_64-linux-gnu/libpcl_ml.so  \n'}
+[1.884367] (fast_lio) StdoutLine: {'line': b'-- Found PCL_SEGMENTATION: /usr/lib/x86_64-linux-gnu/libpcl_segmentation.so  \n'}
+[1.885024] (fast_lio) StdoutLine: {'line': b'-- Found PCL_VISUALIZATION: /usr/lib/x86_64-linux-gnu/libpcl_visualization.so  \n'}
+[1.885534] (fast_lio) StdoutLine: {'line': b'-- Found PCL_SURFACE: /usr/lib/x86_64-linux-gnu/libpcl_surface.so  \n'}
+[1.886040] (fast_lio) StdoutLine: {'line': b'-- Found PCL_REGISTRATION: /usr/lib/x86_64-linux-gnu/libpcl_registration.so  \n'}
+[1.886519] (fast_lio) StdoutLine: {'line': b'-- Found PCL_KEYPOINTS: /usr/lib/x86_64-linux-gnu/libpcl_keypoints.so  \n'}
+[1.887088] (fast_lio) StdoutLine: {'line': b'-- Found PCL_TRACKING: /usr/lib/x86_64-linux-gnu/libpcl_tracking.so  \n'}
+[1.887814] (fast_lio) StdoutLine: {'line': b'-- Found PCL_RECOGNITION: /usr/lib/x86_64-linux-gnu/libpcl_recognition.so  \n'}
+[1.888381] (fast_lio) StdoutLine: {'line': b'-- Found PCL_STEREO: /usr/lib/x86_64-linux-gnu/libpcl_stereo.so  \n'}
+[1.888922] (fast_lio) StdoutLine: {'line': b'-- Found PCL_APPS: /usr/lib/x86_64-linux-gnu/libpcl_apps.so  \n'}
+[1.889444] (fast_lio) StdoutLine: {'line': b'-- Found PCL_IN_HAND_SCANNER: /usr/include/pcl-1.12  \n'}
+[1.889547] (fast_lio) StdoutLine: {'line': b'-- Found PCL_MODELER: /usr/include/pcl-1.12  \n'}
+[1.889663] (fast_lio) StdoutLine: {'line': b'-- Found PCL_POINT_CLOUD_EDITOR: /usr/include/pcl-1.12  \n'}
+[1.890203] (fast_lio) StdoutLine: {'line': b'-- Found PCL_OUTOFCORE: /usr/lib/x86_64-linux-gnu/libpcl_outofcore.so  \n'}
+[1.890819] (fast_lio) StdoutLine: {'line': b'-- Found PCL_PEOPLE: /usr/lib/x86_64-linux-gnu/libpcl_people.so  \n'}
+[1.905339] (-) TimerEvent: {}
+[1.913244] (fast_lio) StdoutLine: {'line': b'-- Found eigen3_cmake_module: 0.1.1 (/opt/ros/humble/share/eigen3_cmake_module/cmake)\n'}
+[1.914704] (fast_lio) StdoutLine: {'line': b'-- Found Eigen3: TRUE (found version "3.4.0") \n'}
+[1.914864] (fast_lio) StdoutLine: {'line': b'-- Ensuring Eigen3 include directory is part of orocos-kdl CMake target\n'}
+[1.980289] (fast_lio) StdoutLine: {'line': b'-- Found livox_ros_driver2: 1.0.0 (/home/nuc/rmos_odom/ws_livox/install/livox_ros_driver2/share/livox_ros_driver2/cmake)\n'}
+[1.992179] (fast_lio) StdoutLine: {'line': b'-- Found rosidl_default_generators: 1.2.0 (/opt/ros/humble/share/rosidl_default_generators/cmake)\n'}
+[1.997499] (fast_lio) StderrLine: {'line': b'\x1b[33mCMake Warning (dev) at CMakeLists.txt:84 (find_package):\n'}
+[1.997646] (fast_lio) StderrLine: {'line': b'  Policy CMP0074 is not set: find_package uses <PackageName>_ROOT variables.\n'}
+[1.997721] (fast_lio) StderrLine: {'line': b'  Run "cmake --help-policy CMP0074" for policy details.  Use the cmake_policy\n'}
+[1.997783] (fast_lio) StderrLine: {'line': b'  command to set the policy and suppress this warning.\n'}
+[1.997843] (fast_lio) StderrLine: {'line': b'\n'}
+[1.997903] (fast_lio) StderrLine: {'line': b'  CMake variable PCL_ROOT is set to:\n'}
+[1.997962] (fast_lio) StderrLine: {'line': b'\n'}
+[1.998021] (fast_lio) StderrLine: {'line': b'    /usr\n'}
+[1.998078] (fast_lio) StderrLine: {'line': b'\n'}
+[1.998135] (fast_lio) StderrLine: {'line': b'  For compatibility, CMake is ignoring the variable.\n'}
+[1.998192] (fast_lio) StderrLine: {'line': b'This warning is for project developers.  Use -Wno-dev to suppress it.\n'}
+[1.998250] (fast_lio) StderrLine: {'line': b'\x1b[0m\n'}
+[2.001654] (fast_lio) StdoutLine: {'line': b'-- PCL: /usr/include/pcl-1.12\n'}
+[2.001872] (fast_lio) StderrLine: {'line': b'\x1b[0mEigen:/usr/include/eigen3\x1b[0m\n'}
+[2.005644] (-) TimerEvent: {}
+[2.106003] (-) TimerEvent: {}
+[2.151111] (fast_lio) StdoutLine: {'line': b'-- Found ament_cmake_ros: 0.10.0 (/opt/ros/humble/share/ament_cmake_ros/cmake)\n'}
+[2.206293] (-) TimerEvent: {}
+[2.306621] (-) TimerEvent: {}
+[2.331736] (fast_lio) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[2.401920] (fast_lio) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[2.406895] (-) TimerEvent: {}
+[2.415266] (fast_lio) StdoutLine: {'line': b'-- Found PythonInterp: /usr/bin/python3 (found suitable version "3.10.12", minimum required is "3.6") \n'}
+[2.416252] (fast_lio) StdoutLine: {'line': b'-- Found python_cmake_module: 0.10.0 (/opt/ros/humble/share/python_cmake_module/cmake)\n'}
+[2.430886] (fast_lio) StdoutLine: {'line': b'-- Found PythonLibs: /usr/lib/x86_64-linux-gnu/libpython3.10.so (found suitable version "3.10.12", minimum required is "3.5") \n'}
+[2.431082] (fast_lio) StdoutLine: {'line': b'-- Using PYTHON_EXECUTABLE: /usr/bin/python3\n'}
+[2.431170] (fast_lio) StdoutLine: {'line': b'-- Using PYTHON_INCLUDE_DIRS: /usr/include/python3.10\n'}
+[2.431207] (fast_lio) StdoutLine: {'line': b'-- Using PYTHON_LIBRARIES: /usr/lib/x86_64-linux-gnu/libpython3.10.so\n'}
+[2.444965] (fast_lio) StdoutLine: {'line': b'-- Found PythonExtra: .so  \n'}
+[2.474385] (fast_lio) StdoutLine: {'line': b'-- Configuring done\n'}
+[2.507232] (-) TimerEvent: {}
+[2.517610] (fast_lio) StdoutLine: {'line': b'-- Generating done\n'}
+[2.520453] (fast_lio) StdoutLine: {'line': b'-- Build files have been written to: /home/nuc/rmos_odom/FAST_LIO-ROS2/build/fast_lio\n'}
+[2.534231] (fast_lio) CommandEnded: {'returncode': 0}
+[2.534766] (fast_lio) JobProgress: {'identifier': 'fast_lio', 'progress': 'build'}
+[2.535355] (fast_lio) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/nuc/rmos_odom/FAST_LIO-ROS2/build/fast_lio', '--', '-j16', '-l16'], 'cwd': '/home/nuc/rmos_odom/FAST_LIO-ROS2/build/fast_lio', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'nuc'), ('LC_TIME', 'zh_CN.UTF-8'), ('XDG_SESSION_TYPE', 'wayland'), ('GIT_ASKPASS', '/usr/share/code/resources/app/extensions/git/dist/askpass.sh'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/nuc'), ('CHROME_DESKTOP', 'code-url-handler.desktop'), ('OLDPWD', '/home/nuc/rmos_odom'), ('TERM_PROGRAM_VERSION', '1.93.0'), ('DESKTOP_SESSION', 'ubuntu'), ('GIO_LAUNCHED_DESKTOP_FILE', '/usr/share/applications/code.desktop'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('VSCODE_GIT_ASKPASS_MAIN', '/usr/share/code/resources/app/extensions/git/dist/askpass-main.js'), ('LC_MONETARY', 'zh_CN.UTF-8'), ('VSCODE_GIT_ASKPASS_NODE', '/usr/share/code/code'), ('MANAGERPID', '1186'), ('DBUS_STARTER_BUS_TYPE', 'session'), ('SYSTEMD_EXEC_PID', '1336'), ('IM_CONFIG_CHECK_ENV', '1'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus,guid=1def846c24083a5b8bb5be5e68027d31'), ('COLORTERM', 'truecolor'), ('GIO_LAUNCHED_DESKTOP_FILE_PID', '3032'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'nuc'), ('JOURNAL_STREAM', '8:34514'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'nuc'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/nuc:@/tmp/.ICE-unix/1336,unix/nuc:/tmp/.ICE-unix/1336'), ('INVOCATION_ID', 'bb545056d0d042f0bfdfc9b72519abb5'), ('XDG_MENU_PREFIX', 'gnome-'), ('LC_ADDRESS', 'zh_CN.UTF-8'), ('GNOME_SETUP_DISPLAY', ':1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('GDK_BACKEND', 'x11'), ('DISPLAY', ':0'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'Unity'), ('LC_TELEPHONE', 'zh_CN.UTF-8'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.PBG542'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('VSCODE_GIT_IPC_HANDLE', '/run/user/1000/vscode-git-bc875e8c82.sock'), ('TERM_PROGRAM', 'vscode'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/opt/ros/humble'), ('ORIGINAL_XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('SHELL', '/bin/bash'), ('LC_NAME', 'zh_CN.UTF-8'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('LC_MEASUREMENT', 'zh_CN.UTF-8'), ('LC_IDENTIFICATION', 'zh_CN.UTF-8'), ('VSCODE_GIT_ASKPASS_EXTRA_ARGS', ''), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/nuc/rmos_odom/FAST_LIO-ROS2/build/fast_lio'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('DBUS_STARTER_ADDRESS', 'unix:path=/run/user/1000/bus,guid=1def846c24083a5b8bb5be5e68027d31'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('LC_NUMERIC', 'zh_CN.UTF-8'), ('LC_PAPER', 'zh_CN.UTF-8'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/opt/ros/humble')]), 'shell': False}
+[2.537016] (fast_lio) StderrLine: {'line': b'/usr/bin/cmake: /usr/local/lib/libcurl.so.4: no version information available (required by /usr/bin/cmake)\n'}
+[2.542121] (fast_lio) StderrLine: {'line': b'/usr/bin/cmake: /usr/local/lib/libcurl.so.4: no version information available (required by /usr/bin/cmake)\n'}
+[2.549060] (fast_lio) StderrLine: {'line': b'/usr/bin/cmake: /usr/local/lib/libcurl.so.4: no version information available (required by /usr/bin/cmake)\n'}
+[2.554035] (fast_lio) StderrLine: {'line': b'/usr/bin/cmake: /usr/local/lib/libcurl.so.4: no version information available (required by /usr/bin/cmake)\n'}
+[2.554187] (fast_lio) StderrLine: {'line': b'/usr/bin/cmake: /usr/local/lib/libcurl.so.4: no version information available (required by /usr/bin/cmake)\n'}
+[2.554253] (fast_lio) StderrLine: {'line': b'/usr/bin/cmake: /usr/local/lib/libcurl.so.4: no version information available (required by /usr/bin/cmake)\n'}
+[2.556108] (fast_lio) StdoutLine: {'line': b'[  2%] \x1b[34m\x1b[1mGenerating C code for ROS interfaces\x1b[0m\n'}
+[2.558148] (fast_lio) StderrLine: {'line': b'/usr/bin/cmake: /usr/local/lib/libcurl.so.4: no version information available (required by /usr/bin/cmake)\n'}
+[2.558555] (fast_lio) StderrLine: {'line': b'/usr/bin/cmake: /usr/local/lib/libcurl.so.4: no version information available (required by /usr/bin/cmake)\n'}
+[2.560369] (fast_lio) StdoutLine: {'line': b'[  5%] \x1b[34m\x1b[1mGenerating C++ code for ROS interfaces\x1b[0m\n'}
+[2.561977] (fast_lio) StderrLine: {'line': b'/usr/bin/cmake: /usr/local/lib/libcurl.so.4: no version information available (required by /usr/bin/cmake)\n'}
+[2.563579] (fast_lio) StdoutLine: {'line': b'[  5%] Built target ament_cmake_python_copy_fast_lio\n'}
+[2.566289] (fast_lio) StderrLine: {'line': b'/usr/bin/cmake: /usr/local/lib/libcurl.so.4: no version information available (required by /usr/bin/cmake)\n'}
+[2.607398] (-) TimerEvent: {}
+[2.702818] (fast_lio) StdoutLine: {'line': b'running egg_info\n'}
+[2.702992] (fast_lio) StdoutLine: {'line': b'creating fast_lio.egg-info\n'}
+[2.703109] (fast_lio) StdoutLine: {'line': b'writing fast_lio.egg-info/PKG-INFO\n'}
+[2.703418] (fast_lio) StdoutLine: {'line': b'writing dependency_links to fast_lio.egg-info/dependency_links.txt\n'}
+[2.703629] (fast_lio) StdoutLine: {'line': b'writing top-level names to fast_lio.egg-info/top_level.txt\n'}
+[2.703717] (fast_lio) StdoutLine: {'line': b"writing manifest file 'fast_lio.egg-info/SOURCES.txt'\n"}
+[2.704912] (fast_lio) StdoutLine: {'line': b"reading manifest file 'fast_lio.egg-info/SOURCES.txt'\n"}
+[2.705156] (fast_lio) StdoutLine: {'line': b"writing manifest file 'fast_lio.egg-info/SOURCES.txt'\n"}
+[2.707551] (-) TimerEvent: {}
+[2.720309] (fast_lio) StderrLine: {'line': b'/usr/bin/cmake: /usr/local/lib/libcurl.so.4: no version information available (required by /usr/bin/cmake)\n'}
+[2.722258] (fast_lio) StdoutLine: {'line': b'[  5%] Built target ament_cmake_python_build_fast_lio_egg\n'}
+[2.744942] (fast_lio) StderrLine: {'line': b'/usr/bin/cmake: /usr/local/lib/libcurl.so.4: no version information available (required by /usr/bin/cmake)\n'}
+[2.745149] (fast_lio) StderrLine: {'line': b'/usr/bin/cmake: /usr/local/lib/libcurl.so.4: no version information available (required by /usr/bin/cmake)\n'}
+[2.745361] (fast_lio) StderrLine: {'line': b'/usr/bin/cmake: /usr/local/lib/libcurl.so.4: no version information available (required by /usr/bin/cmake)\n'}
+[2.745907] (fast_lio) StderrLine: {'line': b'/usr/bin/cmake: /usr/local/lib/libcurl.so.4: no version information available (required by /usr/bin/cmake)\n'}
+[2.750510] (fast_lio) StderrLine: {'line': b'/usr/bin/cmake: /usr/local/lib/libcurl.so.4: no version information available (required by /usr/bin/cmake)\n'}
+[2.756123] (fast_lio) StderrLine: {'line': b'/usr/bin/cmake: /usr/local/lib/libcurl.so.4: no version information available (required by /usr/bin/cmake)\n'}
+[2.756961] (fast_lio) StderrLine: {'line': b'/usr/bin/cmake: /usr/local/lib/libcurl.so.4: no version information available (required by /usr/bin/cmake)\n'}
+[2.757114] (fast_lio) StderrLine: {'line': b'/usr/bin/cmake: /usr/local/lib/libcurl.so.4: no version information available (required by /usr/bin/cmake)\n'}
+[2.757180] (fast_lio) StderrLine: {'line': b'/usr/bin/cmake: /usr/local/lib/libcurl.so.4: no version information available (required by /usr/bin/cmake)\n'}
+[2.758044] (fast_lio) StdoutLine: {'line': b'[  8%] \x1b[32mBuilding C object CMakeFiles/fast_lio__rosidl_generator_c.dir/rosidl_generator_c/fast_lio/msg/detail/pose6_d__functions.c.o\x1b[0m\n'}
+[2.760373] (fast_lio) StderrLine: {'line': b'/usr/bin/cmake: /usr/local/lib/libcurl.so.4: no version information available (required by /usr/bin/cmake)\n'}
+[2.761909] (fast_lio) StdoutLine: {'line': b'[  8%] Built target fast_lio__cpp\n'}
+[2.764395] (fast_lio) StderrLine: {'line': b'/usr/bin/cmake: /usr/local/lib/libcurl.so.4: no version information available (required by /usr/bin/cmake)\n'}
+[2.764597] (fast_lio) StderrLine: {'line': b'/usr/bin/cmake: /usr/local/lib/libcurl.so.4: no version information available (required by /usr/bin/cmake)\n'}
+[2.764776] (fast_lio) StderrLine: {'line': b'/usr/bin/cmake: /usr/local/lib/libcurl.so.4: no version information available (required by /usr/bin/cmake)\n'}
+[2.766472] (fast_lio) StdoutLine: {'line': b'[ 17%] \x1b[34m\x1b[1mGenerating C++ type support dispatch for ROS interfaces\x1b[0m\n'}
+[2.766581] (fast_lio) StdoutLine: {'line': b'[ 17%] \x1b[34m\x1b[1mGenerating C++ introspection for ROS interfaces\x1b[0m\n'}
+[2.766654] (fast_lio) StdoutLine: {'line': b'[ 17%] \x1b[34m\x1b[1mGenerating C++ type support for eProsima Fast-RTPS\x1b[0m\n'}
+[2.807728] (-) TimerEvent: {}
+[2.843015] (fast_lio) StderrLine: {'line': b'/usr/bin/cmake: /usr/local/lib/libcurl.so.4: no version information available (required by /usr/bin/cmake)\n'}
+[2.844975] (fast_lio) StdoutLine: {'line': b'[ 20%] \x1b[32m\x1b[1mLinking C shared library libfast_lio__rosidl_generator_c.so\x1b[0m\n'}
+[2.846178] (fast_lio) StderrLine: {'line': b'/usr/bin/cmake: /usr/local/lib/libcurl.so.4: no version information available (required by /usr/bin/cmake)\n'}
+[2.865697] (fast_lio) StderrLine: {'line': b'/usr/bin/cmake: /usr/local/lib/libcurl.so.4: no version information available (required by /usr/bin/cmake)\n'}
+[2.867595] (fast_lio) StdoutLine: {'line': b'[ 20%] Built target fast_lio__rosidl_generator_c\n'}
+[2.870312] (fast_lio) StderrLine: {'line': b'/usr/bin/cmake: /usr/local/lib/libcurl.so.4: no version information available (required by /usr/bin/cmake)\n'}
+[2.871338] (fast_lio) StderrLine: {'line': b'/usr/bin/cmake: /usr/local/lib/libcurl.so.4: no version information available (required by /usr/bin/cmake)\n'}
+[2.871484] (fast_lio) StderrLine: {'line': b'/usr/bin/cmake: /usr/local/lib/libcurl.so.4: no version information available (required by /usr/bin/cmake)\n'}
+[2.872190] (fast_lio) StdoutLine: {'line': b'[ 22%] \x1b[34m\x1b[1mGenerating C type support for eProsima Fast-RTPS\x1b[0m\n'}
+[2.873682] (fast_lio) StdoutLine: {'line': b'[ 25%] \x1b[34m\x1b[1mGenerating C introspection for ROS interfaces\x1b[0m\n'}
+[2.873848] (fast_lio) StdoutLine: {'line': b'[ 28%] \x1b[34m\x1b[1mGenerating C type support dispatch for ROS interfaces\x1b[0m\n'}
+[2.907865] (-) TimerEvent: {}
+[2.959309] (fast_lio) StderrLine: {'line': b'/usr/bin/cmake: /usr/local/lib/libcurl.so.4: no version information available (required by /usr/bin/cmake)\n'}
+[2.964478] (fast_lio) StderrLine: {'line': b'/usr/bin/cmake: /usr/local/lib/libcurl.so.4: no version information available (required by /usr/bin/cmake)\n'}
+[2.966447] (fast_lio) StdoutLine: {'line': b'[ 31%] \x1b[32mBuilding CXX object CMakeFiles/fast_lio__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/fast_lio/msg/pose6_d__type_support.cpp.o\x1b[0m\n'}
+[2.966663] (fast_lio) StderrLine: {'line': b'/usr/bin/cmake: /usr/local/lib/libcurl.so.4: no version information available (required by /usr/bin/cmake)\n'}
+[2.970541] (fast_lio) StderrLine: {'line': b'/usr/bin/cmake: /usr/local/lib/libcurl.so.4: no version information available (required by /usr/bin/cmake)\n'}
+[2.975865] (fast_lio) StderrLine: {'line': b'/usr/bin/cmake: /usr/local/lib/libcurl.so.4: no version information available (required by /usr/bin/cmake)\n'}
+[2.977789] (fast_lio) StdoutLine: {'line': b'[ 34%] \x1b[32mBuilding CXX object CMakeFiles/fast_lio__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/fast_lio/msg/detail/pose6_d__type_support.cpp.o\x1b[0m\n'}
+[2.983269] (fast_lio) StderrLine: {'line': b'/usr/bin/cmake: /usr/local/lib/libcurl.so.4: no version information available (required by /usr/bin/cmake)\n'}
+[2.986856] (fast_lio) StderrLine: {'line': b'/usr/bin/cmake: /usr/local/lib/libcurl.so.4: no version information available (required by /usr/bin/cmake)\n'}
+[2.991877] (fast_lio) StderrLine: {'line': b'/usr/bin/cmake: /usr/local/lib/libcurl.so.4: no version information available (required by /usr/bin/cmake)\n'}
+[2.993627] (fast_lio) StdoutLine: {'line': b'[ 37%] \x1b[32mBuilding CXX object CMakeFiles/fast_lio__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/fast_lio/msg/detail/dds_fastrtps/pose6_d__type_support.cpp.o\x1b[0m\n'}
+[3.008128] (-) TimerEvent: {}
+[3.098970] (fast_lio) StderrLine: {'line': b'/usr/bin/cmake: /usr/local/lib/libcurl.so.4: no version information available (required by /usr/bin/cmake)\n'}
+[3.102441] (fast_lio) StderrLine: {'line': b'/usr/bin/cmake: /usr/local/lib/libcurl.so.4: no version information available (required by /usr/bin/cmake)\n'}
+[3.103428] (fast_lio) StderrLine: {'line': b'/usr/bin/cmake: /usr/local/lib/libcurl.so.4: no version information available (required by /usr/bin/cmake)\n'}
+[3.106204] (fast_lio) StderrLine: {'line': b'/usr/bin/cmake: /usr/local/lib/libcurl.so.4: no version information available (required by /usr/bin/cmake)\n'}
+[3.108283] (fast_lio) StderrLine: {'line': b'/usr/bin/cmake: /usr/local/lib/libcurl.so.4: no version information available (required by /usr/bin/cmake)\n'}
+[3.108385] (-) TimerEvent: {}
+[3.110268] (fast_lio) StdoutLine: {'line': b'[ 40%] \x1b[32mBuilding CXX object CMakeFiles/fast_lio__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/fast_lio/msg/detail/pose6_d__type_support_c.cpp.o\x1b[0m\n'}
+[3.111233] (fast_lio) StderrLine: {'line': b'/usr/bin/cmake: /usr/local/lib/libcurl.so.4: no version information available (required by /usr/bin/cmake)\n'}
+[3.113423] (fast_lio) StdoutLine: {'line': b'[ 42%] \x1b[32mBuilding C object CMakeFiles/fast_lio__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/fast_lio/msg/detail/pose6_d__type_support.c.o\x1b[0m\n'}
+[3.130291] (fast_lio) StderrLine: {'line': b'/usr/bin/cmake: /usr/local/lib/libcurl.so.4: no version information available (required by /usr/bin/cmake)\n'}
+[3.136138] (fast_lio) StderrLine: {'line': b'/usr/bin/cmake: /usr/local/lib/libcurl.so.4: no version information available (required by /usr/bin/cmake)\n'}
+[3.138562] (fast_lio) StdoutLine: {'line': b'[ 45%] \x1b[32mBuilding CXX object CMakeFiles/fast_lio__rosidl_typesupport_c.dir/rosidl_typesupport_c/fast_lio/msg/pose6_d__type_support.cpp.o\x1b[0m\n'}
+[3.159175] (fast_lio) StderrLine: {'line': b'/usr/bin/cmake: /usr/local/lib/libcurl.so.4: no version information available (required by /usr/bin/cmake)\n'}
+[3.159580] (fast_lio) StderrLine: {'line': b'/usr/bin/cmake: /usr/local/lib/libcurl.so.4: no version information available (required by /usr/bin/cmake)\n'}
+[3.161171] (fast_lio) StdoutLine: {'line': b'[ 48%] \x1b[32m\x1b[1mLinking C shared library libfast_lio__rosidl_typesupport_introspection_c.so\x1b[0m\n'}
+[3.161339] (fast_lio) StdoutLine: {'line': b'[ 51%] \x1b[32m\x1b[1mLinking CXX shared library libfast_lio__rosidl_typesupport_c.so\x1b[0m\n'}
+[3.161588] (fast_lio) StderrLine: {'line': b'/usr/bin/cmake: /usr/local/lib/libcurl.so.4: no version information available (required by /usr/bin/cmake)\n'}
+[3.162368] (fast_lio) StderrLine: {'line': b'/usr/bin/cmake: /usr/local/lib/libcurl.so.4: no version information available (required by /usr/bin/cmake)\n'}
+[3.162440] (fast_lio) StderrLine: {'line': b'/usr/bin/cmake: /usr/local/lib/libcurl.so.4: no version information available (required by /usr/bin/cmake)\n'}
+[3.163759] (fast_lio) StdoutLine: {'line': b'[ 54%] \x1b[32m\x1b[1mLinking CXX shared library libfast_lio__rosidl_typesupport_cpp.so\x1b[0m\n'}
+[3.165321] (fast_lio) StderrLine: {'line': b'/usr/bin/cmake: /usr/local/lib/libcurl.so.4: no version information available (required by /usr/bin/cmake)\n'}
+[3.178910] (fast_lio) StderrLine: {'line': b'/usr/bin/cmake: /usr/local/lib/libcurl.so.4: no version information available (required by /usr/bin/cmake)\n'}
+[3.180973] (fast_lio) StdoutLine: {'line': b'[ 54%] Built target fast_lio__rosidl_typesupport_introspection_c\n'}
+[3.183826] (fast_lio) StderrLine: {'line': b'/usr/bin/cmake: /usr/local/lib/libcurl.so.4: no version information available (required by /usr/bin/cmake)\n'}
+[3.185816] (fast_lio) StdoutLine: {'line': b'[ 54%] Built target fast_lio__rosidl_typesupport_c\n'}
+[3.186730] (fast_lio) StderrLine: {'line': b'/usr/bin/cmake: /usr/local/lib/libcurl.so.4: no version information available (required by /usr/bin/cmake)\n'}
+[3.188694] (fast_lio) StdoutLine: {'line': b'[ 54%] Built target fast_lio__rosidl_typesupport_cpp\n'}
+[3.192243] (fast_lio) StderrLine: {'line': b'/usr/bin/cmake: /usr/local/lib/libcurl.so.4: no version information available (required by /usr/bin/cmake)\n'}
+[3.197895] (fast_lio) StderrLine: {'line': b'/usr/bin/cmake: /usr/local/lib/libcurl.so.4: no version information available (required by /usr/bin/cmake)\n'}
+[3.198641] (fast_lio) StderrLine: {'line': b'/usr/bin/cmake: /usr/local/lib/libcurl.so.4: no version information available (required by /usr/bin/cmake)\n'}
+[3.198782] (fast_lio) StderrLine: {'line': b'/usr/bin/cmake: /usr/local/lib/libcurl.so.4: no version information available (required by /usr/bin/cmake)\n'}
+[3.200020] (fast_lio) StdoutLine: {'line': b'[ 57%] \x1b[32mBuilding CXX object CMakeFiles/fastlio_mapping.dir/src/laserMapping.cpp.o\x1b[0m\n'}
+[3.201359] (fast_lio) StdoutLine: {'line': b'[ 62%] \x1b[32mBuilding CXX object CMakeFiles/fastlio_mapping.dir/src/preprocess.cpp.o\x1b[0m\n'}
+[3.201493] (fast_lio) StdoutLine: {'line': b'[ 62%] \x1b[32mBuilding CXX object CMakeFiles/fastlio_mapping.dir/include/ikd-Tree/ikd_Tree.cpp.o\x1b[0m\n'}
+[3.208547] (-) TimerEvent: {}
+[3.308968] (-) TimerEvent: {}
+[3.351706] (fast_lio) StderrLine: {'line': b'/usr/bin/cmake: /usr/local/lib/libcurl.so.4: no version information available (required by /usr/bin/cmake)\n'}
+[3.353669] (fast_lio) StdoutLine: {'line': b'[ 65%] \x1b[32m\x1b[1mLinking CXX shared library libfast_lio__rosidl_typesupport_introspection_cpp.so\x1b[0m\n'}
+[3.355159] (fast_lio) StderrLine: {'line': b'/usr/bin/cmake: /usr/local/lib/libcurl.so.4: no version information available (required by /usr/bin/cmake)\n'}
+[3.366497] (fast_lio) StderrLine: {'line': b'/usr/bin/cmake: /usr/local/lib/libcurl.so.4: no version information available (required by /usr/bin/cmake)\n'}
+[3.369093] (fast_lio) StdoutLine: {'line': b'[ 68%] \x1b[32m\x1b[1mLinking CXX shared library libfast_lio__rosidl_typesupport_fastrtps_cpp.so\x1b[0m\n'}
+[3.370944] (fast_lio) StderrLine: {'line': b'/usr/bin/cmake: /usr/local/lib/libcurl.so.4: no version information available (required by /usr/bin/cmake)\n'}
+[3.378883] (fast_lio) StderrLine: {'line': b'/usr/bin/cmake: /usr/local/lib/libcurl.so.4: no version information available (required by /usr/bin/cmake)\n'}
+[3.382010] (fast_lio) StdoutLine: {'line': b'[ 68%] Built target fast_lio__rosidl_typesupport_introspection_cpp\n'}
+[3.386753] (fast_lio) StderrLine: {'line': b'/usr/bin/cmake: /usr/local/lib/libcurl.so.4: no version information available (required by /usr/bin/cmake)\n'}
+[3.388899] (fast_lio) StdoutLine: {'line': b'[ 71%] \x1b[32m\x1b[1mLinking CXX shared library libfast_lio__rosidl_typesupport_fastrtps_c.so\x1b[0m\n'}
+[3.390549] (fast_lio) StderrLine: {'line': b'/usr/bin/cmake: /usr/local/lib/libcurl.so.4: no version information available (required by /usr/bin/cmake)\n'}
+[3.409297] (-) TimerEvent: {}
+[3.430010] (fast_lio) StderrLine: {'line': b'/usr/bin/cmake: /usr/local/lib/libcurl.so.4: no version information available (required by /usr/bin/cmake)\n'}
+[3.433275] (fast_lio) StdoutLine: {'line': b'[ 71%] Built target fast_lio__rosidl_typesupport_fastrtps_cpp\n'}
+[3.449250] (fast_lio) StderrLine: {'line': b'/usr/bin/cmake: /usr/local/lib/libcurl.so.4: no version information available (required by /usr/bin/cmake)\n'}
+[3.450994] (fast_lio) StdoutLine: {'line': b'[ 71%] Built target fast_lio__rosidl_typesupport_fastrtps_c\n'}
+[3.453870] (fast_lio) StderrLine: {'line': b'/usr/bin/cmake: /usr/local/lib/libcurl.so.4: no version information available (required by /usr/bin/cmake)\n'}
+[3.458653] (fast_lio) StderrLine: {'line': b'/usr/bin/cmake: /usr/local/lib/libcurl.so.4: no version information available (required by /usr/bin/cmake)\n'}
+[3.460414] (fast_lio) StdoutLine: {'line': b'[ 71%] Built target fast_lio\n'}
+[3.463111] (fast_lio) StderrLine: {'line': b'/usr/bin/cmake: /usr/local/lib/libcurl.so.4: no version information available (required by /usr/bin/cmake)\n'}
+[3.467907] (fast_lio) StderrLine: {'line': b'/usr/bin/cmake: /usr/local/lib/libcurl.so.4: no version information available (required by /usr/bin/cmake)\n'}
+[3.469633] (fast_lio) StdoutLine: {'line': b'[ 74%] \x1b[34m\x1b[1mGenerating Python code for ROS interfaces\x1b[0m\n'}
+[3.509537] (-) TimerEvent: {}
+[3.609849] (-) TimerEvent: {}
+[3.710264] (-) TimerEvent: {}
+[3.758274] (fast_lio) StderrLine: {'line': b'/usr/bin/cmake: /usr/local/lib/libcurl.so.4: no version information available (required by /usr/bin/cmake)\n'}
+[3.758602] (fast_lio) StderrLine: {'line': b'/usr/bin/cmake: /usr/local/lib/libcurl.so.4: no version information available (required by /usr/bin/cmake)\n'}
+[3.758761] (fast_lio) StderrLine: {'line': b'/usr/bin/cmake: /usr/local/lib/libcurl.so.4: no version information available (required by /usr/bin/cmake)\n'}
+[3.758842] (fast_lio) StderrLine: {'line': b'/usr/bin/cmake: /usr/local/lib/libcurl.so.4: no version information available (required by /usr/bin/cmake)\n'}
+[3.758931] (fast_lio) StderrLine: {'line': b'/usr/bin/cmake: /usr/local/lib/libcurl.so.4: no version information available (required by /usr/bin/cmake)\n'}
+[3.763475] (fast_lio) StderrLine: {'line': b'/usr/bin/cmake: /usr/local/lib/libcurl.so.4: no version information available (required by /usr/bin/cmake)\n'}
+[3.765455] (fast_lio) StdoutLine: {'line': b'[ 74%] Built target fast_lio__py\n'}
+[3.767929] (fast_lio) StderrLine: {'line': b'/usr/bin/cmake: /usr/local/lib/libcurl.so.4: no version information available (required by /usr/bin/cmake)\n'}
+[3.772668] (fast_lio) StderrLine: {'line': b'/usr/bin/cmake: /usr/local/lib/libcurl.so.4: no version information available (required by /usr/bin/cmake)\n'}
+[3.774675] (fast_lio) StdoutLine: {'line': b'[ 77%] \x1b[32mBuilding C object CMakeFiles/fast_lio__rosidl_generator_py.dir/rosidl_generator_py/fast_lio/msg/_pose6_d_s.c.o\x1b[0m\n'}
+[3.810538] (-) TimerEvent: {}
+[3.869502] (fast_lio) StderrLine: {'line': b'/usr/bin/cmake: /usr/local/lib/libcurl.so.4: no version information available (required by /usr/bin/cmake)\n'}
+[3.871452] (fast_lio) StdoutLine: {'line': b'[ 80%] \x1b[32m\x1b[1mLinking C shared library rosidl_generator_py/fast_lio/libfast_lio__rosidl_generator_py.so\x1b[0m\n'}
+[3.872882] (fast_lio) StderrLine: {'line': b'/usr/bin/cmake: /usr/local/lib/libcurl.so.4: no version information available (required by /usr/bin/cmake)\n'}
+[3.893065] (fast_lio) StderrLine: {'line': b'/usr/bin/cmake: /usr/local/lib/libcurl.so.4: no version information available (required by /usr/bin/cmake)\n'}
+[3.894976] (fast_lio) StdoutLine: {'line': b'[ 80%] Built target fast_lio__rosidl_generator_py\n'}
+[3.898042] (fast_lio) StderrLine: {'line': b'/usr/bin/cmake: /usr/local/lib/libcurl.so.4: no version information available (required by /usr/bin/cmake)\n'}
+[3.898338] (fast_lio) StderrLine: {'line': b'/usr/bin/cmake: /usr/local/lib/libcurl.so.4: no version information available (required by /usr/bin/cmake)\n'}
+[3.899506] (fast_lio) StderrLine: {'line': b'/usr/bin/cmake: /usr/local/lib/libcurl.so.4: no version information available (required by /usr/bin/cmake)\n'}
+[3.902973] (fast_lio) StderrLine: {'line': b'/usr/bin/cmake: /usr/local/lib/libcurl.so.4: no version information available (required by /usr/bin/cmake)\n'}
+[3.903223] (fast_lio) StderrLine: {'line': b'/usr/bin/cmake: /usr/local/lib/libcurl.so.4: no version information available (required by /usr/bin/cmake)\n'}
+[3.904901] (fast_lio) StdoutLine: {'line': b'[ 82%] \x1b[32mBuilding C object CMakeFiles/fast_lio__rosidl_typesupport_fastrtps_c__pyext.dir/rosidl_generator_py/fast_lio/_fast_lio_s.ep.rosidl_typesupport_fastrtps_c.c.o\x1b[0m\n'}
+[3.905062] (fast_lio) StdoutLine: {'line': b'[ 85%] \x1b[32mBuilding C object CMakeFiles/fast_lio__rosidl_typesupport_introspection_c__pyext.dir/rosidl_generator_py/fast_lio/_fast_lio_s.ep.rosidl_typesupport_introspection_c.c.o\x1b[0m\n'}
+[3.905786] (fast_lio) StderrLine: {'line': b'/usr/bin/cmake: /usr/local/lib/libcurl.so.4: no version information available (required by /usr/bin/cmake)\n'}
+[3.908070] (fast_lio) StdoutLine: {'line': b'[ 88%] \x1b[32mBuilding C object CMakeFiles/fast_lio__rosidl_typesupport_c__pyext.dir/rosidl_generator_py/fast_lio/_fast_lio_s.ep.rosidl_typesupport_c.c.o\x1b[0m\n'}
+[3.910673] (-) TimerEvent: {}
+[3.983355] (fast_lio) StderrLine: {'line': b'/usr/bin/cmake: /usr/local/lib/libcurl.so.4: no version information available (required by /usr/bin/cmake)\n'}
+[3.983518] (fast_lio) StderrLine: {'line': b'/usr/bin/cmake: /usr/local/lib/libcurl.so.4: no version information available (required by /usr/bin/cmake)\n'}
+[3.985245] (fast_lio) StdoutLine: {'line': b'[ 94%] \x1b[32m\x1b[1mLinking C shared library rosidl_generator_py/fast_lio/fast_lio_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so\x1b[0m\n'}
+[3.985426] (fast_lio) StdoutLine: {'line': b'[ 94%] \x1b[32m\x1b[1mLinking C shared library rosidl_generator_py/fast_lio/fast_lio_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so\x1b[0m\n'}
+[3.987081] (fast_lio) StderrLine: {'line': b'/usr/bin/cmake: /usr/local/lib/libcurl.so.4: no version information available (required by /usr/bin/cmake)\n'}
+[3.987260] (fast_lio) StderrLine: {'line': b'/usr/bin/cmake: /usr/local/lib/libcurl.so.4: no version information available (required by /usr/bin/cmake)\n'}
+[4.003595] (fast_lio) StderrLine: {'line': b'/usr/bin/cmake: /usr/local/lib/libcurl.so.4: no version information available (required by /usr/bin/cmake)\n'}
+[4.003768] (fast_lio) StderrLine: {'line': b'/usr/bin/cmake: /usr/local/lib/libcurl.so.4: no version information available (required by /usr/bin/cmake)\n'}
+[4.005508] (fast_lio) StdoutLine: {'line': b'[ 94%] Built target fast_lio__rosidl_typesupport_introspection_c__pyext\n'}
+[4.005680] (fast_lio) StdoutLine: {'line': b'[ 94%] Built target fast_lio__rosidl_typesupport_fastrtps_c__pyext\n'}
+[4.011023] (-) TimerEvent: {}
+[4.013582] (fast_lio) StderrLine: {'line': b'/usr/bin/cmake: /usr/local/lib/libcurl.so.4: no version information available (required by /usr/bin/cmake)\n'}
+[4.015441] (fast_lio) StdoutLine: {'line': b'[ 97%] \x1b[32m\x1b[1mLinking C shared library rosidl_generator_py/fast_lio/fast_lio_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so\x1b[0m\n'}
+[4.016981] (fast_lio) StderrLine: {'line': b'/usr/bin/cmake: /usr/local/lib/libcurl.so.4: no version information available (required by /usr/bin/cmake)\n'}
+[4.035357] (fast_lio) StderrLine: {'line': b'/usr/bin/cmake: /usr/local/lib/libcurl.so.4: no version information available (required by /usr/bin/cmake)\n'}
+[4.037443] (fast_lio) StdoutLine: {'line': b'[ 97%] Built target fast_lio__rosidl_typesupport_c__pyext\n'}
+[4.111234] (-) TimerEvent: {}
+[4.211625] (-) TimerEvent: {}
+[4.312150] (-) TimerEvent: {}
+[4.412695] (-) TimerEvent: {}
+[4.513214] (-) TimerEvent: {}
+[4.613736] (-) TimerEvent: {}
+[4.714272] (-) TimerEvent: {}
+[4.814791] (-) TimerEvent: {}
+[4.915291] (-) TimerEvent: {}
+[5.015816] (-) TimerEvent: {}
+[5.116229] (-) TimerEvent: {}
+[5.216651] (-) TimerEvent: {}
+[5.317077] (-) TimerEvent: {}
+[5.417500] (-) TimerEvent: {}
+[5.517913] (-) TimerEvent: {}
+[5.618367] (-) TimerEvent: {}
+[5.718769] (-) TimerEvent: {}
+[5.819181] (-) TimerEvent: {}
+[5.919597] (-) TimerEvent: {}
+[6.020015] (-) TimerEvent: {}
+[6.120418] (-) TimerEvent: {}
+[6.220835] (-) TimerEvent: {}
+[6.321148] (-) TimerEvent: {}
+[6.421578] (-) TimerEvent: {}
+[6.522007] (-) TimerEvent: {}
+[6.622428] (-) TimerEvent: {}
+[6.722856] (-) TimerEvent: {}
+[6.823279] (-) TimerEvent: {}
+[6.923718] (-) TimerEvent: {}
+[7.024155] (-) TimerEvent: {}
+[7.124564] (-) TimerEvent: {}
+[7.225002] (-) TimerEvent: {}
+[7.325407] (-) TimerEvent: {}
+[7.425840] (-) TimerEvent: {}
+[7.526259] (-) TimerEvent: {}
+[7.626676] (-) TimerEvent: {}
+[7.631053] (fast_lio) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/usr/include/boost/smart_ptr/detail/sp_thread_sleep.hpp:22\x1b[m\x1b[K,\n'}
+[7.631297] (fast_lio) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/usr/include/boost/smart_ptr/detail/yield_k.hpp:23\x1b[m\x1b[K,\n'}
+[7.631349] (fast_lio) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/usr/include/boost/smart_ptr/detail/spinlock_gcc_atomic.hpp:14\x1b[m\x1b[K,\n'}
+[7.631385] (fast_lio) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/usr/include/boost/smart_ptr/detail/spinlock.hpp:42\x1b[m\x1b[K,\n'}
+[7.631418] (fast_lio) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/usr/include/boost/smart_ptr/detail/spinlock_pool.hpp:25\x1b[m\x1b[K,\n'}
+[7.631448] (fast_lio) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/usr/include/boost/smart_ptr/shared_ptr.hpp:29\x1b[m\x1b[K,\n'}
+[7.631477] (fast_lio) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/usr/include/boost/shared_ptr.hpp:17\x1b[m\x1b[K,\n'}
+[7.631507] (fast_lio) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/usr/include/boost/date_time/microsec_time_clock.hpp:18\x1b[m\x1b[K,\n'}
+[7.631537] (fast_lio) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/usr/include/boost/interprocess/detail/posix_time_types_wrk.hpp:31\x1b[m\x1b[K,\n'}
+[7.631567] (fast_lio) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/usr/include/boost/interprocess/detail/os_thread_functions.hpp:36\x1b[m\x1b[K,\n'}
+[7.631596] (fast_lio) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/usr/include/boost/interprocess/sync/file_lock.hpp:26\x1b[m\x1b[K,\n'}
+[7.631623] (fast_lio) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/usr/include/pcl-1.12/pcl/io/pcd_io.h:46\x1b[m\x1b[K,\n'}
+[7.631651] (fast_lio) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/pcl_conversions/pcl_conversions/pcl_conversions.h:73\x1b[m\x1b[K,\n'}
+[7.631689] (fast_lio) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/nuc/rmos_odom/FAST_LIO-ROS2/src/IMU_Processing.hpp:18\x1b[m\x1b[K,\n'}
+[7.631718] (fast_lio) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/nuc/rmos_odom/FAST_LIO-ROS2/src/laserMapping.cpp:47\x1b[m\x1b[K:\n'}
+[7.631746] (fast_lio) StderrLine: {'line': b'\x1b[01m\x1b[K/usr/include/boost/bind.hpp:36:1:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[K#pragma message: The practice of declaring the Bind placeholders (_1, _2, ...) in the global namespace is deprecated. Please use <boost/bind/bind.hpp> + using namespace boost::placeholders, or define BOOST_BIND_GLOBAL_PLACEHOLDERS to retain the current behavior.\x1b[m\x1b[K\xe2\x80\x99\n'}
+[7.631782] (fast_lio) StderrLine: {'line': b'   36 | \x1b[01;36m\x1b[KBOOST_PRAGMA_MESSAGE\x1b[m\x1b[K(\n'}
+[7.631814] (fast_lio) StderrLine: {'line': b'      | \x1b[01;36m\x1b[K^~~~~~~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[7.726895] (-) TimerEvent: {}
+[7.827256] (-) TimerEvent: {}
+[7.927636] (-) TimerEvent: {}
+[8.028065] (-) TimerEvent: {}
+[8.128402] (-) TimerEvent: {}
+[8.228775] (-) TimerEvent: {}
+[8.329180] (-) TimerEvent: {}
+[8.429546] (-) TimerEvent: {}
+[8.529870] (-) TimerEvent: {}
+[8.630204] (-) TimerEvent: {}
+[8.730615] (-) TimerEvent: {}
+[8.830930] (-) TimerEvent: {}
+[8.931280] (-) TimerEvent: {}
+[9.031713] (-) TimerEvent: {}
+[9.132110] (-) TimerEvent: {}
+[9.232533] (-) TimerEvent: {}
+[9.332943] (-) TimerEvent: {}
+[9.433355] (-) TimerEvent: {}
+[9.533760] (-) TimerEvent: {}
+[9.634174] (-) TimerEvent: {}
+[9.734569] (-) TimerEvent: {}
+[9.834973] (-) TimerEvent: {}
+[9.935289] (-) TimerEvent: {}
+[10.035700] (-) TimerEvent: {}
+[10.136109] (-) TimerEvent: {}
+[10.236538] (-) TimerEvent: {}
+[10.336933] (-) TimerEvent: {}
+[10.437345] (-) TimerEvent: {}
+[10.537743] (-) TimerEvent: {}
+[10.638198] (-) TimerEvent: {}
+[10.738596] (-) TimerEvent: {}
+[10.839021] (-) TimerEvent: {}
+[10.939366] (-) TimerEvent: {}
+[11.039839] (-) TimerEvent: {}
+[11.140262] (-) TimerEvent: {}
+[11.240686] (-) TimerEvent: {}
+[11.341169] (-) TimerEvent: {}
+[11.441633] (-) TimerEvent: {}
+[11.542119] (-) TimerEvent: {}
+[11.642569] (-) TimerEvent: {}
+[11.743055] (-) TimerEvent: {}
+[11.843359] (-) TimerEvent: {}
+[11.943848] (-) TimerEvent: {}
+[12.044299] (-) TimerEvent: {}
+[12.144849] (-) TimerEvent: {}
+[12.245324] (-) TimerEvent: {}
+[12.345783] (-) TimerEvent: {}
+[12.446214] (-) TimerEvent: {}
+[12.546676] (-) TimerEvent: {}
+[12.647257] (-) TimerEvent: {}
+[12.747643] (-) TimerEvent: {}
+[12.848074] (-) TimerEvent: {}
+[12.948515] (-) TimerEvent: {}
+[13.048969] (-) TimerEvent: {}
+[13.149416] (-) TimerEvent: {}
+[13.249869] (-) TimerEvent: {}
+[13.350288] (-) TimerEvent: {}
+[13.450735] (-) TimerEvent: {}
+[13.551197] (-) TimerEvent: {}
+[13.651630] (-) TimerEvent: {}
+[13.752092] (-) TimerEvent: {}
+[13.852520] (-) TimerEvent: {}
+[13.952998] (-) TimerEvent: {}
+[14.053414] (-) TimerEvent: {}
+[14.153819] (-) TimerEvent: {}
+[14.254272] (-) TimerEvent: {}
+[14.354737] (-) TimerEvent: {}
+[14.455169] (-) TimerEvent: {}
+[14.555535] (-) TimerEvent: {}
+[14.655952] (-) TimerEvent: {}
+[14.756408] (-) TimerEvent: {}
+[14.856838] (-) TimerEvent: {}
+[14.957196] (-) TimerEvent: {}
+[15.057622] (-) TimerEvent: {}
+[15.158088] (-) TimerEvent: {}
+[15.258509] (-) TimerEvent: {}
+[15.358942] (-) TimerEvent: {}
+[15.459385] (-) TimerEvent: {}
+[15.559737] (-) TimerEvent: {}
+[15.660216] (-) TimerEvent: {}
+[15.760679] (-) TimerEvent: {}
+[15.861119] (-) TimerEvent: {}
+[15.961451] (-) TimerEvent: {}
+[16.061864] (-) TimerEvent: {}
+[16.162327] (-) TimerEvent: {}
+[16.262778] (-) TimerEvent: {}
+[16.363266] (-) TimerEvent: {}
+[16.463690] (-) TimerEvent: {}
+[16.564126] (-) TimerEvent: {}
+[16.664557] (-) TimerEvent: {}
+[16.764987] (-) TimerEvent: {}
+[16.865442] (-) TimerEvent: {}
+[16.965872] (-) TimerEvent: {}
+[17.066334] (-) TimerEvent: {}
+[17.166795] (-) TimerEvent: {}
+[17.267220] (-) TimerEvent: {}
+[17.367567] (-) TimerEvent: {}
+[17.468024] (-) TimerEvent: {}
+[17.568485] (-) TimerEvent: {}
+[17.668930] (-) TimerEvent: {}
+[17.769397] (-) TimerEvent: {}
+[17.869824] (-) TimerEvent: {}
+[17.970315] (-) TimerEvent: {}
+[18.070777] (-) TimerEvent: {}
+[18.171302] (-) TimerEvent: {}
+[18.271751] (-) TimerEvent: {}
+[18.372235] (-) TimerEvent: {}
+[18.472682] (-) TimerEvent: {}
+[18.573122] (-) TimerEvent: {}
+[18.673581] (-) TimerEvent: {}
+[18.774028] (-) TimerEvent: {}
+[18.874472] (-) TimerEvent: {}
+[18.974975] (-) TimerEvent: {}
+[19.075273] (-) TimerEvent: {}
+[19.175655] (-) TimerEvent: {}
+[19.276142] (-) TimerEvent: {}
+[19.376578] (-) TimerEvent: {}
+[19.477045] (-) TimerEvent: {}
+[19.577500] (-) TimerEvent: {}
+[19.677975] (-) TimerEvent: {}
+[19.778438] (-) TimerEvent: {}
+[19.878882] (-) TimerEvent: {}
+[19.979345] (-) TimerEvent: {}
+[20.079779] (-) TimerEvent: {}
+[20.180235] (-) TimerEvent: {}
+[20.280696] (-) TimerEvent: {}
+[20.381143] (-) TimerEvent: {}
+[20.481597] (-) TimerEvent: {}
+[20.582043] (-) TimerEvent: {}
+[20.682478] (-) TimerEvent: {}
+[20.782938] (-) TimerEvent: {}
+[20.883269] (-) TimerEvent: {}
+[20.983645] (-) TimerEvent: {}
+[21.084065] (-) TimerEvent: {}
+[21.184516] (-) TimerEvent: {}
+[21.284967] (-) TimerEvent: {}
+[21.385406] (-) TimerEvent: {}
+[21.485858] (-) TimerEvent: {}
+[21.586350] (-) TimerEvent: {}
+[21.686786] (-) TimerEvent: {}
+[21.787294] (-) TimerEvent: {}
+[21.887724] (-) TimerEvent: {}
+[21.988227] (-) TimerEvent: {}
+[22.088697] (-) TimerEvent: {}
+[22.189160] (-) TimerEvent: {}
+[22.289638] (-) TimerEvent: {}
+[22.390103] (-) TimerEvent: {}
+[22.490552] (-) TimerEvent: {}
+[22.590993] (-) TimerEvent: {}
+[22.691331] (-) TimerEvent: {}
+[22.791719] (-) TimerEvent: {}
+[22.892171] (-) TimerEvent: {}
+[22.992634] (-) TimerEvent: {}
+[23.093098] (-) TimerEvent: {}
+[23.193551] (-) TimerEvent: {}
+[23.293984] (-) TimerEvent: {}
+[23.394419] (-) TimerEvent: {}
+[23.494879] (-) TimerEvent: {}
+[23.595319] (-) TimerEvent: {}
+[23.695783] (-) TimerEvent: {}
+[23.796289] (-) TimerEvent: {}
+[23.896756] (-) TimerEvent: {}
+[23.997218] (-) TimerEvent: {}
+[24.097554] (-) TimerEvent: {}
+[24.198003] (-) TimerEvent: {}
+[24.298471] (-) TimerEvent: {}
+[24.398919] (-) TimerEvent: {}
+[24.499409] (-) TimerEvent: {}
+[24.599800] (-) TimerEvent: {}
+[24.700244] (-) TimerEvent: {}
+[24.800701] (-) TimerEvent: {}
+[24.901150] (-) TimerEvent: {}
+[25.001594] (-) TimerEvent: {}
+[25.101862] (-) TimerEvent: {}
+[25.202219] (-) TimerEvent: {}
+[25.302657] (-) TimerEvent: {}
+[25.403152] (-) TimerEvent: {}
+[25.503493] (-) TimerEvent: {}
+[25.603887] (-) TimerEvent: {}
+[25.704338] (-) TimerEvent: {}
+[25.804772] (-) TimerEvent: {}
+[25.905267] (-) TimerEvent: {}
+[26.005688] (-) TimerEvent: {}
+[26.106121] (-) TimerEvent: {}
+[26.206560] (-) TimerEvent: {}
+[26.307047] (-) TimerEvent: {}
+[26.407339] (-) TimerEvent: {}
+[26.507741] (-) TimerEvent: {}
+[26.608205] (-) TimerEvent: {}
+[26.708671] (-) TimerEvent: {}
+[26.809049] (-) TimerEvent: {}
+[26.909515] (-) TimerEvent: {}
+[27.009962] (-) TimerEvent: {}
+[27.110461] (-) TimerEvent: {}
+[27.210928] (-) TimerEvent: {}
+[27.311229] (-) TimerEvent: {}
+[27.411628] (-) TimerEvent: {}
+[27.512086] (-) TimerEvent: {}
+[27.612547] (-) TimerEvent: {}
+[27.712984] (-) TimerEvent: {}
+[27.813416] (-) TimerEvent: {}
+[27.913851] (-) TimerEvent: {}
+[28.014300] (-) TimerEvent: {}
+[28.114672] (-) TimerEvent: {}
+[28.215147] (-) TimerEvent: {}
+[28.315453] (-) TimerEvent: {}
+[28.415851] (-) TimerEvent: {}
+[28.516345] (-) TimerEvent: {}
+[28.616801] (-) TimerEvent: {}
+[28.717250] (-) TimerEvent: {}
+[28.817693] (-) TimerEvent: {}
+[28.918088] (-) TimerEvent: {}
+[29.018542] (-) TimerEvent: {}
+[29.118952] (-) TimerEvent: {}
+[29.219341] (-) TimerEvent: {}
+[29.319729] (-) TimerEvent: {}
+[29.420197] (-) TimerEvent: {}
+[29.520673] (-) TimerEvent: {}
+[29.621117] (-) TimerEvent: {}
+[29.721548] (-) TimerEvent: {}
+[29.821988] (-) TimerEvent: {}
+[29.922450] (-) TimerEvent: {}
+[30.022925] (-) TimerEvent: {}
+[30.123353] (-) TimerEvent: {}
+[30.223714] (-) TimerEvent: {}
+[30.324156] (-) TimerEvent: {}
+[30.424616] (-) TimerEvent: {}
+[30.525065] (-) TimerEvent: {}
+[30.625503] (-) TimerEvent: {}
+[30.726002] (-) TimerEvent: {}
+[30.826455] (-) TimerEvent: {}
+[30.926921] (-) TimerEvent: {}
+[31.027299] (-) TimerEvent: {}
+[31.127746] (-) TimerEvent: {}
+[31.228109] (-) TimerEvent: {}
+[31.328564] (-) TimerEvent: {}
+[31.429021] (-) TimerEvent: {}
+[31.529462] (-) TimerEvent: {}
+[31.629908] (-) TimerEvent: {}
+[31.730363] (-) TimerEvent: {}
+[31.830901] (-) TimerEvent: {}
+[31.931271] (-) TimerEvent: {}
+[32.031666] (-) TimerEvent: {}
+[32.132104] (-) TimerEvent: {}
+[32.232581] (-) TimerEvent: {}
+[32.333034] (-) TimerEvent: {}
+[32.433477] (-) TimerEvent: {}
+[32.533915] (-) TimerEvent: {}
+[32.634332] (-) TimerEvent: {}
+[32.734759] (-) TimerEvent: {}
+[32.835199] (-) TimerEvent: {}
+[32.935643] (-) TimerEvent: {}
+[33.036004] (-) TimerEvent: {}
+[33.136444] (-) TimerEvent: {}
+[33.236878] (-) TimerEvent: {}
+[33.337332] (-) TimerEvent: {}
+[33.437620] (-) TimerEvent: {}
+[33.538070] (-) TimerEvent: {}
+[33.638537] (-) TimerEvent: {}
+[33.739023] (-) TimerEvent: {}
+[33.839335] (-) TimerEvent: {}
+[33.939724] (-) TimerEvent: {}
+[34.040139] (-) TimerEvent: {}
+[34.140616] (-) TimerEvent: {}
+[34.241064] (-) TimerEvent: {}
+[34.341551] (-) TimerEvent: {}
+[34.442038] (-) TimerEvent: {}
+[34.542557] (-) TimerEvent: {}
+[34.643042] (-) TimerEvent: {}
+[34.743541] (-) TimerEvent: {}
+[34.843927] (-) TimerEvent: {}
+[34.944351] (-) TimerEvent: {}
+[35.044784] (-) TimerEvent: {}
+[35.145250] (-) TimerEvent: {}
+[35.245604] (-) TimerEvent: {}
+[35.346036] (-) TimerEvent: {}
+[35.446475] (-) TimerEvent: {}
+[35.546913] (-) TimerEvent: {}
+[35.647325] (-) TimerEvent: {}
+[35.747724] (-) TimerEvent: {}
+[35.848238] (-) TimerEvent: {}
+[35.948731] (-) TimerEvent: {}
+[36.049224] (-) TimerEvent: {}
+[36.149707] (-) TimerEvent: {}
+[36.250202] (-) TimerEvent: {}
+[36.350643] (-) TimerEvent: {}
+[36.451127] (-) TimerEvent: {}
+[36.551682] (-) TimerEvent: {}
+[36.652186] (-) TimerEvent: {}
+[36.752637] (-) TimerEvent: {}
+[36.853040] (-) TimerEvent: {}
+[36.953515] (-) TimerEvent: {}
+[37.053992] (-) TimerEvent: {}
+[37.154460] (-) TimerEvent: {}
+[37.254936] (-) TimerEvent: {}
+[37.355343] (-) TimerEvent: {}
+[37.455760] (-) TimerEvent: {}
+[37.556219] (-) TimerEvent: {}
+[37.656694] (-) TimerEvent: {}
+[37.757155] (-) TimerEvent: {}
+[37.857625] (-) TimerEvent: {}
+[37.958090] (-) TimerEvent: {}
+[38.058568] (-) TimerEvent: {}
+[38.159018] (-) TimerEvent: {}
+[38.259382] (-) TimerEvent: {}
+[38.359778] (-) TimerEvent: {}
+[38.460250] (-) TimerEvent: {}
+[38.560591] (-) TimerEvent: {}
+[38.661065] (-) TimerEvent: {}
+[38.761515] (-) TimerEvent: {}
+[38.861986] (-) TimerEvent: {}
+[38.962451] (-) TimerEvent: {}
+[39.062922] (-) TimerEvent: {}
+[39.163308] (-) TimerEvent: {}
+[39.263782] (-) TimerEvent: {}
+[39.364248] (-) TimerEvent: {}
+[39.464746] (-) TimerEvent: {}
+[39.565195] (-) TimerEvent: {}
+[39.665714] (-) TimerEvent: {}
+[39.766173] (-) TimerEvent: {}
+[39.866598] (-) TimerEvent: {}
+[39.967051] (-) TimerEvent: {}
+[40.067489] (-) TimerEvent: {}
+[40.167861] (-) TimerEvent: {}
+[40.268297] (-) TimerEvent: {}
+[40.368739] (-) TimerEvent: {}
+[40.469159] (-) TimerEvent: {}
+[40.569585] (-) TimerEvent: {}
+[40.670030] (-) TimerEvent: {}
+[40.770489] (-) TimerEvent: {}
+[40.870869] (-) TimerEvent: {}
+[40.971294] (-) TimerEvent: {}
+[41.071641] (-) TimerEvent: {}
+[41.172036] (-) TimerEvent: {}
+[41.272522] (-) TimerEvent: {}
+[41.373005] (-) TimerEvent: {}
+[41.473485] (-) TimerEvent: {}
+[41.573890] (-) TimerEvent: {}
+[41.674300] (-) TimerEvent: {}
+[41.774812] (-) TimerEvent: {}
+[41.875300] (-) TimerEvent: {}
+[41.975754] (-) TimerEvent: {}
+[42.076239] (-) TimerEvent: {}
+[42.176721] (-) TimerEvent: {}
+[42.277191] (-) TimerEvent: {}
+[42.377603] (-) TimerEvent: {}
+[42.478010] (-) TimerEvent: {}
+[42.578502] (-) TimerEvent: {}
+[42.678934] (-) TimerEvent: {}
+[42.779260] (-) TimerEvent: {}
+[42.879613] (-) TimerEvent: {}
+[42.979954] (-) TimerEvent: {}
+[43.080303] (-) TimerEvent: {}
+[43.180778] (-) TimerEvent: {}
+[43.281265] (-) TimerEvent: {}
+[43.381742] (-) TimerEvent: {}
+[43.482228] (-) TimerEvent: {}
+[43.582725] (-) TimerEvent: {}
+[43.682980] (-) TimerEvent: {}
+[43.783453] (-) TimerEvent: {}
+[43.883814] (-) TimerEvent: {}
+[43.984230] (-) TimerEvent: {}
+[44.084673] (-) TimerEvent: {}
+[44.185099] (-) TimerEvent: {}
+[44.285577] (-) TimerEvent: {}
+[44.386025] (-) TimerEvent: {}
+[44.486465] (-) TimerEvent: {}
+[44.586917] (-) TimerEvent: {}
+[44.687318] (-) TimerEvent: {}
+[44.787698] (-) TimerEvent: {}
+[44.888151] (-) TimerEvent: {}
+[44.988608] (-) TimerEvent: {}
+[45.089046] (-) TimerEvent: {}
+[45.189507] (-) TimerEvent: {}
+[45.289966] (-) TimerEvent: {}
+[45.390394] (-) TimerEvent: {}
+[45.490839] (-) TimerEvent: {}
+[45.591307] (-) TimerEvent: {}
+[45.691751] (-) TimerEvent: {}
+[45.792203] (-) TimerEvent: {}
+[45.892579] (-) TimerEvent: {}
+[45.992871] (-) TimerEvent: {}
+[46.093300] (-) TimerEvent: {}
+[46.193741] (-) TimerEvent: {}
+[46.294173] (-) TimerEvent: {}
+[46.394642] (-) TimerEvent: {}
+[46.495109] (-) TimerEvent: {}
+[46.595379] (-) TimerEvent: {}
+[46.695842] (-) TimerEvent: {}
+[46.796182] (-) TimerEvent: {}
+[46.896641] (-) TimerEvent: {}
+[46.989138] (fast_lio) StderrLine: {'line': b'/usr/bin/cmake: /usr/local/lib/libcurl.so.4: no version information available (required by /usr/bin/cmake)\n'}
+[46.990823] (fast_lio) StdoutLine: {'line': b'[100%] \x1b[32m\x1b[1mLinking CXX executable fastlio_mapping\x1b[0m\n'}
+[46.992091] (fast_lio) StderrLine: {'line': b'/usr/bin/cmake: /usr/local/lib/libcurl.so.4: no version information available (required by /usr/bin/cmake)\n'}
+[46.996961] (-) TimerEvent: {}
+[47.097326] (-) TimerEvent: {}
+[47.197767] (-) TimerEvent: {}
+[47.298162] (-) TimerEvent: {}
+[47.398632] (-) TimerEvent: {}
+[47.499152] (-) TimerEvent: {}
+[47.599473] (-) TimerEvent: {}
+[47.699825] (-) TimerEvent: {}
+[47.766985] (fast_lio) StderrLine: {'line': b'/usr/bin/cmake: /usr/local/lib/libcurl.so.4: no version information available (required by /usr/bin/cmake)\n'}
+[47.768793] (fast_lio) StdoutLine: {'line': b'[100%] Built target fastlio_mapping\n'}
+[47.770357] (fast_lio) StderrLine: {'line': b'/usr/bin/cmake: /usr/local/lib/libcurl.so.4: no version information available (required by /usr/bin/cmake)\n'}
+[47.774526] (fast_lio) CommandEnded: {'returncode': 0}
+[47.799904] (-) TimerEvent: {}
+[47.811010] (fast_lio) JobProgress: {'identifier': 'fast_lio', 'progress': 'install'}
+[47.815322] (fast_lio) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/nuc/rmos_odom/FAST_LIO-ROS2/build/fast_lio', '--target', 'install', '--', '-j16', '-l16'], 'cwd': '/home/nuc/rmos_odom/FAST_LIO-ROS2/build/fast_lio', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'nuc'), ('LC_TIME', 'zh_CN.UTF-8'), ('XDG_SESSION_TYPE', 'wayland'), ('GIT_ASKPASS', '/usr/share/code/resources/app/extensions/git/dist/askpass.sh'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/nuc'), ('CHROME_DESKTOP', 'code-url-handler.desktop'), ('OLDPWD', '/home/nuc/rmos_odom'), ('TERM_PROGRAM_VERSION', '1.93.0'), ('DESKTOP_SESSION', 'ubuntu'), ('GIO_LAUNCHED_DESKTOP_FILE', '/usr/share/applications/code.desktop'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('VSCODE_GIT_ASKPASS_MAIN', '/usr/share/code/resources/app/extensions/git/dist/askpass-main.js'), ('LC_MONETARY', 'zh_CN.UTF-8'), ('VSCODE_GIT_ASKPASS_NODE', '/usr/share/code/code'), ('MANAGERPID', '1186'), ('DBUS_STARTER_BUS_TYPE', 'session'), ('SYSTEMD_EXEC_PID', '1336'), ('IM_CONFIG_CHECK_ENV', '1'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus,guid=1def846c24083a5b8bb5be5e68027d31'), ('COLORTERM', 'truecolor'), ('GIO_LAUNCHED_DESKTOP_FILE_PID', '3032'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'nuc'), ('JOURNAL_STREAM', '8:34514'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'nuc'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/nuc:@/tmp/.ICE-unix/1336,unix/nuc:/tmp/.ICE-unix/1336'), ('INVOCATION_ID', 'bb545056d0d042f0bfdfc9b72519abb5'), ('XDG_MENU_PREFIX', 'gnome-'), ('LC_ADDRESS', 'zh_CN.UTF-8'), ('GNOME_SETUP_DISPLAY', ':1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('GDK_BACKEND', 'x11'), ('DISPLAY', ':0'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'Unity'), ('LC_TELEPHONE', 'zh_CN.UTF-8'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.PBG542'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('VSCODE_GIT_IPC_HANDLE', '/run/user/1000/vscode-git-bc875e8c82.sock'), ('TERM_PROGRAM', 'vscode'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/opt/ros/humble'), ('ORIGINAL_XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('SHELL', '/bin/bash'), ('LC_NAME', 'zh_CN.UTF-8'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('LC_MEASUREMENT', 'zh_CN.UTF-8'), ('LC_IDENTIFICATION', 'zh_CN.UTF-8'), ('VSCODE_GIT_ASKPASS_EXTRA_ARGS', ''), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/nuc/rmos_odom/FAST_LIO-ROS2/build/fast_lio'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('DBUS_STARTER_ADDRESS', 'unix:path=/run/user/1000/bus,guid=1def846c24083a5b8bb5be5e68027d31'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('LC_NUMERIC', 'zh_CN.UTF-8'), ('LC_PAPER', 'zh_CN.UTF-8'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/opt/ros/humble')]), 'shell': False}
+[47.816874] (fast_lio) StderrLine: {'line': b'/usr/bin/cmake: /usr/local/lib/libcurl.so.4: no version information available (required by /usr/bin/cmake)\n'}
+[47.821941] (fast_lio) StderrLine: {'line': b'/usr/bin/cmake: /usr/local/lib/libcurl.so.4: no version information available (required by /usr/bin/cmake)\n'}
+[47.830802] (fast_lio) StderrLine: {'line': b'/usr/bin/cmake: /usr/local/lib/libcurl.so.4: no version information available (required by /usr/bin/cmake)\n'}
+[47.836499] (fast_lio) StderrLine: {'line': b'/usr/bin/cmake: /usr/local/lib/libcurl.so.4: no version information available (required by /usr/bin/cmake)\n'}
+[47.836777] (fast_lio) StderrLine: {'line': b'/usr/bin/cmake: /usr/local/lib/libcurl.so.4: no version information available (required by /usr/bin/cmake)\n'}
+[47.836860] (fast_lio) StderrLine: {'line': b'/usr/bin/cmake: /usr/local/lib/libcurl.so.4: no version information available (required by /usr/bin/cmake)\n'}
+[47.838699] (fast_lio) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target fast_lio__rosidl_generator_c\x1b[0m\n'}
+[47.841031] (fast_lio) StderrLine: {'line': b'/usr/bin/cmake: /usr/local/lib/libcurl.so.4: no version information available (required by /usr/bin/cmake)\n'}
+[47.841382] (fast_lio) StderrLine: {'line': b'/usr/bin/cmake: /usr/local/lib/libcurl.so.4: no version information available (required by /usr/bin/cmake)\n'}
+[47.843085] (fast_lio) StderrLine: {'line': b'/usr/bin/cmake: /usr/local/lib/libcurl.so.4: no version information available (required by /usr/bin/cmake)\n'}
+[47.844123] (fast_lio) StdoutLine: {'line': b'[  2%] Built target fast_lio__cpp\n'}
+[47.845166] (fast_lio) StdoutLine: {'line': b'[ 11%] Built target fast_lio__rosidl_generator_c\n'}
+[47.846265] (fast_lio) StderrLine: {'line': b'/usr/bin/cmake: /usr/local/lib/libcurl.so.4: no version information available (required by /usr/bin/cmake)\n'}
+[47.847582] (fast_lio) StderrLine: {'line': b'/usr/bin/cmake: /usr/local/lib/libcurl.so.4: no version information available (required by /usr/bin/cmake)\n'}
+[47.848116] (fast_lio) StderrLine: {'line': b'/usr/bin/cmake: /usr/local/lib/libcurl.so.4: no version information available (required by /usr/bin/cmake)\n'}
+[47.848760] (fast_lio) StderrLine: {'line': b'/usr/bin/cmake: /usr/local/lib/libcurl.so.4: no version information available (required by /usr/bin/cmake)\n'}
+[47.849068] (fast_lio) StdoutLine: {'line': b'[ 11%] Built target ament_cmake_python_copy_fast_lio\n'}
+[47.849371] (fast_lio) StderrLine: {'line': b'/usr/bin/cmake: /usr/local/lib/libcurl.so.4: no version information available (required by /usr/bin/cmake)\n'}
+[47.849676] (fast_lio) StderrLine: {'line': b'/usr/bin/cmake: /usr/local/lib/libcurl.so.4: no version information available (required by /usr/bin/cmake)\n'}
+[47.849869] (fast_lio) StderrLine: {'line': b'/usr/bin/cmake: /usr/local/lib/libcurl.so.4: no version information available (required by /usr/bin/cmake)\n'}
+[47.850436] (fast_lio) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target fast_lio__rosidl_typesupport_cpp\x1b[0m\n'}
+[47.850682] (fast_lio) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target fast_lio__rosidl_typesupport_introspection_cpp\x1b[0m\n'}
+[47.851746] (fast_lio) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target fast_lio__rosidl_typesupport_c\x1b[0m\n'}
+[47.852148] (fast_lio) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target fast_lio__rosidl_typesupport_fastrtps_cpp\x1b[0m\n'}
+[47.852791] (fast_lio) StderrLine: {'line': b'/usr/bin/cmake: /usr/local/lib/libcurl.so.4: no version information available (required by /usr/bin/cmake)\n'}
+[47.853138] (fast_lio) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target fast_lio__rosidl_typesupport_fastrtps_c\x1b[0m\n'}
+[47.853233] (fast_lio) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target fast_lio__rosidl_typesupport_introspection_c\x1b[0m\n'}
+[47.856133] (fast_lio) StderrLine: {'line': b'/usr/bin/cmake: /usr/local/lib/libcurl.so.4: no version information available (required by /usr/bin/cmake)\n'}
+[47.857439] (fast_lio) StderrLine: {'line': b'/usr/bin/cmake: /usr/local/lib/libcurl.so.4: no version information available (required by /usr/bin/cmake)\n'}
+[47.858424] (fast_lio) StderrLine: {'line': b'/usr/bin/cmake: /usr/local/lib/libcurl.so.4: no version information available (required by /usr/bin/cmake)\n'}
+[47.858712] (fast_lio) StdoutLine: {'line': b'[ 20%] Built target fast_lio__rosidl_typesupport_c\n'}
+[47.859012] (fast_lio) StderrLine: {'line': b'/usr/bin/cmake: /usr/local/lib/libcurl.so.4: no version information available (required by /usr/bin/cmake)\n'}
+[47.859392] (fast_lio) StderrLine: {'line': b'/usr/bin/cmake: /usr/local/lib/libcurl.so.4: no version information available (required by /usr/bin/cmake)\n'}
+[47.859565] (fast_lio) StdoutLine: {'line': b'[ 28%] Built target fast_lio__rosidl_typesupport_introspection_cpp\n'}
+[47.860313] (fast_lio) StderrLine: {'line': b'/usr/bin/cmake: /usr/local/lib/libcurl.so.4: no version information available (required by /usr/bin/cmake)\n'}
+[47.861167] (fast_lio) StdoutLine: {'line': b'[ 45%] Built target fast_lio__rosidl_typesupport_fastrtps_cpp\n'}
+[47.861288] (fast_lio) StdoutLine: {'line': b'[ 45%] Built target fast_lio__rosidl_typesupport_cpp\n'}
+[47.861610] (fast_lio) StdoutLine: {'line': b'[ 54%] Built target fast_lio__rosidl_typesupport_introspection_c\n'}
+[47.861951] (fast_lio) StdoutLine: {'line': b'[ 62%] Built target fast_lio__rosidl_typesupport_fastrtps_c\n'}
+[47.864453] (fast_lio) StderrLine: {'line': b'/usr/bin/cmake: /usr/local/lib/libcurl.so.4: no version information available (required by /usr/bin/cmake)\n'}
+[47.864556] (fast_lio) StderrLine: {'line': b'/usr/bin/cmake: /usr/local/lib/libcurl.so.4: no version information available (required by /usr/bin/cmake)\n'}
+[47.869258] (fast_lio) StderrLine: {'line': b'/usr/bin/cmake: /usr/local/lib/libcurl.so.4: no version information available (required by /usr/bin/cmake)\n'}
+[47.870158] (fast_lio) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target fastlio_mapping\x1b[0m\n'}
+[47.870709] (fast_lio) StdoutLine: {'line': b'[ 62%] Built target fast_lio\n'}
+[47.873551] (fast_lio) StderrLine: {'line': b'/usr/bin/cmake: /usr/local/lib/libcurl.so.4: no version information available (required by /usr/bin/cmake)\n'}
+[47.878281] (fast_lio) StderrLine: {'line': b'/usr/bin/cmake: /usr/local/lib/libcurl.so.4: no version information available (required by /usr/bin/cmake)\n'}
+[47.880040] (fast_lio) StdoutLine: {'line': b'[ 65%] Built target fast_lio__py\n'}
+[47.883433] (fast_lio) StderrLine: {'line': b'/usr/bin/cmake: /usr/local/lib/libcurl.so.4: no version information available (required by /usr/bin/cmake)\n'}
+[47.885212] (fast_lio) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target fast_lio__rosidl_generator_py\x1b[0m\n'}
+[47.889980] (fast_lio) StderrLine: {'line': b'/usr/bin/cmake: /usr/local/lib/libcurl.so.4: no version information available (required by /usr/bin/cmake)\n'}
+[47.891883] (fast_lio) StdoutLine: {'line': b'[ 71%] Built target fast_lio__rosidl_generator_py\n'}
+[47.894550] (fast_lio) StderrLine: {'line': b'/usr/bin/cmake: /usr/local/lib/libcurl.so.4: no version information available (required by /usr/bin/cmake)\n'}
+[47.894728] (fast_lio) StderrLine: {'line': b'/usr/bin/cmake: /usr/local/lib/libcurl.so.4: no version information available (required by /usr/bin/cmake)\n'}
+[47.895930] (fast_lio) StderrLine: {'line': b'/usr/bin/cmake: /usr/local/lib/libcurl.so.4: no version information available (required by /usr/bin/cmake)\n'}
+[47.896154] (fast_lio) StderrLine: {'line': b'/usr/bin/cmake: /usr/local/lib/libcurl.so.4: no version information available (required by /usr/bin/cmake)\n'}
+[47.896856] (fast_lio) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target fast_lio__rosidl_typesupport_introspection_c__pyext\x1b[0m\n'}
+[47.896959] (fast_lio) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target fast_lio__rosidl_typesupport_fastrtps_c__pyext\x1b[0m\n'}
+[47.898133] (fast_lio) StdoutLine: {'line': b'[ 82%] Built target fastlio_mapping\n'}
+[47.898755] (fast_lio) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target fast_lio__rosidl_typesupport_c__pyext\x1b[0m\n'}
+[47.900040] (-) TimerEvent: {}
+[47.901921] (fast_lio) StderrLine: {'line': b'/usr/bin/cmake: /usr/local/lib/libcurl.so.4: no version information available (required by /usr/bin/cmake)\n'}
+[47.903039] (fast_lio) StderrLine: {'line': b'/usr/bin/cmake: /usr/local/lib/libcurl.so.4: no version information available (required by /usr/bin/cmake)\n'}
+[47.903768] (fast_lio) StderrLine: {'line': b'/usr/bin/cmake: /usr/local/lib/libcurl.so.4: no version information available (required by /usr/bin/cmake)\n'}
+[47.904231] (fast_lio) StdoutLine: {'line': b'[ 88%] Built target fast_lio__rosidl_typesupport_fastrtps_c__pyext\n'}
+[47.905506] (fast_lio) StdoutLine: {'line': b'[100%] Built target fast_lio__rosidl_typesupport_c__pyext\n'}
+[47.905609] (fast_lio) StdoutLine: {'line': b'[100%] Built target fast_lio__rosidl_typesupport_introspection_c__pyext\n'}
+[47.991524] (fast_lio) StdoutLine: {'line': b'running egg_info\n'}
+[47.992004] (fast_lio) StdoutLine: {'line': b'writing fast_lio.egg-info/PKG-INFO\n'}
+[47.992313] (fast_lio) StdoutLine: {'line': b'writing dependency_links to fast_lio.egg-info/dependency_links.txt\n'}
+[47.992400] (fast_lio) StdoutLine: {'line': b'writing top-level names to fast_lio.egg-info/top_level.txt\n'}
+[47.993446] (fast_lio) StdoutLine: {'line': b"reading manifest file 'fast_lio.egg-info/SOURCES.txt'\n"}
+[47.993674] (fast_lio) StdoutLine: {'line': b"writing manifest file 'fast_lio.egg-info/SOURCES.txt'\n"}
+[48.000349] (-) TimerEvent: {}
+[48.006845] (fast_lio) StderrLine: {'line': b'/usr/bin/cmake: /usr/local/lib/libcurl.so.4: no version information available (required by /usr/bin/cmake)\n'}
+[48.008760] (fast_lio) StdoutLine: {'line': b'[100%] Built target ament_cmake_python_build_fast_lio_egg\n'}
+[48.010502] (fast_lio) StderrLine: {'line': b'/usr/bin/cmake: /usr/local/lib/libcurl.so.4: no version information available (required by /usr/bin/cmake)\n'}
+[48.015921] (fast_lio) StderrLine: {'line': b'/usr/bin/cmake: /usr/local/lib/libcurl.so.4: no version information available (required by /usr/bin/cmake)\n'}
+[48.018107] (fast_lio) StdoutLine: {'line': b'\x1b[36mInstall the project...\x1b[0m\n'}
+[48.019612] (fast_lio) StderrLine: {'line': b'/usr/bin/cmake: /usr/local/lib/libcurl.so.4: no version information available (required by /usr/bin/cmake)\n'}
+[48.022000] (fast_lio) StdoutLine: {'line': b'-- Install configuration: "Release"\n'}
+[48.022148] (fast_lio) StdoutLine: {'line': b'-- Installing: /home/nuc/rmos_odom/FAST_LIO-ROS2/install/fast_lio/share/ament_index/resource_index/rosidl_interfaces/fast_lio\n'}
+[48.022251] (fast_lio) StdoutLine: {'line': b'-- Up-to-date: /home/nuc/rmos_odom/FAST_LIO-ROS2/install/fast_lio/include/fast_lio/fast_lio\n'}
+[48.022363] (fast_lio) StdoutLine: {'line': b'-- Up-to-date: /home/nuc/rmos_odom/FAST_LIO-ROS2/install/fast_lio/include/fast_lio/fast_lio/msg\n'}
+[48.022458] (fast_lio) StdoutLine: {'line': b'-- Installing: /home/nuc/rmos_odom/FAST_LIO-ROS2/install/fast_lio/include/fast_lio/fast_lio/msg/rosidl_generator_c__visibility_control.h\n'}
+[48.022547] (fast_lio) StdoutLine: {'line': b'-- Installing: /home/nuc/rmos_odom/FAST_LIO-ROS2/install/fast_lio/include/fast_lio/fast_lio/msg/pose6_d.h\n'}
+[48.022627] (fast_lio) StdoutLine: {'line': b'-- Up-to-date: /home/nuc/rmos_odom/FAST_LIO-ROS2/install/fast_lio/include/fast_lio/fast_lio/msg/detail\n'}
+[48.022693] (fast_lio) StdoutLine: {'line': b'-- Installing: /home/nuc/rmos_odom/FAST_LIO-ROS2/install/fast_lio/include/fast_lio/fast_lio/msg/detail/pose6_d__functions.c\n'}
+[48.022772] (fast_lio) StdoutLine: {'line': b'-- Installing: /home/nuc/rmos_odom/FAST_LIO-ROS2/install/fast_lio/include/fast_lio/fast_lio/msg/detail/pose6_d__functions.h\n'}
+[48.022945] (fast_lio) StdoutLine: {'line': b'-- Installing: /home/nuc/rmos_odom/FAST_LIO-ROS2/install/fast_lio/include/fast_lio/fast_lio/msg/detail/pose6_d__type_support.h\n'}
+[48.023004] (fast_lio) StdoutLine: {'line': b'-- Installing: /home/nuc/rmos_odom/FAST_LIO-ROS2/install/fast_lio/include/fast_lio/fast_lio/msg/detail/pose6_d__struct.h\n'}
+[48.023042] (fast_lio) StdoutLine: {'line': b'-- Installing: /home/nuc/rmos_odom/FAST_LIO-ROS2/install/fast_lio/share/fast_lio/environment/library_path.sh\n'}
+[48.023093] (fast_lio) StdoutLine: {'line': b'-- Installing: /home/nuc/rmos_odom/FAST_LIO-ROS2/install/fast_lio/share/fast_lio/environment/library_path.dsv\n'}
+[48.023131] (fast_lio) StdoutLine: {'line': b'-- Installing: /home/nuc/rmos_odom/FAST_LIO-ROS2/install/fast_lio/lib/libfast_lio__rosidl_generator_c.so\n'}
+[48.023334] (fast_lio) StdoutLine: {'line': b'-- Set runtime path of "/home/nuc/rmos_odom/FAST_LIO-ROS2/install/fast_lio/lib/libfast_lio__rosidl_generator_c.so" to ""\n'}
+[48.023414] (fast_lio) StdoutLine: {'line': b'-- Up-to-date: /home/nuc/rmos_odom/FAST_LIO-ROS2/install/fast_lio/include/fast_lio/fast_lio\n'}
+[48.023479] (fast_lio) StdoutLine: {'line': b'-- Up-to-date: /home/nuc/rmos_odom/FAST_LIO-ROS2/install/fast_lio/include/fast_lio/fast_lio/msg\n'}
+[48.023535] (fast_lio) StdoutLine: {'line': b'-- Installing: /home/nuc/rmos_odom/FAST_LIO-ROS2/install/fast_lio/include/fast_lio/fast_lio/msg/rosidl_typesupport_fastrtps_c__visibility_control.h\n'}
+[48.023577] (fast_lio) StdoutLine: {'line': b'-- Up-to-date: /home/nuc/rmos_odom/FAST_LIO-ROS2/install/fast_lio/include/fast_lio/fast_lio/msg/detail\n'}
+[48.023622] (fast_lio) StdoutLine: {'line': b'-- Installing: /home/nuc/rmos_odom/FAST_LIO-ROS2/install/fast_lio/include/fast_lio/fast_lio/msg/detail/pose6_d__rosidl_typesupport_fastrtps_c.h\n'}
+[48.023673] (fast_lio) StdoutLine: {'line': b'-- Installing: /home/nuc/rmos_odom/FAST_LIO-ROS2/install/fast_lio/lib/libfast_lio__rosidl_typesupport_fastrtps_c.so\n'}
+[48.023877] (fast_lio) StdoutLine: {'line': b'-- Set runtime path of "/home/nuc/rmos_odom/FAST_LIO-ROS2/install/fast_lio/lib/libfast_lio__rosidl_typesupport_fastrtps_c.so" to ""\n'}
+[48.024157] (fast_lio) StdoutLine: {'line': b'-- Up-to-date: /home/nuc/rmos_odom/FAST_LIO-ROS2/install/fast_lio/include/fast_lio/fast_lio\n'}
+[48.024233] (fast_lio) StdoutLine: {'line': b'-- Up-to-date: /home/nuc/rmos_odom/FAST_LIO-ROS2/install/fast_lio/include/fast_lio/fast_lio/msg\n'}
+[48.024284] (fast_lio) StdoutLine: {'line': b'-- Installing: /home/nuc/rmos_odom/FAST_LIO-ROS2/install/fast_lio/include/fast_lio/fast_lio/msg/pose6_d.hpp\n'}
+[48.024335] (fast_lio) StdoutLine: {'line': b'-- Up-to-date: /home/nuc/rmos_odom/FAST_LIO-ROS2/install/fast_lio/include/fast_lio/fast_lio/msg/detail\n'}
+[48.024382] (fast_lio) StdoutLine: {'line': b'-- Installing: /home/nuc/rmos_odom/FAST_LIO-ROS2/install/fast_lio/include/fast_lio/fast_lio/msg/detail/pose6_d__traits.hpp\n'}
+[48.024605] (fast_lio) StdoutLine: {'line': b'-- Installing: /home/nuc/rmos_odom/FAST_LIO-ROS2/install/fast_lio/include/fast_lio/fast_lio/msg/detail/pose6_d__struct.hpp\n'}
+[48.024739] (fast_lio) StdoutLine: {'line': b'-- Installing: /home/nuc/rmos_odom/FAST_LIO-ROS2/install/fast_lio/include/fast_lio/fast_lio/msg/detail/pose6_d__builder.hpp\n'}
+[48.024796] (fast_lio) StdoutLine: {'line': b'-- Up-to-date: /home/nuc/rmos_odom/FAST_LIO-ROS2/install/fast_lio/include/fast_lio/fast_lio\n'}
+[48.024850] (fast_lio) StdoutLine: {'line': b'-- Up-to-date: /home/nuc/rmos_odom/FAST_LIO-ROS2/install/fast_lio/include/fast_lio/fast_lio/msg\n'}
+[48.024903] (fast_lio) StdoutLine: {'line': b'-- Up-to-date: /home/nuc/rmos_odom/FAST_LIO-ROS2/install/fast_lio/include/fast_lio/fast_lio/msg/detail\n'}
+[48.024951] (fast_lio) StdoutLine: {'line': b'-- Installing: /home/nuc/rmos_odom/FAST_LIO-ROS2/install/fast_lio/include/fast_lio/fast_lio/msg/detail/pose6_d__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[48.025000] (fast_lio) StdoutLine: {'line': b'-- Up-to-date: /home/nuc/rmos_odom/FAST_LIO-ROS2/install/fast_lio/include/fast_lio/fast_lio/msg/detail/dds_fastrtps\n'}
+[48.025047] (fast_lio) StdoutLine: {'line': b'-- Installing: /home/nuc/rmos_odom/FAST_LIO-ROS2/install/fast_lio/include/fast_lio/fast_lio/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h\n'}
+[48.025093] (fast_lio) StdoutLine: {'line': b'-- Installing: /home/nuc/rmos_odom/FAST_LIO-ROS2/install/fast_lio/lib/libfast_lio__rosidl_typesupport_fastrtps_cpp.so\n'}
+[48.025163] (fast_lio) StdoutLine: {'line': b'-- Set runtime path of "/home/nuc/rmos_odom/FAST_LIO-ROS2/install/fast_lio/lib/libfast_lio__rosidl_typesupport_fastrtps_cpp.so" to ""\n'}
+[48.025276] (fast_lio) StdoutLine: {'line': b'-- Up-to-date: /home/nuc/rmos_odom/FAST_LIO-ROS2/install/fast_lio/include/fast_lio/fast_lio\n'}
+[48.025327] (fast_lio) StdoutLine: {'line': b'-- Up-to-date: /home/nuc/rmos_odom/FAST_LIO-ROS2/install/fast_lio/include/fast_lio/fast_lio/msg\n'}
+[48.025399] (fast_lio) StdoutLine: {'line': b'-- Installing: /home/nuc/rmos_odom/FAST_LIO-ROS2/install/fast_lio/include/fast_lio/fast_lio/msg/rosidl_typesupport_introspection_c__visibility_control.h\n'}
+[48.025458] (fast_lio) StdoutLine: {'line': b'-- Up-to-date: /home/nuc/rmos_odom/FAST_LIO-ROS2/install/fast_lio/include/fast_lio/fast_lio/msg/detail\n'}
+[48.025516] (fast_lio) StdoutLine: {'line': b'-- Installing: /home/nuc/rmos_odom/FAST_LIO-ROS2/install/fast_lio/include/fast_lio/fast_lio/msg/detail/pose6_d__type_support.c\n'}
+[48.025571] (fast_lio) StdoutLine: {'line': b'-- Installing: /home/nuc/rmos_odom/FAST_LIO-ROS2/install/fast_lio/include/fast_lio/fast_lio/msg/detail/pose6_d__rosidl_typesupport_introspection_c.h\n'}
+[48.025666] (fast_lio) StdoutLine: {'line': b'-- Installing: /home/nuc/rmos_odom/FAST_LIO-ROS2/install/fast_lio/lib/libfast_lio__rosidl_typesupport_introspection_c.so\n'}
+[48.025756] (fast_lio) StdoutLine: {'line': b'-- Set runtime path of "/home/nuc/rmos_odom/FAST_LIO-ROS2/install/fast_lio/lib/libfast_lio__rosidl_typesupport_introspection_c.so" to ""\n'}
+[48.025839] (fast_lio) StdoutLine: {'line': b'-- Installing: /home/nuc/rmos_odom/FAST_LIO-ROS2/install/fast_lio/lib/libfast_lio__rosidl_typesupport_c.so\n'}
+[48.025917] (fast_lio) StdoutLine: {'line': b'-- Set runtime path of "/home/nuc/rmos_odom/FAST_LIO-ROS2/install/fast_lio/lib/libfast_lio__rosidl_typesupport_c.so" to ""\n'}
+[48.026001] (fast_lio) StdoutLine: {'line': b'-- Up-to-date: /home/nuc/rmos_odom/FAST_LIO-ROS2/install/fast_lio/include/fast_lio/fast_lio\n'}
+[48.026085] (fast_lio) StdoutLine: {'line': b'-- Up-to-date: /home/nuc/rmos_odom/FAST_LIO-ROS2/install/fast_lio/include/fast_lio/fast_lio/msg\n'}
+[48.026139] (fast_lio) StdoutLine: {'line': b'-- Up-to-date: /home/nuc/rmos_odom/FAST_LIO-ROS2/install/fast_lio/include/fast_lio/fast_lio/msg/detail\n'}
+[48.026223] (fast_lio) StdoutLine: {'line': b'-- Installing: /home/nuc/rmos_odom/FAST_LIO-ROS2/install/fast_lio/include/fast_lio/fast_lio/msg/detail/pose6_d__rosidl_typesupport_introspection_cpp.hpp\n'}
+[48.026309] (fast_lio) StdoutLine: {'line': b'-- Installing: /home/nuc/rmos_odom/FAST_LIO-ROS2/install/fast_lio/include/fast_lio/fast_lio/msg/detail/pose6_d__type_support.cpp\n'}
+[48.026356] (fast_lio) StdoutLine: {'line': b'-- Installing: /home/nuc/rmos_odom/FAST_LIO-ROS2/install/fast_lio/lib/libfast_lio__rosidl_typesupport_introspection_cpp.so\n'}
+[48.026542] (fast_lio) StdoutLine: {'line': b'-- Set runtime path of "/home/nuc/rmos_odom/FAST_LIO-ROS2/install/fast_lio/lib/libfast_lio__rosidl_typesupport_introspection_cpp.so" to ""\n'}
+[48.026686] (fast_lio) StdoutLine: {'line': b'-- Installing: /home/nuc/rmos_odom/FAST_LIO-ROS2/install/fast_lio/lib/libfast_lio__rosidl_typesupport_cpp.so\n'}
+[48.026909] (fast_lio) StdoutLine: {'line': b'-- Set runtime path of "/home/nuc/rmos_odom/FAST_LIO-ROS2/install/fast_lio/lib/libfast_lio__rosidl_typesupport_cpp.so" to ""\n'}
+[48.026991] (fast_lio) StdoutLine: {'line': b'-- Installing: /home/nuc/rmos_odom/FAST_LIO-ROS2/install/fast_lio/share/fast_lio/environment/pythonpath.sh\n'}
+[48.027092] (fast_lio) StdoutLine: {'line': b'-- Installing: /home/nuc/rmos_odom/FAST_LIO-ROS2/install/fast_lio/share/fast_lio/environment/pythonpath.dsv\n'}
+[48.027237] (fast_lio) StdoutLine: {'line': b'-- Up-to-date: /home/nuc/rmos_odom/FAST_LIO-ROS2/install/fast_lio/local/lib/python3.10/dist-packages/fast_lio-0.0.0-py3.10.egg-info\n'}
+[48.027297] (fast_lio) StdoutLine: {'line': b'-- Installing: /home/nuc/rmos_odom/FAST_LIO-ROS2/install/fast_lio/local/lib/python3.10/dist-packages/fast_lio-0.0.0-py3.10.egg-info/top_level.txt\n'}
+[48.027439] (fast_lio) StdoutLine: {'line': b'-- Installing: /home/nuc/rmos_odom/FAST_LIO-ROS2/install/fast_lio/local/lib/python3.10/dist-packages/fast_lio-0.0.0-py3.10.egg-info/dependency_links.txt\n'}
+[48.027551] (fast_lio) StdoutLine: {'line': b'-- Installing: /home/nuc/rmos_odom/FAST_LIO-ROS2/install/fast_lio/local/lib/python3.10/dist-packages/fast_lio-0.0.0-py3.10.egg-info/SOURCES.txt\n'}
+[48.027678] (fast_lio) StdoutLine: {'line': b'-- Installing: /home/nuc/rmos_odom/FAST_LIO-ROS2/install/fast_lio/local/lib/python3.10/dist-packages/fast_lio-0.0.0-py3.10.egg-info/PKG-INFO\n'}
+[48.027820] (fast_lio) StdoutLine: {'line': b'-- Up-to-date: /home/nuc/rmos_odom/FAST_LIO-ROS2/install/fast_lio/local/lib/python3.10/dist-packages/fast_lio\n'}
+[48.027895] (fast_lio) StdoutLine: {'line': b'-- Installing: /home/nuc/rmos_odom/FAST_LIO-ROS2/install/fast_lio/local/lib/python3.10/dist-packages/fast_lio/fast_lio_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so\n'}
+[48.028042] (fast_lio) StdoutLine: {'line': b'-- Installing: /home/nuc/rmos_odom/FAST_LIO-ROS2/install/fast_lio/local/lib/python3.10/dist-packages/fast_lio/_fast_lio_s.ep.rosidl_typesupport_introspection_c.c\n'}
+[48.028229] (fast_lio) StdoutLine: {'line': b'-- Installing: /home/nuc/rmos_odom/FAST_LIO-ROS2/install/fast_lio/local/lib/python3.10/dist-packages/fast_lio/_fast_lio_s.ep.rosidl_typesupport_c.c\n'}
+[48.028367] (fast_lio) StdoutLine: {'line': b'-- Installing: /home/nuc/rmos_odom/FAST_LIO-ROS2/install/fast_lio/local/lib/python3.10/dist-packages/fast_lio/_fast_lio_s.ep.rosidl_typesupport_fastrtps_c.c\n'}
+[48.028495] (fast_lio) StdoutLine: {'line': b'-- Installing: /home/nuc/rmos_odom/FAST_LIO-ROS2/install/fast_lio/local/lib/python3.10/dist-packages/fast_lio/libfast_lio__rosidl_generator_py.so\n'}
+[48.028627] (fast_lio) StdoutLine: {'line': b'-- Installing: /home/nuc/rmos_odom/FAST_LIO-ROS2/install/fast_lio/local/lib/python3.10/dist-packages/fast_lio/fast_lio_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so\n'}
+[48.028785] (fast_lio) StdoutLine: {'line': b'-- Up-to-date: /home/nuc/rmos_odom/FAST_LIO-ROS2/install/fast_lio/local/lib/python3.10/dist-packages/fast_lio/msg\n'}
+[48.028829] (fast_lio) StdoutLine: {'line': b'-- Installing: /home/nuc/rmos_odom/FAST_LIO-ROS2/install/fast_lio/local/lib/python3.10/dist-packages/fast_lio/msg/_pose6_d_s.c\n'}
+[48.028896] (fast_lio) StdoutLine: {'line': b'-- Installing: /home/nuc/rmos_odom/FAST_LIO-ROS2/install/fast_lio/local/lib/python3.10/dist-packages/fast_lio/msg/_pose6_d.py\n'}
+[48.029043] (fast_lio) StdoutLine: {'line': b'-- Installing: /home/nuc/rmos_odom/FAST_LIO-ROS2/install/fast_lio/local/lib/python3.10/dist-packages/fast_lio/msg/__init__.py\n'}
+[48.029288] (fast_lio) StdoutLine: {'line': b'-- Installing: /home/nuc/rmos_odom/FAST_LIO-ROS2/install/fast_lio/local/lib/python3.10/dist-packages/fast_lio/__init__.py\n'}
+[48.029453] (fast_lio) StdoutLine: {'line': b'-- Installing: /home/nuc/rmos_odom/FAST_LIO-ROS2/install/fast_lio/local/lib/python3.10/dist-packages/fast_lio/fast_lio_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so\n'}
+[48.053987] (fast_lio) StdoutLine: {'line': b"Listing '/home/nuc/rmos_odom/FAST_LIO-ROS2/install/fast_lio/local/lib/python3.10/dist-packages/fast_lio'...\n"}
+[48.054136] (fast_lio) StdoutLine: {'line': b"Compiling '/home/nuc/rmos_odom/FAST_LIO-ROS2/install/fast_lio/local/lib/python3.10/dist-packages/fast_lio/__init__.py'...\n"}
+[48.054204] (fast_lio) StdoutLine: {'line': b"Listing '/home/nuc/rmos_odom/FAST_LIO-ROS2/install/fast_lio/local/lib/python3.10/dist-packages/fast_lio/msg'...\n"}
+[48.054269] (fast_lio) StdoutLine: {'line': b"Compiling '/home/nuc/rmos_odom/FAST_LIO-ROS2/install/fast_lio/local/lib/python3.10/dist-packages/fast_lio/msg/__init__.py'...\n"}
+[48.054331] (fast_lio) StdoutLine: {'line': b"Compiling '/home/nuc/rmos_odom/FAST_LIO-ROS2/install/fast_lio/local/lib/python3.10/dist-packages/fast_lio/msg/_pose6_d.py'...\n"}
+[48.057247] (fast_lio) StdoutLine: {'line': b'-- Installing: /home/nuc/rmos_odom/FAST_LIO-ROS2/install/fast_lio/local/lib/python3.10/dist-packages/fast_lio/fast_lio_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so\n'}
+[48.057479] (fast_lio) StdoutLine: {'line': b'-- Set runtime path of "/home/nuc/rmos_odom/FAST_LIO-ROS2/install/fast_lio/local/lib/python3.10/dist-packages/fast_lio/fast_lio_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so" to ""\n'}
+[48.057690] (fast_lio) StdoutLine: {'line': b'-- Installing: /home/nuc/rmos_odom/FAST_LIO-ROS2/install/fast_lio/local/lib/python3.10/dist-packages/fast_lio/fast_lio_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so\n'}
+[48.057965] (fast_lio) StdoutLine: {'line': b'-- Set runtime path of "/home/nuc/rmos_odom/FAST_LIO-ROS2/install/fast_lio/local/lib/python3.10/dist-packages/fast_lio/fast_lio_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so" to ""\n'}
+[48.058200] (fast_lio) StdoutLine: {'line': b'-- Installing: /home/nuc/rmos_odom/FAST_LIO-ROS2/install/fast_lio/local/lib/python3.10/dist-packages/fast_lio/fast_lio_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so\n'}
+[48.058325] (fast_lio) StdoutLine: {'line': b'-- Set runtime path of "/home/nuc/rmos_odom/FAST_LIO-ROS2/install/fast_lio/local/lib/python3.10/dist-packages/fast_lio/fast_lio_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so" to ""\n'}
+[48.058437] (fast_lio) StdoutLine: {'line': b'-- Installing: /home/nuc/rmos_odom/FAST_LIO-ROS2/install/fast_lio/lib/libfast_lio__rosidl_generator_py.so\n'}
+[48.058827] (fast_lio) StdoutLine: {'line': b'-- Set runtime path of "/home/nuc/rmos_odom/FAST_LIO-ROS2/install/fast_lio/lib/libfast_lio__rosidl_generator_py.so" to ""\n'}
+[48.058896] (fast_lio) StdoutLine: {'line': b'-- Installing: /home/nuc/rmos_odom/FAST_LIO-ROS2/install/fast_lio/share/fast_lio/msg/Pose6D.idl\n'}
+[48.058979] (fast_lio) StdoutLine: {'line': b'-- Up-to-date: /home/nuc/rmos_odom/FAST_LIO-ROS2/install/fast_lio/share/fast_lio/msg/Pose6D.msg\n'}
+[48.059118] (fast_lio) StdoutLine: {'line': b'-- Installing: /home/nuc/rmos_odom/FAST_LIO-ROS2/install/fast_lio/lib/fast_lio/fastlio_mapping\n'}
+[48.062555] (fast_lio) StdoutLine: {'line': b'-- Set runtime path of "/home/nuc/rmos_odom/FAST_LIO-ROS2/install/fast_lio/lib/fast_lio/fastlio_mapping" to ""\n'}
+[48.062734] (fast_lio) StdoutLine: {'line': b'-- Up-to-date: /home/nuc/rmos_odom/FAST_LIO-ROS2/install/fast_lio/share/fast_lio/config\n'}
+[48.062850] (fast_lio) StdoutLine: {'line': b'-- Up-to-date: /home/nuc/rmos_odom/FAST_LIO-ROS2/install/fast_lio/share/fast_lio/config/velodyne.yaml\n'}
+[48.062941] (fast_lio) StdoutLine: {'line': b'-- Up-to-date: /home/nuc/rmos_odom/FAST_LIO-ROS2/install/fast_lio/share/fast_lio/config/ouster64.yaml\n'}
+[48.063011] (fast_lio) StdoutLine: {'line': b'-- Up-to-date: /home/nuc/rmos_odom/FAST_LIO-ROS2/install/fast_lio/share/fast_lio/config/horizon.yaml\n'}
+[48.063128] (fast_lio) StdoutLine: {'line': b'-- Up-to-date: /home/nuc/rmos_odom/FAST_LIO-ROS2/install/fast_lio/share/fast_lio/config/mid360.yaml\n'}
+[48.063214] (fast_lio) StdoutLine: {'line': b'-- Up-to-date: /home/nuc/rmos_odom/FAST_LIO-ROS2/install/fast_lio/share/fast_lio/config/avia.yaml\n'}
+[48.063286] (fast_lio) StdoutLine: {'line': b'-- Up-to-date: /home/nuc/rmos_odom/FAST_LIO-ROS2/install/fast_lio/share/fast_lio/launch\n'}
+[48.063350] (fast_lio) StdoutLine: {'line': b'-- Up-to-date: /home/nuc/rmos_odom/FAST_LIO-ROS2/install/fast_lio/share/fast_lio/launch/gdb_debug_example.launch\n'}
+[48.063464] (fast_lio) StdoutLine: {'line': b'-- Up-to-date: /home/nuc/rmos_odom/FAST_LIO-ROS2/install/fast_lio/share/fast_lio/launch/__pycache__\n'}
+[48.063722] (fast_lio) StdoutLine: {'line': b'-- Installing: /home/nuc/rmos_odom/FAST_LIO-ROS2/install/fast_lio/share/fast_lio/launch/__pycache__/mapping.launch.cpython-310.pyc\n'}
+[48.063773] (fast_lio) StdoutLine: {'line': b'-- Up-to-date: /home/nuc/rmos_odom/FAST_LIO-ROS2/install/fast_lio/share/fast_lio/launch/mapping.launch.py\n'}
+[48.063810] (fast_lio) StdoutLine: {'line': b'-- Up-to-date: /home/nuc/rmos_odom/FAST_LIO-ROS2/install/fast_lio/share/fast_lio/rviz\n'}
+[48.063849] (fast_lio) StdoutLine: {'line': b'-- Up-to-date: /home/nuc/rmos_odom/FAST_LIO-ROS2/install/fast_lio/share/fast_lio/rviz/fastlio.rviz\n'}
+[48.063886] (fast_lio) StdoutLine: {'line': b'-- Installing: /home/nuc/rmos_odom/FAST_LIO-ROS2/install/fast_lio/share/ament_index/resource_index/package_run_dependencies/fast_lio\n'}
+[48.064116] (fast_lio) StdoutLine: {'line': b'-- Installing: /home/nuc/rmos_odom/FAST_LIO-ROS2/install/fast_lio/share/ament_index/resource_index/parent_prefix_path/fast_lio\n'}
+[48.064210] (fast_lio) StdoutLine: {'line': b'-- Up-to-date: /home/nuc/rmos_odom/FAST_LIO-ROS2/install/fast_lio/share/fast_lio/environment/ament_prefix_path.sh\n'}
+[48.064254] (fast_lio) StdoutLine: {'line': b'-- Installing: /home/nuc/rmos_odom/FAST_LIO-ROS2/install/fast_lio/share/fast_lio/environment/ament_prefix_path.dsv\n'}
+[48.064293] (fast_lio) StdoutLine: {'line': b'-- Up-to-date: /home/nuc/rmos_odom/FAST_LIO-ROS2/install/fast_lio/share/fast_lio/environment/path.sh\n'}
+[48.064330] (fast_lio) StdoutLine: {'line': b'-- Installing: /home/nuc/rmos_odom/FAST_LIO-ROS2/install/fast_lio/share/fast_lio/environment/path.dsv\n'}
+[48.064367] (fast_lio) StdoutLine: {'line': b'-- Installing: /home/nuc/rmos_odom/FAST_LIO-ROS2/install/fast_lio/share/fast_lio/local_setup.bash\n'}
+[48.064404] (fast_lio) StdoutLine: {'line': b'-- Installing: /home/nuc/rmos_odom/FAST_LIO-ROS2/install/fast_lio/share/fast_lio/local_setup.sh\n'}
+[48.064439] (fast_lio) StdoutLine: {'line': b'-- Installing: /home/nuc/rmos_odom/FAST_LIO-ROS2/install/fast_lio/share/fast_lio/local_setup.zsh\n'}
+[48.064475] (fast_lio) StdoutLine: {'line': b'-- Installing: /home/nuc/rmos_odom/FAST_LIO-ROS2/install/fast_lio/share/fast_lio/local_setup.dsv\n'}
+[48.064510] (fast_lio) StdoutLine: {'line': b'-- Installing: /home/nuc/rmos_odom/FAST_LIO-ROS2/install/fast_lio/share/fast_lio/package.dsv\n'}
+[48.064545] (fast_lio) StdoutLine: {'line': b'-- Installing: /home/nuc/rmos_odom/FAST_LIO-ROS2/install/fast_lio/share/ament_index/resource_index/packages/fast_lio\n'}
+[48.064580] (fast_lio) StdoutLine: {'line': b'-- Old export file "/home/nuc/rmos_odom/FAST_LIO-ROS2/install/fast_lio/share/fast_lio/cmake/export_fast_lio__rosidl_generator_cExport.cmake" will be replaced.  Removing files [/home/nuc/rmos_odom/FAST_LIO-ROS2/install/fast_lio/share/fast_lio/cmake/export_fast_lio__rosidl_generator_cExport-release.cmake].\n'}
+[48.064626] (fast_lio) StdoutLine: {'line': b'-- Installing: /home/nuc/rmos_odom/FAST_LIO-ROS2/install/fast_lio/share/fast_lio/cmake/export_fast_lio__rosidl_generator_cExport.cmake\n'}
+[48.064812] (fast_lio) StdoutLine: {'line': b'-- Installing: /home/nuc/rmos_odom/FAST_LIO-ROS2/install/fast_lio/share/fast_lio/cmake/export_fast_lio__rosidl_generator_cExport-release.cmake\n'}
+[48.064858] (fast_lio) StdoutLine: {'line': b'-- Old export file "/home/nuc/rmos_odom/FAST_LIO-ROS2/install/fast_lio/share/fast_lio/cmake/export_fast_lio__rosidl_typesupport_fastrtps_cExport.cmake" will be replaced.  Removing files [/home/nuc/rmos_odom/FAST_LIO-ROS2/install/fast_lio/share/fast_lio/cmake/export_fast_lio__rosidl_typesupport_fastrtps_cExport-release.cmake].\n'}
+[48.064941] (fast_lio) StdoutLine: {'line': b'-- Installing: /home/nuc/rmos_odom/FAST_LIO-ROS2/install/fast_lio/share/fast_lio/cmake/export_fast_lio__rosidl_typesupport_fastrtps_cExport.cmake\n'}
+[48.064981] (fast_lio) StdoutLine: {'line': b'-- Installing: /home/nuc/rmos_odom/FAST_LIO-ROS2/install/fast_lio/share/fast_lio/cmake/export_fast_lio__rosidl_typesupport_fastrtps_cExport-release.cmake\n'}
+[48.065027] (fast_lio) StdoutLine: {'line': b'-- Installing: /home/nuc/rmos_odom/FAST_LIO-ROS2/install/fast_lio/share/fast_lio/cmake/export_fast_lio__rosidl_generator_cppExport.cmake\n'}
+[48.065061] (fast_lio) StdoutLine: {'line': b'-- Old export file "/home/nuc/rmos_odom/FAST_LIO-ROS2/install/fast_lio/share/fast_lio/cmake/export_fast_lio__rosidl_typesupport_fastrtps_cppExport.cmake" will be replaced.  Removing files [/home/nuc/rmos_odom/FAST_LIO-ROS2/install/fast_lio/share/fast_lio/cmake/export_fast_lio__rosidl_typesupport_fastrtps_cppExport-release.cmake].\n'}
+[48.065100] (fast_lio) StdoutLine: {'line': b'-- Installing: /home/nuc/rmos_odom/FAST_LIO-ROS2/install/fast_lio/share/fast_lio/cmake/export_fast_lio__rosidl_typesupport_fastrtps_cppExport.cmake\n'}
+[48.065136] (fast_lio) StdoutLine: {'line': b'-- Installing: /home/nuc/rmos_odom/FAST_LIO-ROS2/install/fast_lio/share/fast_lio/cmake/export_fast_lio__rosidl_typesupport_fastrtps_cppExport-release.cmake\n'}
+[48.065171] (fast_lio) StdoutLine: {'line': b'-- Old export file "/home/nuc/rmos_odom/FAST_LIO-ROS2/install/fast_lio/share/fast_lio/cmake/fast_lio__rosidl_typesupport_introspection_cExport.cmake" will be replaced.  Removing files [/home/nuc/rmos_odom/FAST_LIO-ROS2/install/fast_lio/share/fast_lio/cmake/fast_lio__rosidl_typesupport_introspection_cExport-release.cmake].\n'}
+[48.065208] (fast_lio) StdoutLine: {'line': b'-- Installing: /home/nuc/rmos_odom/FAST_LIO-ROS2/install/fast_lio/share/fast_lio/cmake/fast_lio__rosidl_typesupport_introspection_cExport.cmake\n'}
+[48.065244] (fast_lio) StdoutLine: {'line': b'-- Installing: /home/nuc/rmos_odom/FAST_LIO-ROS2/install/fast_lio/share/fast_lio/cmake/fast_lio__rosidl_typesupport_introspection_cExport-release.cmake\n'}
+[48.065298] (fast_lio) StdoutLine: {'line': b'-- Old export file "/home/nuc/rmos_odom/FAST_LIO-ROS2/install/fast_lio/share/fast_lio/cmake/fast_lio__rosidl_typesupport_cExport.cmake" will be replaced.  Removing files [/home/nuc/rmos_odom/FAST_LIO-ROS2/install/fast_lio/share/fast_lio/cmake/fast_lio__rosidl_typesupport_cExport-release.cmake].\n'}
+[48.065351] (fast_lio) StdoutLine: {'line': b'-- Installing: /home/nuc/rmos_odom/FAST_LIO-ROS2/install/fast_lio/share/fast_lio/cmake/fast_lio__rosidl_typesupport_cExport.cmake\n'}
+[48.065389] (fast_lio) StdoutLine: {'line': b'-- Installing: /home/nuc/rmos_odom/FAST_LIO-ROS2/install/fast_lio/share/fast_lio/cmake/fast_lio__rosidl_typesupport_cExport-release.cmake\n'}
+[48.065425] (fast_lio) StdoutLine: {'line': b'-- Old export file "/home/nuc/rmos_odom/FAST_LIO-ROS2/install/fast_lio/share/fast_lio/cmake/fast_lio__rosidl_typesupport_introspection_cppExport.cmake" will be replaced.  Removing files [/home/nuc/rmos_odom/FAST_LIO-ROS2/install/fast_lio/share/fast_lio/cmake/fast_lio__rosidl_typesupport_introspection_cppExport-release.cmake].\n'}
+[48.065463] (fast_lio) StdoutLine: {'line': b'-- Installing: /home/nuc/rmos_odom/FAST_LIO-ROS2/install/fast_lio/share/fast_lio/cmake/fast_lio__rosidl_typesupport_introspection_cppExport.cmake\n'}
+[48.065513] (fast_lio) StdoutLine: {'line': b'-- Installing: /home/nuc/rmos_odom/FAST_LIO-ROS2/install/fast_lio/share/fast_lio/cmake/fast_lio__rosidl_typesupport_introspection_cppExport-release.cmake\n'}
+[48.065567] (fast_lio) StdoutLine: {'line': b'-- Old export file "/home/nuc/rmos_odom/FAST_LIO-ROS2/install/fast_lio/share/fast_lio/cmake/fast_lio__rosidl_typesupport_cppExport.cmake" will be replaced.  Removing files [/home/nuc/rmos_odom/FAST_LIO-ROS2/install/fast_lio/share/fast_lio/cmake/fast_lio__rosidl_typesupport_cppExport-release.cmake].\n'}
+[48.065601] (fast_lio) StdoutLine: {'line': b'-- Installing: /home/nuc/rmos_odom/FAST_LIO-ROS2/install/fast_lio/share/fast_lio/cmake/fast_lio__rosidl_typesupport_cppExport.cmake\n'}
+[48.065633] (fast_lio) StdoutLine: {'line': b'-- Installing: /home/nuc/rmos_odom/FAST_LIO-ROS2/install/fast_lio/share/fast_lio/cmake/fast_lio__rosidl_typesupport_cppExport-release.cmake\n'}
+[48.065676] (fast_lio) StdoutLine: {'line': b'-- Old export file "/home/nuc/rmos_odom/FAST_LIO-ROS2/install/fast_lio/share/fast_lio/cmake/export_fast_lio__rosidl_generator_pyExport.cmake" will be replaced.  Removing files [/home/nuc/rmos_odom/FAST_LIO-ROS2/install/fast_lio/share/fast_lio/cmake/export_fast_lio__rosidl_generator_pyExport-release.cmake].\n'}
+[48.065725] (fast_lio) StdoutLine: {'line': b'-- Installing: /home/nuc/rmos_odom/FAST_LIO-ROS2/install/fast_lio/share/fast_lio/cmake/export_fast_lio__rosidl_generator_pyExport.cmake\n'}
+[48.065774] (fast_lio) StdoutLine: {'line': b'-- Installing: /home/nuc/rmos_odom/FAST_LIO-ROS2/install/fast_lio/share/fast_lio/cmake/export_fast_lio__rosidl_generator_pyExport-release.cmake\n'}
+[48.065821] (fast_lio) StdoutLine: {'line': b'-- Installing: /home/nuc/rmos_odom/FAST_LIO-ROS2/install/fast_lio/share/fast_lio/cmake/rosidl_cmake-extras.cmake\n'}
+[48.065877] (fast_lio) StdoutLine: {'line': b'-- Installing: /home/nuc/rmos_odom/FAST_LIO-ROS2/install/fast_lio/share/fast_lio/cmake/ament_cmake_export_include_directories-extras.cmake\n'}
+[48.065946] (fast_lio) StdoutLine: {'line': b'-- Installing: /home/nuc/rmos_odom/FAST_LIO-ROS2/install/fast_lio/share/fast_lio/cmake/ament_cmake_export_libraries-extras.cmake\n'}
+[48.066018] (fast_lio) StdoutLine: {'line': b'-- Installing: /home/nuc/rmos_odom/FAST_LIO-ROS2/install/fast_lio/share/fast_lio/cmake/ament_cmake_export_targets-extras.cmake\n'}
+[48.066085] (fast_lio) StdoutLine: {'line': b'-- Installing: /home/nuc/rmos_odom/FAST_LIO-ROS2/install/fast_lio/share/fast_lio/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake\n'}
+[48.066152] (fast_lio) StdoutLine: {'line': b'-- Installing: /home/nuc/rmos_odom/FAST_LIO-ROS2/install/fast_lio/share/fast_lio/cmake/ament_cmake_export_dependencies-extras.cmake\n'}
+[48.066222] (fast_lio) StdoutLine: {'line': b'-- Installing: /home/nuc/rmos_odom/FAST_LIO-ROS2/install/fast_lio/share/fast_lio/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake\n'}
+[48.066289] (fast_lio) StdoutLine: {'line': b'-- Installing: /home/nuc/rmos_odom/FAST_LIO-ROS2/install/fast_lio/share/fast_lio/cmake/fast_lioConfig.cmake\n'}
+[48.066349] (fast_lio) StdoutLine: {'line': b'-- Installing: /home/nuc/rmos_odom/FAST_LIO-ROS2/install/fast_lio/share/fast_lio/cmake/fast_lioConfig-version.cmake\n'}
+[48.066415] (fast_lio) StdoutLine: {'line': b'-- Up-to-date: /home/nuc/rmos_odom/FAST_LIO-ROS2/install/fast_lio/share/fast_lio/package.xml\n'}
+[48.068849] (fast_lio) CommandEnded: {'returncode': 0}
+[48.100423] (-) TimerEvent: {}
+[48.117160] (fast_lio) JobEnded: {'identifier': 'fast_lio', 'rc': 0}
+[48.117862] (-) EventReactorShutdown: {}

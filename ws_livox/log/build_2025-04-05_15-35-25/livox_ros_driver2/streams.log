@@ -1,0 +1,466 @@
+[0.011s] Invoking command in '/home/pgd/Workspace/plane_odom/ws_livox/build/livox_ros_driver2': CMAKE_PREFIX_PATH=/opt/ros/humble:${CMAKE_PREFIX_PATH} /usr/local/bin/cmake /home/pgd/Workspace/plane_odom/ws_livox/src/livox_ros_driver2 -DROS_EDITION=ROS2 -DHUMBLE_ROS=humble -DCMAKE_INSTALL_PREFIX=/home/pgd/Workspace/plane_odom/ws_livox/install/livox_ros_driver2
+[0.059s] -- The C compiler identification is GNU 11.4.0
+[0.106s] -- The CXX compiler identification is GNU 11.4.0
+[0.117s] -- Detecting C compiler ABI info
+[0.176s] -- Detecting C compiler ABI info - done
+[0.189s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.190s] -- Detecting C compile features
+[0.190s] -- Detecting C compile features - done
+[0.193s] -- Detecting CXX compiler ABI info
+[0.274s] -- Detecting CXX compiler ABI info - done
+[0.289s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.289s] -- Detecting CXX compile features
+[0.290s] -- Detecting CXX compile features - done
+[0.290s] -- livox_ros_driver2 version: 1.2.4
+[0.292s] -- Found ament_cmake_auto: 1.3.11 (/opt/ros/humble/share/ament_cmake_auto/cmake)
+[0.463s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter
+[1.212s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[1.232s] -- Found rosidl_adapter: 3.1.6 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[1.374s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[1.570s] -- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[1.575s] -- Found rmw_fastrtps_cpp: 6.2.7 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+[1.834s] -- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.2")
+[1.903s] -- Found FastRTPS: /opt/ros/humble/include
+[2.030s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[2.066s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+[2.308s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+[2.312s] -- Found Threads: TRUE
+[2.741s] [33mCMake Warning (dev) at /usr/lib/x86_64-linux-gnu/cmake/pcl/PCLConfig.cmake:146 (find_package):
+[2.742s]   Policy CMP0144 is not set: find_package uses upper-case <PACKAGENAME>_ROOT
+[2.742s]   variables.  Run "cmake --help-policy CMP0144" for policy details.  Use the
+[2.742s]   cmake_policy command to set the policy and suppress this warning.
+[2.742s] 
+[2.742s]   CMake variable EIGEN_ROOT is set to:
+[2.742s] 
+[2.742s]     /usr/include/eigen3
+[2.742s] 
+[2.743s]   For compatibility, find_package is ignoring the variable, but code in a
+[2.743s]   .cmake module might still use it.
+[2.743s] Call Stack (most recent call first):
+[2.743s]   /usr/lib/x86_64-linux-gnu/cmake/pcl/PCLConfig.cmake:299 (find_eigen)
+[2.743s]   /usr/lib/x86_64-linux-gnu/cmake/pcl/PCLConfig.cmake:543 (find_external_library)
+[2.743s]   /opt/ros/humble/share/pcl_conversions/cmake/ament_cmake_export_dependencies-extras.cmake:21 (find_package)
+[2.743s]   /opt/ros/humble/share/pcl_conversions/cmake/pcl_conversionsConfig.cmake:41 (include)
+[2.743s]   /opt/ros/humble/share/ament_cmake_auto/cmake/ament_auto_find_build_dependencies.cmake:67 (find_package)
+[2.743s]   CMakeLists.txt:225 (ament_auto_find_build_dependencies)
+[2.744s] This warning is for project developers.  Use -Wno-dev to suppress it.
+[2.744s] [0m
+[2.757s] -- Checking for module 'eigen3'
+[2.790s] --   Found eigen3, version 3.4.0
+[2.887s] -- Found Eigen: /usr/include/eigen3 (Required is at least version "3.1")
+[2.887s] -- Eigen found (include: /usr/include/eigen3, version: 3.4.0)
+[2.887s] [33mCMake Warning (dev) at /usr/lib/x86_64-linux-gnu/cmake/pcl/PCLConfig.cmake:128 (find_package):
+[2.888s]   Policy CMP0167 is not set: The FindBoost module is removed.  Run "cmake
+[2.888s]   --help-policy CMP0167" for policy details.  Use the cmake_policy command to
+[2.888s]   set the policy and suppress this warning.
+[2.888s] 
+[2.888s] Call Stack (most recent call first):
+[2.888s]   /usr/lib/x86_64-linux-gnu/cmake/pcl/PCLConfig.cmake:297 (find_boost)
+[2.888s]   /usr/lib/x86_64-linux-gnu/cmake/pcl/PCLConfig.cmake:543 (find_external_library)
+[2.888s]   /opt/ros/humble/share/pcl_conversions/cmake/ament_cmake_export_dependencies-extras.cmake:21 (find_package)
+[2.888s]   /opt/ros/humble/share/pcl_conversions/cmake/pcl_conversionsConfig.cmake:41 (include)
+[2.889s]   /opt/ros/humble/share/ament_cmake_auto/cmake/ament_auto_find_build_dependencies.cmake:67 (find_package)
+[2.889s]   CMakeLists.txt:225 (ament_auto_find_build_dependencies)
+[2.889s] This warning is for project developers.  Use -Wno-dev to suppress it.
+[2.889s] [0m
+[2.962s] [33mCMake Warning (dev) at /usr/lib/x86_64-linux-gnu/cmake/pcl/Modules/FindFLANN.cmake:44 (find_package):
+[2.962s]   Policy CMP0144 is not set: find_package uses upper-case <PACKAGENAME>_ROOT
+[2.963s]   variables.  Run "cmake --help-policy CMP0144" for policy details.  Use the
+[2.963s]   cmake_policy command to set the policy and suppress this warning.
+[2.963s] 
+[2.963s]   CMake variable FLANN_ROOT is set to:
+[2.963s] 
+[2.963s]     /usr
+[2.963s] 
+[2.964s]   For compatibility, find_package is ignoring the variable, but code in a
+[2.964s]   .cmake module might still use it.
+[2.964s] Call Stack (most recent call first):
+[2.964s]   /usr/lib/x86_64-linux-gnu/cmake/pcl/PCLConfig.cmake:256 (find_package)
+[2.964s]   /usr/lib/x86_64-linux-gnu/cmake/pcl/PCLConfig.cmake:301 (find_flann)
+[2.964s]   /usr/lib/x86_64-linux-gnu/cmake/pcl/PCLConfig.cmake:543 (find_external_library)
+[2.964s]   /opt/ros/humble/share/pcl_conversions/cmake/ament_cmake_export_dependencies-extras.cmake:21 (find_package)
+[2.964s]   /opt/ros/humble/share/pcl_conversions/cmake/pcl_conversionsConfig.cmake:41 (include)
+[2.964s]   /opt/ros/humble/share/ament_cmake_auto/cmake/ament_auto_find_build_dependencies.cmake:67 (find_package)
+[2.965s]   CMakeLists.txt:225 (ament_auto_find_build_dependencies)
+[2.965s] This warning is for project developers.  Use -Wno-dev to suppress it.
+[2.965s] [0m
+[2.993s] -- Checking for module 'flann'
+[3.034s] --   Found flann, version 1.9.1
+[3.181s] -- Found FLANN: /usr/lib/x86_64-linux-gnu/libflann_cpp.so
+[3.181s] -- FLANN found (include: /usr/include, lib: /usr/lib/x86_64-linux-gnu/libflann_cpp.so)
+[6.601s] -- Checking for module 'libusb-1.0'
+[6.645s] --   Found libusb-1.0, version 1.0.25
+[6.765s] -- Found libusb: /usr/lib/x86_64-linux-gnu/libusb-1.0.so
+[6.768s] -- OpenNI found (version: 1.5.4.0, include: /usr/include/ni, lib: /usr/lib/libOpenNI.so;libusb::libusb)
+[6.924s] -- OpenNI2 found (version: 2.2.0.33, include: /usr/include/openni2, lib: /usr/lib/x86_64-linux-gnu/libOpenNI2.so;libusb::libusb)
+[7.575s] [33mCMake Warning (dev) at /usr/lib/x86_64-linux-gnu/cmake/pcl/PCLConfig.cmake:128 (find_package):
+[7.575s]   Policy CMP0167 is not set: The FindBoost module is removed.  Run "cmake
+[7.575s]   --help-policy CMP0167" for policy details.  Use the cmake_policy command to
+[7.575s]   set the policy and suppress this warning.
+[7.575s] 
+[7.575s] Call Stack (most recent call first):
+[7.576s]   /usr/lib/x86_64-linux-gnu/cmake/pcl/PCLConfig.cmake:297 (find_boost)
+[7.576s]   /usr/lib/x86_64-linux-gnu/cmake/pcl/PCLConfig.cmake:543 (find_external_library)
+[7.576s]   /opt/ros/humble/share/pcl_conversions/cmake/ament_cmake_export_dependencies-extras.cmake:21 (find_package)
+[7.576s]   /opt/ros/humble/share/pcl_conversions/cmake/pcl_conversionsConfig.cmake:41 (include)
+[7.576s]   /opt/ros/humble/share/ament_cmake_auto/cmake/ament_auto_find_build_dependencies.cmake:67 (find_package)
+[7.576s]   CMakeLists.txt:225 (ament_auto_find_build_dependencies)
+[7.576s] This warning is for project developers.  Use -Wno-dev to suppress it.
+[7.576s] [0m
+[7.603s] -- Eigen found (include: /usr/include/eigen3, version: 3.4.0)
+[7.618s] -- OpenNI found (version: 1.5.4.0, include: /usr/include/ni, lib: /usr/lib/libOpenNI.so;libusb::libusb)
+[7.629s] -- OpenNI2 found (version: 2.2.0.33, include: /usr/include/openni2, lib: /usr/lib/x86_64-linux-gnu/libOpenNI2.so;libusb::libusb)
+[8.181s] -- Found Qhull version 8.0.2
+[8.848s] -- OpenNI found (version: 1.5.4.0, include: /usr/include/ni, lib: /usr/lib/libOpenNI.so;libusb::libusb)
+[9.541s] -- Found PCL_COMMON: /usr/lib/x86_64-linux-gnu/libpcl_common.so
+[9.545s] -- Found PCL_KDTREE: /usr/lib/x86_64-linux-gnu/libpcl_kdtree.so
+[9.548s] -- Found PCL_OCTREE: /usr/lib/x86_64-linux-gnu/libpcl_octree.so
+[9.552s] -- Found PCL_SEARCH: /usr/lib/x86_64-linux-gnu/libpcl_search.so
+[9.561s] -- Found PCL_SAMPLE_CONSENSUS: /usr/lib/x86_64-linux-gnu/libpcl_sample_consensus.so
+[9.561s] -- Found PCL_FILTERS: /usr/lib/x86_64-linux-gnu/libpcl_filters.so
+[9.562s] -- Found PCL_2D: /usr/include/pcl-1.12
+[9.562s] -- Found PCL_GEOMETRY: /usr/include/pcl-1.12
+[9.567s] -- Found PCL_IO: /usr/lib/x86_64-linux-gnu/libpcl_io.so
+[9.568s] -- Found PCL_FEATURES: /usr/lib/x86_64-linux-gnu/libpcl_features.so
+[9.579s] -- Found PCL_ML: /usr/lib/x86_64-linux-gnu/libpcl_ml.so
+[9.586s] -- Found PCL_SEGMENTATION: /usr/lib/x86_64-linux-gnu/libpcl_segmentation.so
+[9.593s] -- Found PCL_VISUALIZATION: /usr/lib/x86_64-linux-gnu/libpcl_visualization.so
+[9.594s] -- Found PCL_SURFACE: /usr/lib/x86_64-linux-gnu/libpcl_surface.so
+[9.597s] -- Found PCL_REGISTRATION: /usr/lib/x86_64-linux-gnu/libpcl_registration.so
+[9.601s] -- Found PCL_KEYPOINTS: /usr/lib/x86_64-linux-gnu/libpcl_keypoints.so
+[9.604s] -- Found PCL_TRACKING: /usr/lib/x86_64-linux-gnu/libpcl_tracking.so
+[9.607s] -- Found PCL_RECOGNITION: /usr/lib/x86_64-linux-gnu/libpcl_recognition.so
+[9.611s] -- Found PCL_STEREO: /usr/lib/x86_64-linux-gnu/libpcl_stereo.so
+[9.614s] -- Found PCL_APPS: /usr/lib/x86_64-linux-gnu/libpcl_apps.so
+[9.616s] -- Found PCL_IN_HAND_SCANNER: /usr/include/pcl-1.12
+[9.617s] -- Found PCL_MODELER: /usr/include/pcl-1.12
+[9.618s] -- Found PCL_POINT_CLOUD_EDITOR: /usr/include/pcl-1.12
+[9.624s] -- Found PCL_OUTOFCORE: /usr/lib/x86_64-linux-gnu/libpcl_outofcore.so
+[9.624s] -- Found PCL_PEOPLE: /usr/lib/x86_64-linux-gnu/libpcl_people.so
+[9.710s] -- Found PkgConfig: /usr/bin/pkg-config (found version "1.8.0")
+[9.710s] -- Checking for module 'apr-1'
+[9.744s] --   Found apr-1, version 1.7.0
+[9.829s] [0m/usr/include/apr-1.0[0m
+[9.829s] [0mapr-1[0m
+[10.830s] -- Found ament_cmake_ros: 0.10.0 (/opt/ros/humble/share/ament_cmake_ros/cmake)
+[11.683s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[12.655s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[12.658s] [33mCMake Warning (dev) at /opt/ros/humble/share/rosidl_generator_py/cmake/rosidl_generator_py_generate_interfaces.cmake:20 (find_package):
+[12.658s]   Policy CMP0148 is not set: The FindPythonInterp and FindPythonLibs modules
+[12.658s]   are removed.  Run "cmake --help-policy CMP0148" for policy details.  Use
+[12.658s]   the cmake_policy command to set the policy and suppress this warning.
+[12.658s] 
+[12.658s] Call Stack (most recent call first):
+[12.659s]   /opt/ros/humble/share/ament_cmake_core/cmake/core/ament_execute_extensions.cmake:48 (include)
+[12.659s]   /opt/ros/humble/share/rosidl_cmake/cmake/rosidl_generate_interfaces.cmake:286 (ament_execute_extensions)
+[12.659s]   CMakeLists.txt:241 (rosidl_generate_interfaces)
+[12.659s] This warning is for project developers.  Use -Wno-dev to suppress it.
+[12.659s] [0m
+[12.681s] -- Found PythonInterp: /usr/bin/python3 (found suitable version "3.10.12", minimum required is "3.6")
+[12.683s] -- Found python_cmake_module: 0.10.0 (/opt/ros/humble/share/python_cmake_module/cmake)
+[12.683s] [33mCMake Warning (dev) at /opt/ros/humble/share/python_cmake_module/cmake/Modules/FindPythonExtra.cmake:52 (find_package):
+[12.684s]   Policy CMP0148 is not set: The FindPythonInterp and FindPythonLibs modules
+[12.684s]   are removed.  Run "cmake --help-policy CMP0148" for policy details.  Use
+[12.684s]   the cmake_policy command to set the policy and suppress this warning.
+[12.684s] 
+[12.684s] Call Stack (most recent call first):
+[12.684s]   /opt/ros/humble/share/rosidl_generator_py/cmake/rosidl_generator_py_generate_interfaces.cmake:23 (find_package)
+[12.684s]   /opt/ros/humble/share/ament_cmake_core/cmake/core/ament_execute_extensions.cmake:48 (include)
+[12.684s]   /opt/ros/humble/share/rosidl_cmake/cmake/rosidl_generate_interfaces.cmake:286 (ament_execute_extensions)
+[12.684s]   CMakeLists.txt:241 (rosidl_generate_interfaces)
+[12.684s] This warning is for project developers.  Use -Wno-dev to suppress it.
+[12.684s] [0m
+[12.709s] [33mCMake Warning (dev) at /opt/ros/humble/share/python_cmake_module/cmake/Modules/FindPythonExtra.cmake:140 (find_package):
+[12.710s]   Policy CMP0148 is not set: The FindPythonInterp and FindPythonLibs modules
+[12.710s]   are removed.  Run "cmake --help-policy CMP0148" for policy details.  Use
+[12.710s]   the cmake_policy command to set the policy and suppress this warning.
+[12.710s] 
+[12.710s] Call Stack (most recent call first):
+[12.710s]   /opt/ros/humble/share/rosidl_generator_py/cmake/rosidl_generator_py_generate_interfaces.cmake:23 (find_package)
+[12.710s]   /opt/ros/humble/share/ament_cmake_core/cmake/core/ament_execute_extensions.cmake:48 (include)
+[12.710s]   /opt/ros/humble/share/rosidl_cmake/cmake/rosidl_generate_interfaces.cmake:286 (ament_execute_extensions)
+[12.710s]   CMakeLists.txt:241 (rosidl_generate_interfaces)
+[12.710s] This warning is for project developers.  Use -Wno-dev to suppress it.
+[12.710s] [0m
+[12.716s] -- Found PythonLibs: /usr/lib/x86_64-linux-gnu/libpython3.10.so (found suitable version "3.10.12", minimum required is "3.5")
+[12.717s] -- Using PYTHON_EXECUTABLE: /usr/bin/python3
+[12.717s] -- Using PYTHON_INCLUDE_DIRS: /usr/include/python3.10
+[12.717s] -- Using PYTHON_LIBRARIES: /usr/lib/x86_64-linux-gnu/libpython3.10.so
+[12.746s] -- Found PythonExtra: .so
+[12.816s] -- Found ament_lint_auto: 0.12.11 (/opt/ros/humble/share/ament_lint_auto/cmake)
+[12.845s] -- Added test 'copyright' to check source files copyright and LICENSE
+[12.854s] -- Added test 'cppcheck' to perform static code analysis on C / C++ code
+[12.855s] -- Configured cppcheck include dirs: /home/pgd/Workspace/plane_odom/ws_livox/src/livox_ros_driver2/3rdparty;/home/pgd/Workspace/plane_odom/ws_livox/src/livox_ros_driver2/src
+[12.856s] -- Configured cppcheck exclude dirs and/or files: 
+[12.864s] -- Added test 'cpplint' to check C / C++ code against the Google style
+[12.864s] -- Configured cpplint exclude dirs and/or files: 
+[12.866s] -- Added test 'flake8' to check Python code syntax and style conventions
+[12.868s] -- Added test 'lint_cmake' to check CMake code style
+[12.870s] -- Added test 'pep257' to check Python code against some of the docstring style conventions in PEP 257
+[12.879s] -- Added test 'uncrustify' to check C / C++ code style
+[12.879s] -- Configured uncrustify additional arguments: 
+[12.881s] -- Added test 'xmllint' to check XML markup files
+[12.885s] -- Configuring done (12.9s)
+[12.986s] -- Generating done (0.1s)
+[12.999s] -- Build files have been written to: /home/pgd/Workspace/plane_odom/ws_livox/build/livox_ros_driver2
+[13.025s] Invoked command in '/home/pgd/Workspace/plane_odom/ws_livox/build/livox_ros_driver2' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble:${CMAKE_PREFIX_PATH} /usr/local/bin/cmake /home/pgd/Workspace/plane_odom/ws_livox/src/livox_ros_driver2 -DROS_EDITION=ROS2 -DHUMBLE_ROS=humble -DCMAKE_INSTALL_PREFIX=/home/pgd/Workspace/plane_odom/ws_livox/install/livox_ros_driver2
+[13.028s] Invoking command in '/home/pgd/Workspace/plane_odom/ws_livox/build/livox_ros_driver2': CMAKE_PREFIX_PATH=/opt/ros/humble:${CMAKE_PREFIX_PATH} /usr/local/bin/cmake --build /home/pgd/Workspace/plane_odom/ws_livox/build/livox_ros_driver2 -- -j16 -l16
+[13.057s] [  1%] [34m[1mGenerating C code for ROS interfaces[0m
+[13.063s] [  3%] [32mBuilding CXX object CMakeFiles/livox_ros_driver2_node.dir/rclcpp_components/node_main_livox_ros_driver2_node.cpp.o[0m
+[13.063s] [  5%] [34m[1mGenerating C++ code for ROS interfaces[0m
+[13.067s] [  5%] Built target ament_cmake_python_copy_livox_ros_driver2
+[13.306s] running egg_info
+[13.307s] creating livox_ros_driver2.egg-info
+[13.307s] writing livox_ros_driver2.egg-info/PKG-INFO
+[13.307s] writing dependency_links to livox_ros_driver2.egg-info/dependency_links.txt
+[13.307s] writing top-level names to livox_ros_driver2.egg-info/top_level.txt
+[13.307s] writing manifest file 'livox_ros_driver2.egg-info/SOURCES.txt'
+[13.309s] reading manifest file 'livox_ros_driver2.egg-info/SOURCES.txt'
+[13.310s] writing manifest file 'livox_ros_driver2.egg-info/SOURCES.txt'
+[13.345s] [  5%] Built target ament_cmake_python_build_livox_ros_driver2_egg
+[13.457s] [  5%] Built target livox_interfaces2__cpp
+[13.463s] [ 10%] [34m[1mGenerating C++ introspection for ROS interfaces[0m
+[13.463s] [ 10%] [34m[1mGenerating C++ type support for eProsima Fast-RTPS[0m
+[13.463s] [ 10%] [34m[1mGenerating C++ type support dispatch for ROS interfaces[0m
+[13.469s] [ 12%] [32mBuilding C object CMakeFiles/livox_interfaces2__rosidl_generator_c.dir/rosidl_generator_c/livox_ros_driver2/msg/detail/custom_point__functions.c.o[0m
+[13.469s] [ 14%] [32mBuilding C object CMakeFiles/livox_interfaces2__rosidl_generator_c.dir/rosidl_generator_c/livox_ros_driver2/msg/detail/custom_msg__functions.c.o[0m
+[13.510s] [ 15%] [32m[1mLinking C shared library liblivox_ros_driver2__rosidl_generator_c.so[0m
+[13.547s] [ 15%] Built target livox_interfaces2__rosidl_generator_c
+[13.553s] [ 19%] [34m[1mGenerating C type support for eProsima Fast-RTPS[0m
+[13.553s] [ 19%] [34m[1mGenerating C type support dispatch for ROS interfaces[0m
+[13.554s] [ 21%] [34m[1mGenerating C introspection for ROS interfaces[0m
+[13.861s] [ 22%] [32mBuilding CXX object CMakeFiles/livox_interfaces2__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/livox_ros_driver2/msg/custom_point__type_support.cpp.o[0m
+[13.862s] [ 24%] [32mBuilding CXX object CMakeFiles/livox_interfaces2__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/livox_ros_driver2/msg/custom_msg__type_support.cpp.o[0m
+[13.892s] [ 28%] [32mBuilding CXX object CMakeFiles/livox_interfaces2__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/livox_ros_driver2/msg/detail/dds_fastrtps/custom_point__type_support.cpp.o[0m
+[13.892s] [ 28%] [32mBuilding CXX object CMakeFiles/livox_interfaces2__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/livox_ros_driver2/msg/detail/dds_fastrtps/custom_msg__type_support.cpp.o[0m
+[13.900s] [ 31%] [32mBuilding CXX object CMakeFiles/livox_interfaces2__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/livox_ros_driver2/msg/detail/custom_msg__type_support.cpp.o[0m
+[13.900s] [ 31%] [32mBuilding CXX object CMakeFiles/livox_interfaces2__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/livox_ros_driver2/msg/detail/custom_point__type_support.cpp.o[0m
+[13.984s] [ 33%] [32mBuilding CXX object CMakeFiles/livox_interfaces2__rosidl_typesupport_c.dir/rosidl_typesupport_c/livox_ros_driver2/msg/custom_point__type_support.cpp.o[0m
+[13.985s] [ 35%] [32mBuilding CXX object CMakeFiles/livox_interfaces2__rosidl_typesupport_c.dir/rosidl_typesupport_c/livox_ros_driver2/msg/custom_msg__type_support.cpp.o[0m
+[14.028s] [ 36%] [32m[1mLinking CXX shared library liblivox_ros_driver2__rosidl_typesupport_c.so[0m
+[14.105s] [ 38%] [32mBuilding CXX object CMakeFiles/livox_interfaces2__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/livox_ros_driver2/msg/detail/custom_msg__type_support_c.cpp.o[0m
+[14.105s] [ 40%] [32mBuilding CXX object CMakeFiles/livox_interfaces2__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/livox_ros_driver2/msg/detail/custom_point__type_support_c.cpp.o[0m
+[14.116s] [ 40%] Built target livox_interfaces2__rosidl_typesupport_c
+[14.156s] [ 42%] [32mBuilding C object CMakeFiles/livox_interfaces2__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/livox_ros_driver2/msg/detail/custom_point__type_support.c.o[0m
+[14.161s] [ 43%] [32mBuilding C object CMakeFiles/livox_interfaces2__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/livox_ros_driver2/msg/detail/custom_msg__type_support.c.o[0m
+[14.282s] [ 45%] [32m[1mLinking C shared library liblivox_ros_driver2__rosidl_typesupport_introspection_c.so[0m
+[14.315s] [ 47%] [32m[1mLinking CXX shared library liblivox_ros_driver2__rosidl_typesupport_cpp.so[0m
+[14.345s] [ 47%] Built target livox_interfaces2__rosidl_typesupport_introspection_c
+[14.390s] [ 47%] Built target livox_interfaces2__rosidl_typesupport_cpp
+[14.415s] [ 49%] [32mBuilding CXX object CMakeFiles/livox_ros_driver2.dir/src/livox_ros_driver2.cpp.o[0m
+[14.415s] [ 50%] [32mBuilding CXX object CMakeFiles/livox_ros_driver2.dir/src/lddc.cpp.o[0m
+[14.418s] [ 52%] [32mBuilding CXX object CMakeFiles/livox_ros_driver2.dir/src/driver_node.cpp.o[0m
+[14.424s] [ 54%] [32mBuilding CXX object CMakeFiles/livox_ros_driver2.dir/src/lds_lidar.cpp.o[0m
+[14.439s] [ 56%] [32mBuilding CXX object CMakeFiles/livox_ros_driver2.dir/src/lds.cpp.o[0m
+[14.440s] [ 57%] [32mBuilding CXX object CMakeFiles/livox_ros_driver2.dir/src/comm/comm.cpp.o[0m
+[14.456s] [ 59%] [32mBuilding CXX object CMakeFiles/livox_ros_driver2.dir/src/comm/ldq.cpp.o[0m
+[14.461s] [ 63%] [32mBuilding CXX object CMakeFiles/livox_ros_driver2.dir/src/comm/semaphore.cpp.o[0m
+[14.466s] [ 63%] [32mBuilding CXX object CMakeFiles/livox_ros_driver2.dir/src/comm/lidar_imu_data_queue.cpp.o[0m
+[14.507s] [ 64%] [32mBuilding CXX object CMakeFiles/livox_ros_driver2.dir/src/comm/cache_index.cpp.o[0m
+[14.540s] [ 66%] [32mBuilding CXX object CMakeFiles/livox_ros_driver2.dir/src/comm/pub_handler.cpp.o[0m
+[14.563s] [ 68%] [32m[1mLinking CXX shared library liblivox_ros_driver2__rosidl_typesupport_fastrtps_cpp.so[0m
+[14.572s] [ 70%] [32m[1mLinking CXX shared library liblivox_ros_driver2__rosidl_typesupport_introspection_cpp.so[0m
+[14.716s] [ 71%] [32mBuilding CXX object CMakeFiles/livox_ros_driver2.dir/src/parse_cfg_file/parse_cfg_file.cpp.o[0m
+[14.723s] [ 73%] [32m[1mLinking CXX shared library liblivox_ros_driver2__rosidl_typesupport_fastrtps_c.so[0m
+[14.804s] [ 73%] Built target livox_interfaces2__rosidl_typesupport_fastrtps_cpp
+[14.830s] [ 73%] Built target livox_interfaces2__rosidl_typesupport_introspection_cpp
+[14.831s] [ 75%] [32mBuilding CXX object CMakeFiles/livox_ros_driver2.dir/src/parse_cfg_file/parse_livox_lidar_cfg.cpp.o[0m
+[14.859s] [ 77%] [32mBuilding CXX object CMakeFiles/livox_ros_driver2.dir/src/call_back/lidar_common_callback.cpp.o[0m
+[15.035s] [ 77%] Built target livox_interfaces2__rosidl_typesupport_fastrtps_c
+[15.080s] [ 77%] Built target livox_interfaces2
+[15.101s] [ 78%] [32mBuilding CXX object CMakeFiles/livox_ros_driver2.dir/src/call_back/livox_lidar_callback.cpp.o[0m
+[15.290s] [ 80%] [34m[1mGenerating Python code for ROS interfaces[0m
+[16.616s] [ 80%] Built target livox_interfaces2__py
+[16.633s] [ 84%] [32mBuilding C object CMakeFiles/livox_interfaces2__rosidl_generator_py.dir/rosidl_generator_py/livox_ros_driver2/msg/_custom_point_s.c.o[0m
+[16.633s] [ 84%] [32mBuilding C object CMakeFiles/livox_interfaces2__rosidl_generator_py.dir/rosidl_generator_py/livox_ros_driver2/msg/_custom_msg_s.c.o[0m
+[16.751s] [ 85%] [32m[1mLinking C shared library rosidl_generator_py/livox_ros_driver2/liblivox_interfaces2__rosidl_generator_py.so[0m
+[16.793s] [ 85%] Built target livox_interfaces2__rosidl_generator_py
+[16.807s] [ 91%] [32mBuilding C object CMakeFiles/livox_ros_driver2__rosidl_typesupport_introspection_c__pyext.dir/rosidl_generator_py/livox_ros_driver2/_livox_ros_driver2_s.ep.rosidl_typesupport_introspection_c.c.o[0m
+[16.807s] [ 91%] [32mBuilding C object CMakeFiles/livox_ros_driver2__rosidl_typesupport_c__pyext.dir/rosidl_generator_py/livox_ros_driver2/_livox_ros_driver2_s.ep.rosidl_typesupport_c.c.o[0m
+[16.807s] [ 91%] [32mBuilding C object CMakeFiles/livox_ros_driver2__rosidl_typesupport_fastrtps_c__pyext.dir/rosidl_generator_py/livox_ros_driver2/_livox_ros_driver2_s.ep.rosidl_typesupport_fastrtps_c.c.o[0m
+[16.902s] [ 92%] [32m[1mLinking C shared library rosidl_generator_py/livox_ros_driver2/livox_ros_driver2_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so[0m
+[16.902s] [ 94%] [32m[1mLinking C shared library rosidl_generator_py/livox_ros_driver2/livox_ros_driver2_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so[0m
+[16.907s] [ 96%] [32m[1mLinking C shared library rosidl_generator_py/livox_ros_driver2/livox_ros_driver2_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so[0m
+[16.931s] [ 96%] Built target livox_ros_driver2__rosidl_typesupport_fastrtps_c__pyext
+[16.931s] [ 96%] Built target livox_ros_driver2__rosidl_typesupport_c__pyext
+[16.941s] [ 96%] Built target livox_ros_driver2__rosidl_typesupport_introspection_c__pyext
+[17.818s] [ 98%] [32m[1mLinking CXX executable livox_ros_driver2_node[0m
+[17.941s] [ 98%] Built target livox_ros_driver2_node
+[22.588s] [100%] [32m[1mLinking CXX shared library liblivox_ros_driver2.so[0m
+[23.159s] [100%] Built target livox_ros_driver2
+[23.176s] Invoked command in '/home/pgd/Workspace/plane_odom/ws_livox/build/livox_ros_driver2' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble:${CMAKE_PREFIX_PATH} /usr/local/bin/cmake --build /home/pgd/Workspace/plane_odom/ws_livox/build/livox_ros_driver2 -- -j16 -l16
+[23.179s] Invoking command in '/home/pgd/Workspace/plane_odom/ws_livox/build/livox_ros_driver2': CMAKE_PREFIX_PATH=/opt/ros/humble:${CMAKE_PREFIX_PATH} /usr/local/bin/cmake --install /home/pgd/Workspace/plane_odom/ws_livox/build/livox_ros_driver2
+[23.183s] -- Install configuration: ""
+[23.183s] -- Installing: /home/pgd/Workspace/plane_odom/ws_livox/install/livox_ros_driver2/share/ament_index/resource_index/rosidl_interfaces/livox_ros_driver2
+[23.183s] -- Installing: /home/pgd/Workspace/plane_odom/ws_livox/install/livox_ros_driver2/include/livox_ros_driver2/livox_ros_driver2
+[23.183s] -- Installing: /home/pgd/Workspace/plane_odom/ws_livox/install/livox_ros_driver2/include/livox_ros_driver2/livox_ros_driver2/msg
+[23.183s] -- Installing: /home/pgd/Workspace/plane_odom/ws_livox/install/livox_ros_driver2/include/livox_ros_driver2/livox_ros_driver2/msg/detail
+[23.184s] -- Installing: /home/pgd/Workspace/plane_odom/ws_livox/install/livox_ros_driver2/include/livox_ros_driver2/livox_ros_driver2/msg/detail/custom_point__type_support.h
+[23.184s] -- Installing: /home/pgd/Workspace/plane_odom/ws_livox/install/livox_ros_driver2/include/livox_ros_driver2/livox_ros_driver2/msg/detail/custom_msg__struct.h
+[23.184s] -- Installing: /home/pgd/Workspace/plane_odom/ws_livox/install/livox_ros_driver2/include/livox_ros_driver2/livox_ros_driver2/msg/detail/custom_msg__type_support.h
+[23.184s] -- Installing: /home/pgd/Workspace/plane_odom/ws_livox/install/livox_ros_driver2/include/livox_ros_driver2/livox_ros_driver2/msg/detail/custom_msg__functions.h
+[23.184s] -- Installing: /home/pgd/Workspace/plane_odom/ws_livox/install/livox_ros_driver2/include/livox_ros_driver2/livox_ros_driver2/msg/detail/custom_msg__functions.c
+[23.184s] -- Installing: /home/pgd/Workspace/plane_odom/ws_livox/install/livox_ros_driver2/include/livox_ros_driver2/livox_ros_driver2/msg/detail/custom_point__struct.h
+[23.184s] -- Installing: /home/pgd/Workspace/plane_odom/ws_livox/install/livox_ros_driver2/include/livox_ros_driver2/livox_ros_driver2/msg/detail/custom_point__functions.h
+[23.184s] -- Installing: /home/pgd/Workspace/plane_odom/ws_livox/install/livox_ros_driver2/include/livox_ros_driver2/livox_ros_driver2/msg/detail/custom_point__functions.c
+[23.184s] -- Installing: /home/pgd/Workspace/plane_odom/ws_livox/install/livox_ros_driver2/include/livox_ros_driver2/livox_ros_driver2/msg/rosidl_generator_c__visibility_control.h
+[23.184s] -- Installing: /home/pgd/Workspace/plane_odom/ws_livox/install/livox_ros_driver2/include/livox_ros_driver2/livox_ros_driver2/msg/custom_point.h
+[23.184s] -- Installing: /home/pgd/Workspace/plane_odom/ws_livox/install/livox_ros_driver2/include/livox_ros_driver2/livox_ros_driver2/msg/custom_msg.h
+[23.185s] -- Installing: /home/pgd/Workspace/plane_odom/ws_livox/install/livox_ros_driver2/share/livox_ros_driver2/environment/library_path.sh
+[23.185s] -- Installing: /home/pgd/Workspace/plane_odom/ws_livox/install/livox_ros_driver2/share/livox_ros_driver2/environment/library_path.dsv
+[23.185s] -- Installing: /home/pgd/Workspace/plane_odom/ws_livox/install/livox_ros_driver2/lib/liblivox_ros_driver2__rosidl_generator_c.so
+[23.185s] -- Set non-toolchain portion of runtime path of "/home/pgd/Workspace/plane_odom/ws_livox/install/livox_ros_driver2/lib/liblivox_ros_driver2__rosidl_generator_c.so" to ""
+[23.185s] -- Up-to-date: /home/pgd/Workspace/plane_odom/ws_livox/install/livox_ros_driver2/include/livox_ros_driver2/livox_ros_driver2
+[23.185s] -- Up-to-date: /home/pgd/Workspace/plane_odom/ws_livox/install/livox_ros_driver2/include/livox_ros_driver2/livox_ros_driver2/msg
+[23.185s] -- Up-to-date: /home/pgd/Workspace/plane_odom/ws_livox/install/livox_ros_driver2/include/livox_ros_driver2/livox_ros_driver2/msg/detail
+[23.185s] -- Installing: /home/pgd/Workspace/plane_odom/ws_livox/install/livox_ros_driver2/include/livox_ros_driver2/livox_ros_driver2/msg/detail/custom_msg__rosidl_typesupport_fastrtps_c.h
+[23.186s] -- Installing: /home/pgd/Workspace/plane_odom/ws_livox/install/livox_ros_driver2/include/livox_ros_driver2/livox_ros_driver2/msg/detail/custom_point__rosidl_typesupport_fastrtps_c.h
+[23.186s] -- Installing: /home/pgd/Workspace/plane_odom/ws_livox/install/livox_ros_driver2/include/livox_ros_driver2/livox_ros_driver2/msg/rosidl_typesupport_fastrtps_c__visibility_control.h
+[23.186s] -- Installing: /home/pgd/Workspace/plane_odom/ws_livox/install/livox_ros_driver2/lib/liblivox_ros_driver2__rosidl_typesupport_fastrtps_c.so
+[23.186s] -- Set non-toolchain portion of runtime path of "/home/pgd/Workspace/plane_odom/ws_livox/install/livox_ros_driver2/lib/liblivox_ros_driver2__rosidl_typesupport_fastrtps_c.so" to ""
+[23.186s] -- Up-to-date: /home/pgd/Workspace/plane_odom/ws_livox/install/livox_ros_driver2/include/livox_ros_driver2/livox_ros_driver2
+[23.186s] -- Up-to-date: /home/pgd/Workspace/plane_odom/ws_livox/install/livox_ros_driver2/include/livox_ros_driver2/livox_ros_driver2/msg
+[23.186s] -- Up-to-date: /home/pgd/Workspace/plane_odom/ws_livox/install/livox_ros_driver2/include/livox_ros_driver2/livox_ros_driver2/msg/detail
+[23.186s] -- Installing: /home/pgd/Workspace/plane_odom/ws_livox/install/livox_ros_driver2/include/livox_ros_driver2/livox_ros_driver2/msg/detail/custom_point__rosidl_typesupport_introspection_c.h
+[23.186s] -- Installing: /home/pgd/Workspace/plane_odom/ws_livox/install/livox_ros_driver2/include/livox_ros_driver2/livox_ros_driver2/msg/detail/custom_msg__rosidl_typesupport_introspection_c.h
+[23.186s] -- Installing: /home/pgd/Workspace/plane_odom/ws_livox/install/livox_ros_driver2/include/livox_ros_driver2/livox_ros_driver2/msg/detail/custom_point__type_support.c
+[23.186s] -- Installing: /home/pgd/Workspace/plane_odom/ws_livox/install/livox_ros_driver2/include/livox_ros_driver2/livox_ros_driver2/msg/detail/custom_msg__type_support.c
+[23.187s] -- Installing: /home/pgd/Workspace/plane_odom/ws_livox/install/livox_ros_driver2/include/livox_ros_driver2/livox_ros_driver2/msg/rosidl_typesupport_introspection_c__visibility_control.h
+[23.187s] -- Installing: /home/pgd/Workspace/plane_odom/ws_livox/install/livox_ros_driver2/lib/liblivox_ros_driver2__rosidl_typesupport_introspection_c.so
+[23.187s] -- Set non-toolchain portion of runtime path of "/home/pgd/Workspace/plane_odom/ws_livox/install/livox_ros_driver2/lib/liblivox_ros_driver2__rosidl_typesupport_introspection_c.so" to ""
+[23.187s] -- Installing: /home/pgd/Workspace/plane_odom/ws_livox/install/livox_ros_driver2/lib/liblivox_ros_driver2__rosidl_typesupport_c.so
+[23.187s] -- Set non-toolchain portion of runtime path of "/home/pgd/Workspace/plane_odom/ws_livox/install/livox_ros_driver2/lib/liblivox_ros_driver2__rosidl_typesupport_c.so" to ""
+[23.187s] -- Up-to-date: /home/pgd/Workspace/plane_odom/ws_livox/install/livox_ros_driver2/include/livox_ros_driver2/livox_ros_driver2
+[23.187s] -- Up-to-date: /home/pgd/Workspace/plane_odom/ws_livox/install/livox_ros_driver2/include/livox_ros_driver2/livox_ros_driver2/msg
+[23.187s] -- Up-to-date: /home/pgd/Workspace/plane_odom/ws_livox/install/livox_ros_driver2/include/livox_ros_driver2/livox_ros_driver2/msg/detail
+[23.188s] -- Installing: /home/pgd/Workspace/plane_odom/ws_livox/install/livox_ros_driver2/include/livox_ros_driver2/livox_ros_driver2/msg/detail/custom_point__builder.hpp
+[23.188s] -- Installing: /home/pgd/Workspace/plane_odom/ws_livox/install/livox_ros_driver2/include/livox_ros_driver2/livox_ros_driver2/msg/detail/custom_msg__builder.hpp
+[23.188s] -- Installing: /home/pgd/Workspace/plane_odom/ws_livox/install/livox_ros_driver2/include/livox_ros_driver2/livox_ros_driver2/msg/detail/custom_msg__struct.hpp
+[23.188s] -- Installing: /home/pgd/Workspace/plane_odom/ws_livox/install/livox_ros_driver2/include/livox_ros_driver2/livox_ros_driver2/msg/detail/custom_point__traits.hpp
+[23.188s] -- Installing: /home/pgd/Workspace/plane_odom/ws_livox/install/livox_ros_driver2/include/livox_ros_driver2/livox_ros_driver2/msg/detail/custom_msg__traits.hpp
+[23.188s] -- Installing: /home/pgd/Workspace/plane_odom/ws_livox/install/livox_ros_driver2/include/livox_ros_driver2/livox_ros_driver2/msg/detail/custom_point__struct.hpp
+[23.188s] -- Installing: /home/pgd/Workspace/plane_odom/ws_livox/install/livox_ros_driver2/include/livox_ros_driver2/livox_ros_driver2/msg/detail/custom_msg__type_support.hpp
+[23.188s] -- Installing: /home/pgd/Workspace/plane_odom/ws_livox/install/livox_ros_driver2/include/livox_ros_driver2/livox_ros_driver2/msg/detail/custom_point__type_support.hpp
+[23.188s] -- Installing: /home/pgd/Workspace/plane_odom/ws_livox/install/livox_ros_driver2/include/livox_ros_driver2/livox_ros_driver2/msg/rosidl_generator_cpp__visibility_control.hpp
+[23.188s] -- Installing: /home/pgd/Workspace/plane_odom/ws_livox/install/livox_ros_driver2/include/livox_ros_driver2/livox_ros_driver2/msg/custom_msg.hpp
+[23.189s] -- Installing: /home/pgd/Workspace/plane_odom/ws_livox/install/livox_ros_driver2/include/livox_ros_driver2/livox_ros_driver2/msg/custom_point.hpp
+[23.189s] -- Up-to-date: /home/pgd/Workspace/plane_odom/ws_livox/install/livox_ros_driver2/include/livox_ros_driver2/livox_ros_driver2
+[23.189s] -- Up-to-date: /home/pgd/Workspace/plane_odom/ws_livox/install/livox_ros_driver2/include/livox_ros_driver2/livox_ros_driver2/msg
+[23.189s] -- Up-to-date: /home/pgd/Workspace/plane_odom/ws_livox/install/livox_ros_driver2/include/livox_ros_driver2/livox_ros_driver2/msg/detail
+[23.189s] -- Installing: /home/pgd/Workspace/plane_odom/ws_livox/install/livox_ros_driver2/include/livox_ros_driver2/livox_ros_driver2/msg/detail/custom_msg__rosidl_typesupport_fastrtps_cpp.hpp
+[23.189s] -- Installing: /home/pgd/Workspace/plane_odom/ws_livox/install/livox_ros_driver2/include/livox_ros_driver2/livox_ros_driver2/msg/detail/custom_point__rosidl_typesupport_fastrtps_cpp.hpp
+[23.189s] -- Installing: /home/pgd/Workspace/plane_odom/ws_livox/install/livox_ros_driver2/include/livox_ros_driver2/livox_ros_driver2/msg/detail/dds_fastrtps
+[23.189s] -- Installing: /home/pgd/Workspace/plane_odom/ws_livox/install/livox_ros_driver2/include/livox_ros_driver2/livox_ros_driver2/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h
+[23.189s] -- Installing: /home/pgd/Workspace/plane_odom/ws_livox/install/livox_ros_driver2/lib/liblivox_ros_driver2__rosidl_typesupport_fastrtps_cpp.so
+[23.190s] -- Set non-toolchain portion of runtime path of "/home/pgd/Workspace/plane_odom/ws_livox/install/livox_ros_driver2/lib/liblivox_ros_driver2__rosidl_typesupport_fastrtps_cpp.so" to ""
+[23.190s] -- Up-to-date: /home/pgd/Workspace/plane_odom/ws_livox/install/livox_ros_driver2/include/livox_ros_driver2/livox_ros_driver2
+[23.190s] -- Up-to-date: /home/pgd/Workspace/plane_odom/ws_livox/install/livox_ros_driver2/include/livox_ros_driver2/livox_ros_driver2/msg
+[23.190s] -- Up-to-date: /home/pgd/Workspace/plane_odom/ws_livox/install/livox_ros_driver2/include/livox_ros_driver2/livox_ros_driver2/msg/detail
+[23.190s] -- Installing: /home/pgd/Workspace/plane_odom/ws_livox/install/livox_ros_driver2/include/livox_ros_driver2/livox_ros_driver2/msg/detail/custom_point__rosidl_typesupport_introspection_cpp.hpp
+[23.190s] -- Installing: /home/pgd/Workspace/plane_odom/ws_livox/install/livox_ros_driver2/include/livox_ros_driver2/livox_ros_driver2/msg/detail/custom_msg__type_support.cpp
+[23.190s] -- Installing: /home/pgd/Workspace/plane_odom/ws_livox/install/livox_ros_driver2/include/livox_ros_driver2/livox_ros_driver2/msg/detail/custom_msg__rosidl_typesupport_introspection_cpp.hpp
+[23.190s] -- Installing: /home/pgd/Workspace/plane_odom/ws_livox/install/livox_ros_driver2/include/livox_ros_driver2/livox_ros_driver2/msg/detail/custom_point__type_support.cpp
+[23.190s] -- Installing: /home/pgd/Workspace/plane_odom/ws_livox/install/livox_ros_driver2/lib/liblivox_ros_driver2__rosidl_typesupport_introspection_cpp.so
+[23.191s] -- Set non-toolchain portion of runtime path of "/home/pgd/Workspace/plane_odom/ws_livox/install/livox_ros_driver2/lib/liblivox_ros_driver2__rosidl_typesupport_introspection_cpp.so" to ""
+[23.191s] -- Installing: /home/pgd/Workspace/plane_odom/ws_livox/install/livox_ros_driver2/lib/liblivox_ros_driver2__rosidl_typesupport_cpp.so
+[23.191s] -- Set non-toolchain portion of runtime path of "/home/pgd/Workspace/plane_odom/ws_livox/install/livox_ros_driver2/lib/liblivox_ros_driver2__rosidl_typesupport_cpp.so" to ""
+[23.191s] -- Installing: /home/pgd/Workspace/plane_odom/ws_livox/install/livox_ros_driver2/share/livox_ros_driver2/environment/pythonpath.sh
+[23.191s] -- Installing: /home/pgd/Workspace/plane_odom/ws_livox/install/livox_ros_driver2/share/livox_ros_driver2/environment/pythonpath.dsv
+[23.191s] -- Installing: /home/pgd/Workspace/plane_odom/ws_livox/install/livox_ros_driver2/local/lib/python3.10/dist-packages/livox_ros_driver2-1.0.0-py3.10.egg-info
+[23.192s] -- Installing: /home/pgd/Workspace/plane_odom/ws_livox/install/livox_ros_driver2/local/lib/python3.10/dist-packages/livox_ros_driver2-1.0.0-py3.10.egg-info/SOURCES.txt
+[23.192s] -- Installing: /home/pgd/Workspace/plane_odom/ws_livox/install/livox_ros_driver2/local/lib/python3.10/dist-packages/livox_ros_driver2-1.0.0-py3.10.egg-info/top_level.txt
+[23.192s] -- Installing: /home/pgd/Workspace/plane_odom/ws_livox/install/livox_ros_driver2/local/lib/python3.10/dist-packages/livox_ros_driver2-1.0.0-py3.10.egg-info/dependency_links.txt
+[23.192s] -- Installing: /home/pgd/Workspace/plane_odom/ws_livox/install/livox_ros_driver2/local/lib/python3.10/dist-packages/livox_ros_driver2-1.0.0-py3.10.egg-info/PKG-INFO
+[23.192s] -- Installing: /home/pgd/Workspace/plane_odom/ws_livox/install/livox_ros_driver2/local/lib/python3.10/dist-packages/livox_ros_driver2
+[23.192s] -- Installing: /home/pgd/Workspace/plane_odom/ws_livox/install/livox_ros_driver2/local/lib/python3.10/dist-packages/livox_ros_driver2/livox_ros_driver2_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so
+[23.192s] -- Installing: /home/pgd/Workspace/plane_odom/ws_livox/install/livox_ros_driver2/local/lib/python3.10/dist-packages/livox_ros_driver2/__init__.py
+[23.193s] -- Installing: /home/pgd/Workspace/plane_odom/ws_livox/install/livox_ros_driver2/local/lib/python3.10/dist-packages/livox_ros_driver2/_livox_ros_driver2_s.ep.rosidl_typesupport_c.c
+[23.193s] -- Installing: /home/pgd/Workspace/plane_odom/ws_livox/install/livox_ros_driver2/local/lib/python3.10/dist-packages/livox_ros_driver2/_livox_ros_driver2_s.ep.rosidl_typesupport_fastrtps_c.c
+[23.193s] -- Installing: /home/pgd/Workspace/plane_odom/ws_livox/install/livox_ros_driver2/local/lib/python3.10/dist-packages/livox_ros_driver2/liblivox_interfaces2__rosidl_generator_py.so
+[23.193s] -- Installing: /home/pgd/Workspace/plane_odom/ws_livox/install/livox_ros_driver2/local/lib/python3.10/dist-packages/livox_ros_driver2/livox_ros_driver2_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so
+[23.193s] -- Installing: /home/pgd/Workspace/plane_odom/ws_livox/install/livox_ros_driver2/local/lib/python3.10/dist-packages/livox_ros_driver2/_livox_ros_driver2_s.ep.rosidl_typesupport_introspection_c.c
+[23.193s] -- Installing: /home/pgd/Workspace/plane_odom/ws_livox/install/livox_ros_driver2/local/lib/python3.10/dist-packages/livox_ros_driver2/msg
+[23.193s] -- Installing: /home/pgd/Workspace/plane_odom/ws_livox/install/livox_ros_driver2/local/lib/python3.10/dist-packages/livox_ros_driver2/msg/_custom_point_s.c
+[23.194s] -- Installing: /home/pgd/Workspace/plane_odom/ws_livox/install/livox_ros_driver2/local/lib/python3.10/dist-packages/livox_ros_driver2/msg/_custom_point.py
+[23.194s] -- Installing: /home/pgd/Workspace/plane_odom/ws_livox/install/livox_ros_driver2/local/lib/python3.10/dist-packages/livox_ros_driver2/msg/__init__.py
+[23.194s] -- Installing: /home/pgd/Workspace/plane_odom/ws_livox/install/livox_ros_driver2/local/lib/python3.10/dist-packages/livox_ros_driver2/msg/_custom_msg_s.c
+[23.194s] -- Installing: /home/pgd/Workspace/plane_odom/ws_livox/install/livox_ros_driver2/local/lib/python3.10/dist-packages/livox_ros_driver2/msg/_custom_msg.py
+[23.194s] -- Installing: /home/pgd/Workspace/plane_odom/ws_livox/install/livox_ros_driver2/local/lib/python3.10/dist-packages/livox_ros_driver2/livox_ros_driver2_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so
+[23.222s] Listing '/home/pgd/Workspace/plane_odom/ws_livox/install/livox_ros_driver2/local/lib/python3.10/dist-packages/livox_ros_driver2'...
+[23.222s] Compiling '/home/pgd/Workspace/plane_odom/ws_livox/install/livox_ros_driver2/local/lib/python3.10/dist-packages/livox_ros_driver2/__init__.py'...
+[23.222s] Listing '/home/pgd/Workspace/plane_odom/ws_livox/install/livox_ros_driver2/local/lib/python3.10/dist-packages/livox_ros_driver2/msg'...
+[23.222s] Compiling '/home/pgd/Workspace/plane_odom/ws_livox/install/livox_ros_driver2/local/lib/python3.10/dist-packages/livox_ros_driver2/msg/__init__.py'...
+[23.222s] Compiling '/home/pgd/Workspace/plane_odom/ws_livox/install/livox_ros_driver2/local/lib/python3.10/dist-packages/livox_ros_driver2/msg/_custom_msg.py'...
+[23.222s] Compiling '/home/pgd/Workspace/plane_odom/ws_livox/install/livox_ros_driver2/local/lib/python3.10/dist-packages/livox_ros_driver2/msg/_custom_point.py'...
+[23.225s] -- Installing: /home/pgd/Workspace/plane_odom/ws_livox/install/livox_ros_driver2/local/lib/python3.10/dist-packages/livox_ros_driver2/livox_ros_driver2_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so
+[23.225s] -- Set non-toolchain portion of runtime path of "/home/pgd/Workspace/plane_odom/ws_livox/install/livox_ros_driver2/local/lib/python3.10/dist-packages/livox_ros_driver2/livox_ros_driver2_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so" to ""
+[23.226s] -- Installing: /home/pgd/Workspace/plane_odom/ws_livox/install/livox_ros_driver2/local/lib/python3.10/dist-packages/livox_ros_driver2/livox_ros_driver2_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so
+[23.226s] -- Set non-toolchain portion of runtime path of "/home/pgd/Workspace/plane_odom/ws_livox/install/livox_ros_driver2/local/lib/python3.10/dist-packages/livox_ros_driver2/livox_ros_driver2_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so" to ""
+[23.226s] -- Installing: /home/pgd/Workspace/plane_odom/ws_livox/install/livox_ros_driver2/local/lib/python3.10/dist-packages/livox_ros_driver2/livox_ros_driver2_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so
+[23.226s] -- Set non-toolchain portion of runtime path of "/home/pgd/Workspace/plane_odom/ws_livox/install/livox_ros_driver2/local/lib/python3.10/dist-packages/livox_ros_driver2/livox_ros_driver2_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so" to ""
+[23.226s] -- Installing: /home/pgd/Workspace/plane_odom/ws_livox/install/livox_ros_driver2/lib/liblivox_interfaces2__rosidl_generator_py.so
+[23.227s] -- Set non-toolchain portion of runtime path of "/home/pgd/Workspace/plane_odom/ws_livox/install/livox_ros_driver2/lib/liblivox_interfaces2__rosidl_generator_py.so" to ""
+[23.227s] -- Installing: /home/pgd/Workspace/plane_odom/ws_livox/install/livox_ros_driver2/share/livox_ros_driver2/msg/CustomPoint.idl
+[23.227s] -- Installing: /home/pgd/Workspace/plane_odom/ws_livox/install/livox_ros_driver2/share/livox_ros_driver2/msg/CustomMsg.idl
+[23.227s] -- Installing: /home/pgd/Workspace/plane_odom/ws_livox/install/livox_ros_driver2/share/livox_ros_driver2/msg/CustomPoint.msg
+[23.227s] -- Installing: /home/pgd/Workspace/plane_odom/ws_livox/install/livox_ros_driver2/share/livox_ros_driver2/msg/CustomMsg.msg
+[23.227s] -- Installing: /home/pgd/Workspace/plane_odom/ws_livox/install/livox_ros_driver2/lib/livox_ros_driver2/livox_ros_driver2_node
+[23.228s] -- Set non-toolchain portion of runtime path of "/home/pgd/Workspace/plane_odom/ws_livox/install/livox_ros_driver2/lib/livox_ros_driver2/livox_ros_driver2_node" to ""
+[23.228s] -- Installing: /home/pgd/Workspace/plane_odom/ws_livox/install/livox_ros_driver2/lib/liblivox_ros_driver2.so
+[23.231s] -- Set non-toolchain portion of runtime path of "/home/pgd/Workspace/plane_odom/ws_livox/install/livox_ros_driver2/lib/liblivox_ros_driver2.so" to ""
+[23.232s] -- Installing: /home/pgd/Workspace/plane_odom/ws_livox/install/livox_ros_driver2/share/livox_ros_driver2/config
+[23.232s] -- Installing: /home/pgd/Workspace/plane_odom/ws_livox/install/livox_ros_driver2/share/livox_ros_driver2/config/display_point_cloud_ROS2.rviz
+[23.232s] -- Installing: /home/pgd/Workspace/plane_odom/ws_livox/install/livox_ros_driver2/share/livox_ros_driver2/config/mixed_HAP_MID360_config.json
+[23.232s] -- Installing: /home/pgd/Workspace/plane_odom/ws_livox/install/livox_ros_driver2/share/livox_ros_driver2/config/MID360_config.json
+[23.232s] -- Installing: /home/pgd/Workspace/plane_odom/ws_livox/install/livox_ros_driver2/share/livox_ros_driver2/config/display_point_cloud_ROS1.rviz
+[23.232s] -- Installing: /home/pgd/Workspace/plane_odom/ws_livox/install/livox_ros_driver2/share/livox_ros_driver2/config/HAP_config.json
+[23.232s] -- Installing: /home/pgd/Workspace/plane_odom/ws_livox/install/livox_ros_driver2/share/livox_ros_driver2/launch_ROS2
+[23.232s] -- Installing: /home/pgd/Workspace/plane_odom/ws_livox/install/livox_ros_driver2/share/livox_ros_driver2/launch_ROS2/__pycache__
+[23.232s] -- Installing: /home/pgd/Workspace/plane_odom/ws_livox/install/livox_ros_driver2/share/livox_ros_driver2/launch_ROS2/__pycache__/rviz_MID360_launch.cpython-310.pyc
+[23.232s] -- Installing: /home/pgd/Workspace/plane_odom/ws_livox/install/livox_ros_driver2/share/livox_ros_driver2/launch_ROS2/__pycache__/msg_MID360_launch.cpython-310.pyc
+[23.232s] -- Installing: /home/pgd/Workspace/plane_odom/ws_livox/install/livox_ros_driver2/share/livox_ros_driver2/launch_ROS2/rviz_MID360_launch.py
+[23.232s] -- Installing: /home/pgd/Workspace/plane_odom/ws_livox/install/livox_ros_driver2/share/livox_ros_driver2/launch_ROS2/msg_HAP_launch.py
+[23.232s] -- Installing: /home/pgd/Workspace/plane_odom/ws_livox/install/livox_ros_driver2/share/livox_ros_driver2/launch_ROS2/rviz_HAP_launch.py
+[23.233s] -- Installing: /home/pgd/Workspace/plane_odom/ws_livox/install/livox_ros_driver2/share/livox_ros_driver2/launch_ROS2/rviz_mixed.py
+[23.233s] -- Installing: /home/pgd/Workspace/plane_odom/ws_livox/install/livox_ros_driver2/share/livox_ros_driver2/launch_ROS2/msg_MID360_launch.py
+[23.233s] -- Installing: /home/pgd/Workspace/plane_odom/ws_livox/install/livox_ros_driver2/share/ament_index/resource_index/package_run_dependencies/livox_ros_driver2
+[23.233s] -- Installing: /home/pgd/Workspace/plane_odom/ws_livox/install/livox_ros_driver2/share/ament_index/resource_index/parent_prefix_path/livox_ros_driver2
+[23.233s] -- Installing: /home/pgd/Workspace/plane_odom/ws_livox/install/livox_ros_driver2/share/livox_ros_driver2/environment/ament_prefix_path.sh
+[23.233s] -- Installing: /home/pgd/Workspace/plane_odom/ws_livox/install/livox_ros_driver2/share/livox_ros_driver2/environment/ament_prefix_path.dsv
+[23.233s] -- Installing: /home/pgd/Workspace/plane_odom/ws_livox/install/livox_ros_driver2/share/livox_ros_driver2/environment/path.sh
+[23.233s] -- Installing: /home/pgd/Workspace/plane_odom/ws_livox/install/livox_ros_driver2/share/livox_ros_driver2/environment/path.dsv
+[23.234s] -- Installing: /home/pgd/Workspace/plane_odom/ws_livox/install/livox_ros_driver2/share/livox_ros_driver2/local_setup.bash
+[23.234s] -- Installing: /home/pgd/Workspace/plane_odom/ws_livox/install/livox_ros_driver2/share/livox_ros_driver2/local_setup.sh
+[23.234s] -- Installing: /home/pgd/Workspace/plane_odom/ws_livox/install/livox_ros_driver2/share/livox_ros_driver2/local_setup.zsh
+[23.234s] -- Installing: /home/pgd/Workspace/plane_odom/ws_livox/install/livox_ros_driver2/share/livox_ros_driver2/local_setup.dsv
+[23.234s] -- Installing: /home/pgd/Workspace/plane_odom/ws_livox/install/livox_ros_driver2/share/livox_ros_driver2/package.dsv
+[23.234s] -- Installing: /home/pgd/Workspace/plane_odom/ws_livox/install/livox_ros_driver2/share/ament_index/resource_index/packages/livox_ros_driver2
+[23.235s] -- Installing: /home/pgd/Workspace/plane_odom/ws_livox/install/livox_ros_driver2/share/livox_ros_driver2/cmake/export_livox_interfaces2__rosidl_generator_cExport.cmake
+[23.235s] -- Installing: /home/pgd/Workspace/plane_odom/ws_livox/install/livox_ros_driver2/share/livox_ros_driver2/cmake/export_livox_interfaces2__rosidl_generator_cExport-noconfig.cmake
+[23.235s] -- Installing: /home/pgd/Workspace/plane_odom/ws_livox/install/livox_ros_driver2/share/livox_ros_driver2/cmake/export_livox_interfaces2__rosidl_typesupport_fastrtps_cExport.cmake
+[23.235s] -- Installing: /home/pgd/Workspace/plane_odom/ws_livox/install/livox_ros_driver2/share/livox_ros_driver2/cmake/export_livox_interfaces2__rosidl_typesupport_fastrtps_cExport-noconfig.cmake
+[23.235s] -- Installing: /home/pgd/Workspace/plane_odom/ws_livox/install/livox_ros_driver2/share/livox_ros_driver2/cmake/livox_interfaces2__rosidl_typesupport_introspection_cExport.cmake
+[23.235s] -- Installing: /home/pgd/Workspace/plane_odom/ws_livox/install/livox_ros_driver2/share/livox_ros_driver2/cmake/livox_interfaces2__rosidl_typesupport_introspection_cExport-noconfig.cmake
+[23.235s] -- Installing: /home/pgd/Workspace/plane_odom/ws_livox/install/livox_ros_driver2/share/livox_ros_driver2/cmake/livox_interfaces2__rosidl_typesupport_cExport.cmake
+[23.235s] -- Installing: /home/pgd/Workspace/plane_odom/ws_livox/install/livox_ros_driver2/share/livox_ros_driver2/cmake/livox_interfaces2__rosidl_typesupport_cExport-noconfig.cmake
+[23.236s] -- Installing: /home/pgd/Workspace/plane_odom/ws_livox/install/livox_ros_driver2/share/livox_ros_driver2/cmake/export_livox_interfaces2__rosidl_generator_cppExport.cmake
+[23.236s] -- Installing: /home/pgd/Workspace/plane_odom/ws_livox/install/livox_ros_driver2/share/livox_ros_driver2/cmake/export_livox_interfaces2__rosidl_typesupport_fastrtps_cppExport.cmake
+[23.236s] -- Installing: /home/pgd/Workspace/plane_odom/ws_livox/install/livox_ros_driver2/share/livox_ros_driver2/cmake/export_livox_interfaces2__rosidl_typesupport_fastrtps_cppExport-noconfig.cmake
+[23.236s] -- Installing: /home/pgd/Workspace/plane_odom/ws_livox/install/livox_ros_driver2/share/livox_ros_driver2/cmake/livox_interfaces2__rosidl_typesupport_introspection_cppExport.cmake
+[23.236s] -- Installing: /home/pgd/Workspace/plane_odom/ws_livox/install/livox_ros_driver2/share/livox_ros_driver2/cmake/livox_interfaces2__rosidl_typesupport_introspection_cppExport-noconfig.cmake
+[23.236s] -- Installing: /home/pgd/Workspace/plane_odom/ws_livox/install/livox_ros_driver2/share/livox_ros_driver2/cmake/livox_interfaces2__rosidl_typesupport_cppExport.cmake
+[23.236s] -- Installing: /home/pgd/Workspace/plane_odom/ws_livox/install/livox_ros_driver2/share/livox_ros_driver2/cmake/livox_interfaces2__rosidl_typesupport_cppExport-noconfig.cmake
+[23.237s] -- Installing: /home/pgd/Workspace/plane_odom/ws_livox/install/livox_ros_driver2/share/livox_ros_driver2/cmake/export_livox_interfaces2__rosidl_generator_pyExport.cmake
+[23.237s] -- Installing: /home/pgd/Workspace/plane_odom/ws_livox/install/livox_ros_driver2/share/livox_ros_driver2/cmake/export_livox_interfaces2__rosidl_generator_pyExport-noconfig.cmake
+[23.237s] -- Installing: /home/pgd/Workspace/plane_odom/ws_livox/install/livox_ros_driver2/share/ament_index/resource_index/rclcpp_components/livox_ros_driver2
+[23.237s] -- Installing: /home/pgd/Workspace/plane_odom/ws_livox/install/livox_ros_driver2/share/livox_ros_driver2/cmake/rosidl_cmake-extras.cmake
+[23.237s] -- Installing: /home/pgd/Workspace/plane_odom/ws_livox/install/livox_ros_driver2/share/livox_ros_driver2/cmake/ament_cmake_export_dependencies-extras.cmake
+[23.237s] -- Installing: /home/pgd/Workspace/plane_odom/ws_livox/install/livox_ros_driver2/share/livox_ros_driver2/cmake/ament_cmake_export_include_directories-extras.cmake
+[23.237s] -- Installing: /home/pgd/Workspace/plane_odom/ws_livox/install/livox_ros_driver2/share/livox_ros_driver2/cmake/ament_cmake_export_libraries-extras.cmake
+[23.238s] -- Installing: /home/pgd/Workspace/plane_odom/ws_livox/install/livox_ros_driver2/share/livox_ros_driver2/cmake/ament_cmake_export_targets-extras.cmake
+[23.238s] -- Installing: /home/pgd/Workspace/plane_odom/ws_livox/install/livox_ros_driver2/share/livox_ros_driver2/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake
+[23.238s] -- Installing: /home/pgd/Workspace/plane_odom/ws_livox/install/livox_ros_driver2/share/livox_ros_driver2/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake
+[23.238s] -- Installing: /home/pgd/Workspace/plane_odom/ws_livox/install/livox_ros_driver2/share/livox_ros_driver2/cmake/livox_ros_driver2Config.cmake
+[23.238s] -- Installing: /home/pgd/Workspace/plane_odom/ws_livox/install/livox_ros_driver2/share/livox_ros_driver2/cmake/livox_ros_driver2Config-version.cmake
+[23.238s] -- Installing: /home/pgd/Workspace/plane_odom/ws_livox/install/livox_ros_driver2/share/livox_ros_driver2/package.xml
+[23.240s] Invoked command in '/home/pgd/Workspace/plane_odom/ws_livox/build/livox_ros_driver2' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble:${CMAKE_PREFIX_PATH} /usr/local/bin/cmake --install /home/pgd/Workspace/plane_odom/ws_livox/build/livox_ros_driver2

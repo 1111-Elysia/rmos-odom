@@ -1,0 +1,19 @@
+#!/bin/bash
+
+# 加载 ROS 2 环境变量
+source /opt/ros/humble/setup.bash
+source ./FAST_LIO-ROS2/install/setup.bash
+source ./ws_livox/install/setup.bash
+source ./usb_com/install/setup.bash
+
+# 设置设备权限
+sudo chmod 777 /dev/ttyUSB0
+sudo chmod 777 /dev/ttyUSB1
+
+# 启动 ROS 2 节点（
+ros2 launch ./ws_livox/src/livox_ros_driver2/launch_ROS2/msg_MID360_launch.py 
+ros2 launch ./FAST_LIO-ROS2/launch/mapping.launch.py 
+ros2 launch ./usb_com/launch/usb_com_launch.py 
+
+# 启动 MAVROS
+ros2 launch mavros px4.launch fcu_url:="/dev/ttyUSB0:115200"

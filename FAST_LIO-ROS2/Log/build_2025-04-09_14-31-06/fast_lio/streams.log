@@ -1,0 +1,390 @@
+[0.022s] Invoking command in '/home/nuc/Desktop/Autoaim-main/rmos_odom/FAST_LIO-ROS2/build/fast_lio': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/local/bin/cmake --build /home/nuc/Desktop/Autoaim-main/rmos_odom/FAST_LIO-ROS2/build/fast_lio -- -j16 -l16
+[0.048s] [0mCurrent CPU archtecture: x86_64[0m
+[0.052s] [0mProcesser number:  16[0m
+[0.052s] [0mcore for MP: 3[0m
+[0.056s] [33mCMake Warning (dev) at CMakeLists.txt:50 (find_package):
+[0.056s]   Policy CMP0148 is not set: The FindPythonInterp and FindPythonLibs modules
+[0.056s]   are removed.  Run "cmake --help-policy CMP0148" for policy details.  Use
+[0.056s]   the cmake_policy command to set the policy and suppress this warning.
+[0.056s] 
+[0.056s] This warning is for project developers.  Use -Wno-dev to suppress it.
+[0.056s] [0m
+[0.057s] -- Found PythonLibs: /usr/lib/x86_64-linux-gnu/libpython3.10.so (found version "3.10.12")
+[0.058s] -- Found ament_cmake: 1.3.10 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.311s] -- Found rclcpp: 16.0.10 (/opt/ros/humble/share/rclcpp/cmake)
+[0.353s] -- Found rosidl_generator_c: 3.1.5 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[0.355s] -- Found rosidl_adapter: 3.1.5 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[0.362s] -- Found rosidl_generator_cpp: 3.1.5 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[0.372s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.383s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.425s] -- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[0.426s] -- Found rmw_fastrtps_cpp: 6.2.7 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+[0.528s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[0.584s] -- Found rclcpp_components: 16.0.10 (/opt/ros/humble/share/rclcpp_components/cmake)
+[0.602s] -- Found geometry_msgs: 4.2.4 (/opt/ros/humble/share/geometry_msgs/cmake)
+[0.616s] -- Found nav_msgs: 4.2.4 (/opt/ros/humble/share/nav_msgs/cmake)
+[0.636s] -- Found sensor_msgs: 4.2.4 (/opt/ros/humble/share/sensor_msgs/cmake)
+[0.658s] -- Found std_srvs: 4.2.4 (/opt/ros/humble/share/std_srvs/cmake)
+[0.667s] -- Found visualization_msgs: 4.2.4 (/opt/ros/humble/share/visualization_msgs/cmake)
+[0.692s] -- Found pcl_ros: 2.4.5 (/opt/ros/humble/share/pcl_ros/cmake)
+[0.739s] [33mCMake Warning (dev) at /usr/lib/x86_64-linux-gnu/cmake/pcl/PCLConfig.cmake:146 (find_package):
+[0.739s]   Policy CMP0144 is not set: find_package uses upper-case <PACKAGENAME>_ROOT
+[0.739s]   variables.  Run "cmake --help-policy CMP0144" for policy details.  Use the
+[0.739s]   cmake_policy command to set the policy and suppress this warning.
+[0.739s] 
+[0.739s]   CMake variable EIGEN_ROOT is set to:
+[0.740s] 
+[0.740s]     /usr/include/eigen3
+[0.740s] 
+[0.740s]   For compatibility, find_package is ignoring the variable, but code in a
+[0.740s]   .cmake module might still use it.
+[0.740s] Call Stack (most recent call first):
+[0.740s]   /usr/lib/x86_64-linux-gnu/cmake/pcl/PCLConfig.cmake:299 (find_eigen)
+[0.740s]   /usr/lib/x86_64-linux-gnu/cmake/pcl/PCLConfig.cmake:543 (find_external_library)
+[0.740s]   /opt/ros/humble/share/pcl_conversions/cmake/ament_cmake_export_dependencies-extras.cmake:21 (find_package)
+[0.740s]   /opt/ros/humble/share/pcl_conversions/cmake/pcl_conversionsConfig.cmake:41 (include)
+[0.740s]   /opt/ros/humble/share/pcl_ros/cmake/ament_cmake_export_dependencies-extras.cmake:21 (find_package)
+[0.740s]   /opt/ros/humble/share/pcl_ros/cmake/pcl_rosConfig.cmake:41 (include)
+[0.740s]   CMakeLists.txt:63 (find_package)
+[0.740s] This warning is for project developers.  Use -Wno-dev to suppress it.
+[0.741s] [0m
+[0.747s] -- Eigen found (include: /usr/include/eigen3, version: 3.4.0)
+[0.747s] [33mCMake Warning (dev) at /usr/lib/x86_64-linux-gnu/cmake/pcl/PCLConfig.cmake:128 (find_package):
+[0.747s]   Policy CMP0167 is not set: The FindBoost module is removed.  Run "cmake
+[0.747s]   --help-policy CMP0167" for policy details.  Use the cmake_policy command to
+[0.747s]   set the policy and suppress this warning.
+[0.747s] 
+[0.747s] Call Stack (most recent call first):
+[0.747s]   /usr/lib/x86_64-linux-gnu/cmake/pcl/PCLConfig.cmake:297 (find_boost)
+[0.747s]   /usr/lib/x86_64-linux-gnu/cmake/pcl/PCLConfig.cmake:543 (find_external_library)
+[0.747s]   /opt/ros/humble/share/pcl_conversions/cmake/ament_cmake_export_dependencies-extras.cmake:21 (find_package)
+[0.747s]   /opt/ros/humble/share/pcl_conversions/cmake/pcl_conversionsConfig.cmake:41 (include)
+[0.747s]   /opt/ros/humble/share/pcl_ros/cmake/ament_cmake_export_dependencies-extras.cmake:21 (find_package)
+[0.748s]   /opt/ros/humble/share/pcl_ros/cmake/pcl_rosConfig.cmake:41 (include)
+[0.748s]   CMakeLists.txt:63 (find_package)
+[0.748s] This warning is for project developers.  Use -Wno-dev to suppress it.
+[0.748s] [0m
+[0.760s] [33mCMake Warning (dev) at /usr/lib/x86_64-linux-gnu/cmake/pcl/Modules/FindFLANN.cmake:44 (find_package):
+[0.760s]   Policy CMP0144 is not set: find_package uses upper-case <PACKAGENAME>_ROOT
+[0.760s]   variables.  Run "cmake --help-policy CMP0144" for policy details.  Use the
+[0.760s]   cmake_policy command to set the policy and suppress this warning.
+[0.760s] 
+[0.760s]   CMake variable FLANN_ROOT is set to:
+[0.760s] 
+[0.760s]     /usr
+[0.760s] 
+[0.760s]   For compatibility, find_package is ignoring the variable, but code in a
+[0.760s]   .cmake module might still use it.
+[0.760s] Call Stack (most recent call first):
+[0.760s]   /usr/lib/x86_64-linux-gnu/cmake/pcl/PCLConfig.cmake:256 (find_package)
+[0.760s]   /usr/lib/x86_64-linux-gnu/cmake/pcl/PCLConfig.cmake:301 (find_flann)
+[0.760s]   /usr/lib/x86_64-linux-gnu/cmake/pcl/PCLConfig.cmake:543 (find_external_library)
+[0.760s]   /opt/ros/humble/share/pcl_conversions/cmake/ament_cmake_export_dependencies-extras.cmake:21 (find_package)
+[0.761s]   /opt/ros/humble/share/pcl_conversions/cmake/pcl_conversionsConfig.cmake:41 (include)
+[0.761s]   /opt/ros/humble/share/pcl_ros/cmake/ament_cmake_export_dependencies-extras.cmake:21 (find_package)
+[0.761s]   /opt/ros/humble/share/pcl_ros/cmake/pcl_rosConfig.cmake:41 (include)
+[0.761s]   CMakeLists.txt:63 (find_package)
+[0.761s] This warning is for project developers.  Use -Wno-dev to suppress it.
+[0.761s] [0m
+[0.785s] -- FLANN found (include: /usr/include, lib: /usr/lib/x86_64-linux-gnu/libflann_cpp.so)
+[1.256s] -- OpenNI found (version: 1.5.4.0, include: /usr/include/ni, lib: /usr/lib/libOpenNI.so;libusb::libusb)
+[1.265s] -- OpenNI2 found (version: 2.2.0.33, include: /usr/include/openni2, lib: /usr/lib/x86_64-linux-gnu/libOpenNI2.so;libusb::libusb)
+[1.511s] [33mCMake Warning (dev) at /usr/lib/x86_64-linux-gnu/cmake/pcl/PCLConfig.cmake:128 (find_package):
+[1.511s]   Policy CMP0167 is not set: The FindBoost module is removed.  Run "cmake
+[1.512s]   --help-policy CMP0167" for policy details.  Use the cmake_policy command to
+[1.512s]   set the policy and suppress this warning.
+[1.512s] 
+[1.512s] Call Stack (most recent call first):
+[1.512s]   /usr/lib/x86_64-linux-gnu/cmake/pcl/PCLConfig.cmake:297 (find_boost)
+[1.512s]   /usr/lib/x86_64-linux-gnu/cmake/pcl/PCLConfig.cmake:543 (find_external_library)
+[1.512s]   /opt/ros/humble/share/pcl_conversions/cmake/ament_cmake_export_dependencies-extras.cmake:21 (find_package)
+[1.512s]   /opt/ros/humble/share/pcl_conversions/cmake/pcl_conversionsConfig.cmake:41 (include)
+[1.512s]   /opt/ros/humble/share/pcl_ros/cmake/ament_cmake_export_dependencies-extras.cmake:21 (find_package)
+[1.512s]   /opt/ros/humble/share/pcl_ros/cmake/pcl_rosConfig.cmake:41 (include)
+[1.513s]   CMakeLists.txt:63 (find_package)
+[1.513s] This warning is for project developers.  Use -Wno-dev to suppress it.
+[1.513s] [0m
+[1.527s] -- Eigen found (include: /usr/include/eigen3, version: 3.4.0)
+[1.535s] -- OpenNI found (version: 1.5.4.0, include: /usr/include/ni, lib: /usr/lib/libOpenNI.so;libusb::libusb)
+[1.546s] -- OpenNI2 found (version: 2.2.0.33, include: /usr/include/openni2, lib: /usr/lib/x86_64-linux-gnu/libOpenNI2.so;libusb::libusb)
+[1.799s] -- Found Qhull version 8.0.2
+[2.042s] -- OpenNI found (version: 1.5.4.0, include: /usr/include/ni, lib: /usr/lib/libOpenNI.so;libusb::libusb)
+[2.327s] -- Found eigen3_cmake_module: 0.1.1 (/opt/ros/humble/share/eigen3_cmake_module/cmake)
+[2.328s] -- Ensuring Eigen3 include directory is part of orocos-kdl CMake target
+[2.405s] -- Found livox_ros_driver2: 1.0.0 (/home/nuc/Desktop/Autoaim-main/rmos_odom/ws_livox/install/livox_ros_driver2/share/livox_ros_driver2/cmake)
+[2.433s] -- Found rosidl_default_generators: 1.2.0 (/opt/ros/humble/share/rosidl_default_generators/cmake)
+[2.444s] [33mCMake Warning (dev) at CMakeLists.txt:84 (find_package):
+[2.444s]   Policy CMP0074 is not set: find_package uses <PackageName>_ROOT variables.
+[2.445s]   Run "cmake --help-policy CMP0074" for policy details.  Use the cmake_policy
+[2.445s]   command to set the policy and suppress this warning.
+[2.445s] 
+[2.445s]   CMake variable PCL_ROOT is set to:
+[2.445s] 
+[2.445s]     /usr
+[2.445s] 
+[2.445s]   For compatibility, CMake is ignoring the variable.
+[2.445s] This warning is for project developers.  Use -Wno-dev to suppress it.
+[2.445s] [0m
+[2.453s] [0mEigen:/usr/local/include/eigen3[0m
+[2.453s] -- PCL: /usr/include/pcl-1.12
+[2.977s] -- Found ament_cmake_ros: 0.10.0 (/opt/ros/humble/share/ament_cmake_ros/cmake)
+[3.863s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[4.217s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[4.220s] [33mCMake Warning (dev) at /opt/ros/humble/share/rosidl_generator_py/cmake/rosidl_generator_py_generate_interfaces.cmake:20 (find_package):
+[4.220s]   Policy CMP0148 is not set: The FindPythonInterp and FindPythonLibs modules
+[4.220s]   are removed.  Run "cmake --help-policy CMP0148" for policy details.  Use
+[4.220s]   the cmake_policy command to set the policy and suppress this warning.
+[4.220s] 
+[4.220s] Call Stack (most recent call first):
+[4.220s]   /opt/ros/humble/share/ament_cmake_core/cmake/core/ament_execute_extensions.cmake:48 (include)
+[4.220s]   /opt/ros/humble/share/rosidl_cmake/cmake/rosidl_generate_interfaces.cmake:286 (ament_execute_extensions)
+[4.220s]   CMakeLists.txt:93 (rosidl_generate_interfaces)
+[4.220s] This warning is for project developers.  Use -Wno-dev to suppress it.
+[4.220s] [0m
+[4.248s] -- Found python_cmake_module: 0.10.0 (/opt/ros/humble/share/python_cmake_module/cmake)
+[4.249s] [33mCMake Warning (dev) at /opt/ros/humble/share/python_cmake_module/cmake/Modules/FindPythonExtra.cmake:52 (find_package):
+[4.249s]   Policy CMP0148 is not set: The FindPythonInterp and FindPythonLibs modules
+[4.249s]   are removed.  Run "cmake --help-policy CMP0148" for policy details.  Use
+[4.249s]   the cmake_policy command to set the policy and suppress this warning.
+[4.249s] 
+[4.249s] Call Stack (most recent call first):
+[4.249s]   /opt/ros/humble/share/rosidl_generator_py/cmake/rosidl_generator_py_generate_interfaces.cmake:23 (find_package)
+[4.249s]   /opt/ros/humble/share/ament_cmake_core/cmake/core/ament_execute_extensions.cmake:48 (include)
+[4.250s]   /opt/ros/humble/share/rosidl_cmake/cmake/rosidl_generate_interfaces.cmake:286 (ament_execute_extensions)
+[4.250s]   CMakeLists.txt:93 (rosidl_generate_interfaces)
+[4.250s] This warning is for project developers.  Use -Wno-dev to suppress it.
+[4.250s] [0m
+[4.275s] [33mCMake Warning (dev) at /opt/ros/humble/share/python_cmake_module/cmake/Modules/FindPythonExtra.cmake:140 (find_package):
+[4.275s]   Policy CMP0148 is not set: The FindPythonInterp and FindPythonLibs modules
+[4.275s]   are removed.  Run "cmake --help-policy CMP0148" for policy details.  Use
+[4.275s]   the cmake_policy command to set the policy and suppress this warning.
+[4.275s] 
+[4.275s] Call Stack (most recent call first):
+[4.275s]   /opt/ros/humble/share/rosidl_generator_py/cmake/rosidl_generator_py_generate_interfaces.cmake:23 (find_package)
+[4.275s]   /opt/ros/humble/share/ament_cmake_core/cmake/core/ament_execute_extensions.cmake:48 (include)
+[4.275s]   /opt/ros/humble/share/rosidl_cmake/cmake/rosidl_generate_interfaces.cmake:286 (ament_execute_extensions)
+[4.275s]   CMakeLists.txt:93 (rosidl_generate_interfaces)
+[4.275s] This warning is for project developers.  Use -Wno-dev to suppress it.
+[4.275s] [0m
+[4.277s] -- Found PythonLibs: /usr/lib/x86_64-linux-gnu/libpython3.10.so (found suitable version "3.10.12", minimum required is "3.5")
+[4.278s] -- Using PYTHON_EXECUTABLE: /usr/bin/python3
+[4.278s] -- Using PYTHON_INCLUDE_DIRS: /usr/include/python3.10
+[4.278s] -- Using PYTHON_LIBRARIES: /usr/lib/x86_64-linux-gnu/libpython3.10.so
+[4.317s] -- Configuring done (4.3s)
+[4.442s] -- Generating done (0.1s)
+[4.461s] -- Build files have been written to: /home/nuc/Desktop/Autoaim-main/rmos_odom/FAST_LIO-ROS2/build/fast_lio
+[4.506s] [  2%] Built target fast_lio__cpp
+[4.508s] [ 11%] Built target fast_lio__rosidl_generator_c
+[4.512s] [ 11%] Built target ament_cmake_python_copy_fast_lio
+[4.525s] [ 14%] [32mBuilding CXX object CMakeFiles/fast_lio__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/fast_lio/msg/detail/pose6_d__type_support.cpp.o[0m
+[4.525s] [ 17%] [32mBuilding CXX object CMakeFiles/fast_lio__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/fast_lio/msg/pose6_d__type_support.cpp.o[0m
+[4.529s] [ 20%] [32mBuilding CXX object CMakeFiles/fast_lio__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/fast_lio/msg/detail/dds_fastrtps/pose6_d__type_support.cpp.o[0m
+[4.529s] [ 28%] Built target fast_lio__rosidl_typesupport_introspection_c
+[4.536s] [ 31%] [32mBuilding CXX object CMakeFiles/fast_lio__rosidl_typesupport_c.dir/rosidl_typesupport_c/fast_lio/msg/pose6_d__type_support.cpp.o[0m
+[4.537s] [ 34%] [32mBuilding CXX object CMakeFiles/fast_lio__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/fast_lio/msg/detail/pose6_d__type_support_c.cpp.o[0m
+[4.584s] [ 37%] [32m[1mLinking CXX shared library libfast_lio__rosidl_typesupport_c.so[0m
+[4.642s] [ 40%] Built target fast_lio__rosidl_typesupport_c
+[4.777s] running egg_info
+[4.778s] writing fast_lio.egg-info/PKG-INFO
+[4.778s] writing dependency_links to fast_lio.egg-info/dependency_links.txt
+[4.778s] writing top-level names to fast_lio.egg-info/top_level.txt
+[4.782s] reading manifest file 'fast_lio.egg-info/SOURCES.txt'
+[4.787s] writing manifest file 'fast_lio.egg-info/SOURCES.txt'
+[4.848s] [ 40%] Built target ament_cmake_python_build_fast_lio_egg
+[4.914s] [ 42%] [32m[1mLinking CXX shared library libfast_lio__rosidl_typesupport_cpp.so[0m
+[4.963s] [ 45%] Built target fast_lio__rosidl_typesupport_cpp
+[5.037s] [ 48%] [32mBuilding CXX object CMakeFiles/fastlio_mapping.dir/include/ikd-Tree/ikd_Tree.cpp.o[0m
+[5.038s] [ 51%] [32mBuilding CXX object CMakeFiles/fastlio_mapping.dir/src/laserMapping.cpp.o[0m
+[5.043s] [ 54%] [32mBuilding CXX object CMakeFiles/fastlio_mapping.dir/src/preprocess.cpp.o[0m
+[5.055s] [ 57%] [32m[1mLinking CXX shared library libfast_lio__rosidl_typesupport_fastrtps_c.so[0m
+[5.089s] [ 60%] [32m[1mLinking CXX shared library libfast_lio__rosidl_typesupport_fastrtps_cpp.so[0m
+[5.180s] [ 62%] Built target fast_lio__rosidl_typesupport_fastrtps_c
+[5.190s] [ 65%] [32m[1mLinking CXX shared library libfast_lio__rosidl_typesupport_introspection_cpp.so[0m
+[5.209s] [ 68%] Built target fast_lio__rosidl_typesupport_fastrtps_cpp
+[5.237s] [ 71%] Built target fast_lio__rosidl_typesupport_introspection_cpp
+[5.254s] [ 71%] Built target fast_lio
+[5.270s] [ 74%] Built target fast_lio__py
+[5.288s] [ 77%] [32m[1mLinking C shared library rosidl_generator_py/fast_lio/libfast_lio__rosidl_generator_py.so[0m
+[5.334s] [ 80%] Built target fast_lio__rosidl_generator_py
+[5.355s] [ 82%] [32m[1mLinking C shared library rosidl_generator_py/fast_lio/fast_lio_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so[0m
+[5.356s] [ 88%] [32m[1mLinking C shared library rosidl_generator_py/fast_lio/fast_lio_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so[0m
+[5.357s] [ 88%] [32m[1mLinking C shared library rosidl_generator_py/fast_lio/fast_lio_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so[0m
+[5.391s] [ 91%] Built target fast_lio__rosidl_typesupport_fastrtps_c__pyext
+[5.393s] [ 94%] Built target fast_lio__rosidl_typesupport_c__pyext
+[5.397s] [ 97%] Built target fast_lio__rosidl_typesupport_introspection_c__pyext
+[13.225s] In file included from [01m[K/usr/include/boost/smart_ptr/detail/sp_thread_sleep.hpp:22[m[K,
+[13.226s]                  from [01m[K/usr/include/boost/smart_ptr/detail/yield_k.hpp:23[m[K,
+[13.226s]                  from [01m[K/usr/include/boost/smart_ptr/detail/spinlock_gcc_atomic.hpp:14[m[K,
+[13.226s]                  from [01m[K/usr/include/boost/smart_ptr/detail/spinlock.hpp:42[m[K,
+[13.226s]                  from [01m[K/usr/include/boost/smart_ptr/detail/spinlock_pool.hpp:25[m[K,
+[13.226s]                  from [01m[K/usr/include/boost/smart_ptr/shared_ptr.hpp:29[m[K,
+[13.226s]                  from [01m[K/usr/include/boost/shared_ptr.hpp:17[m[K,
+[13.226s]                  from [01m[K/usr/include/boost/date_time/microsec_time_clock.hpp:18[m[K,
+[13.226s]                  from [01m[K/usr/include/boost/interprocess/detail/posix_time_types_wrk.hpp:31[m[K,
+[13.226s]                  from [01m[K/usr/include/boost/interprocess/detail/os_thread_functions.hpp:36[m[K,
+[13.226s]                  from [01m[K/usr/include/boost/interprocess/sync/file_lock.hpp:26[m[K,
+[13.227s]                  from [01m[K/usr/include/pcl-1.12/pcl/io/pcd_io.h:46[m[K,
+[13.227s]                  from [01m[K/opt/ros/humble/include/pcl_conversions/pcl_conversions/pcl_conversions.h:73[m[K,
+[13.227s]                  from [01m[K/home/nuc/Desktop/Autoaim-main/rmos_odom/FAST_LIO-ROS2/src/IMU_Processing.hpp:18[m[K,
+[13.227s]                  from [01m[K/home/nuc/Desktop/Autoaim-main/rmos_odom/FAST_LIO-ROS2/src/laserMapping.cpp:47[m[K:
+[13.227s] [01m[K/usr/include/boost/bind.hpp:36:1:[m[K [01;36m[Knote: [m[K‘[01m[K#pragma message: The practice of declaring the Bind placeholders (_1, _2, ...) in the global namespace is deprecated. Please use <boost/bind/bind.hpp> + using namespace boost::placeholders, or define BOOST_BIND_GLOBAL_PLACEHOLDERS to retain the current behavior.[m[K’
+[13.227s]    36 | [01;36m[KBOOST_PRAGMA_MESSAGE[m[K(
+[13.227s]       | [01;36m[K^~~~~~~~~~~~~~~~~~~~[m[K
+[110.023s] [100%] [32m[1mLinking CXX executable fastlio_mapping[0m
+[112.098s] [100%] Built target fastlio_mapping
+[112.105s] Invoked command in '/home/nuc/Desktop/Autoaim-main/rmos_odom/FAST_LIO-ROS2/build/fast_lio' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/local/bin/cmake --build /home/nuc/Desktop/Autoaim-main/rmos_odom/FAST_LIO-ROS2/build/fast_lio -- -j16 -l16
+[112.113s] Invoking command in '/home/nuc/Desktop/Autoaim-main/rmos_odom/FAST_LIO-ROS2/build/fast_lio': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/local/bin/cmake --install /home/nuc/Desktop/Autoaim-main/rmos_odom/FAST_LIO-ROS2/build/fast_lio
+[112.117s] -- Install configuration: "Release"
+[112.117s] -- Installing: /home/nuc/Desktop/Autoaim-main/rmos_odom/FAST_LIO-ROS2/install/fast_lio/share/ament_index/resource_index/rosidl_interfaces/fast_lio
+[112.117s] -- Up-to-date: /home/nuc/Desktop/Autoaim-main/rmos_odom/FAST_LIO-ROS2/install/fast_lio/include/fast_lio/fast_lio
+[112.117s] -- Up-to-date: /home/nuc/Desktop/Autoaim-main/rmos_odom/FAST_LIO-ROS2/install/fast_lio/include/fast_lio/fast_lio/msg
+[112.118s] -- Installing: /home/nuc/Desktop/Autoaim-main/rmos_odom/FAST_LIO-ROS2/install/fast_lio/include/fast_lio/fast_lio/msg/rosidl_generator_c__visibility_control.h
+[112.118s] -- Up-to-date: /home/nuc/Desktop/Autoaim-main/rmos_odom/FAST_LIO-ROS2/install/fast_lio/include/fast_lio/fast_lio/msg/detail
+[112.118s] -- Installing: /home/nuc/Desktop/Autoaim-main/rmos_odom/FAST_LIO-ROS2/install/fast_lio/include/fast_lio/fast_lio/msg/detail/pose6_d__functions.h
+[112.118s] -- Installing: /home/nuc/Desktop/Autoaim-main/rmos_odom/FAST_LIO-ROS2/install/fast_lio/include/fast_lio/fast_lio/msg/detail/pose6_d__functions.c
+[112.118s] -- Installing: /home/nuc/Desktop/Autoaim-main/rmos_odom/FAST_LIO-ROS2/install/fast_lio/include/fast_lio/fast_lio/msg/detail/pose6_d__struct.h
+[112.118s] -- Installing: /home/nuc/Desktop/Autoaim-main/rmos_odom/FAST_LIO-ROS2/install/fast_lio/include/fast_lio/fast_lio/msg/detail/pose6_d__type_support.h
+[112.118s] -- Installing: /home/nuc/Desktop/Autoaim-main/rmos_odom/FAST_LIO-ROS2/install/fast_lio/include/fast_lio/fast_lio/msg/pose6_d.h
+[112.118s] -- Installing: /home/nuc/Desktop/Autoaim-main/rmos_odom/FAST_LIO-ROS2/install/fast_lio/share/fast_lio/environment/library_path.sh
+[112.118s] -- Installing: /home/nuc/Desktop/Autoaim-main/rmos_odom/FAST_LIO-ROS2/install/fast_lio/share/fast_lio/environment/library_path.dsv
+[112.118s] -- Installing: /home/nuc/Desktop/Autoaim-main/rmos_odom/FAST_LIO-ROS2/install/fast_lio/lib/libfast_lio__rosidl_generator_c.so
+[112.119s] -- Set non-toolchain portion of runtime path of "/home/nuc/Desktop/Autoaim-main/rmos_odom/FAST_LIO-ROS2/install/fast_lio/lib/libfast_lio__rosidl_generator_c.so" to ""
+[112.119s] -- Up-to-date: /home/nuc/Desktop/Autoaim-main/rmos_odom/FAST_LIO-ROS2/install/fast_lio/include/fast_lio/fast_lio
+[112.119s] -- Up-to-date: /home/nuc/Desktop/Autoaim-main/rmos_odom/FAST_LIO-ROS2/install/fast_lio/include/fast_lio/fast_lio/msg
+[112.119s] -- Installing: /home/nuc/Desktop/Autoaim-main/rmos_odom/FAST_LIO-ROS2/install/fast_lio/include/fast_lio/fast_lio/msg/rosidl_typesupport_fastrtps_c__visibility_control.h
+[112.119s] -- Up-to-date: /home/nuc/Desktop/Autoaim-main/rmos_odom/FAST_LIO-ROS2/install/fast_lio/include/fast_lio/fast_lio/msg/detail
+[112.120s] -- Installing: /home/nuc/Desktop/Autoaim-main/rmos_odom/FAST_LIO-ROS2/install/fast_lio/include/fast_lio/fast_lio/msg/detail/pose6_d__rosidl_typesupport_fastrtps_c.h
+[112.120s] -- Installing: /home/nuc/Desktop/Autoaim-main/rmos_odom/FAST_LIO-ROS2/install/fast_lio/lib/libfast_lio__rosidl_typesupport_fastrtps_c.so
+[112.120s] -- Set non-toolchain portion of runtime path of "/home/nuc/Desktop/Autoaim-main/rmos_odom/FAST_LIO-ROS2/install/fast_lio/lib/libfast_lio__rosidl_typesupport_fastrtps_c.so" to ""
+[112.121s] -- Up-to-date: /home/nuc/Desktop/Autoaim-main/rmos_odom/FAST_LIO-ROS2/install/fast_lio/include/fast_lio/fast_lio
+[112.121s] -- Up-to-date: /home/nuc/Desktop/Autoaim-main/rmos_odom/FAST_LIO-ROS2/install/fast_lio/include/fast_lio/fast_lio/msg
+[112.121s] -- Installing: /home/nuc/Desktop/Autoaim-main/rmos_odom/FAST_LIO-ROS2/install/fast_lio/include/fast_lio/fast_lio/msg/pose6_d.hpp
+[112.121s] -- Up-to-date: /home/nuc/Desktop/Autoaim-main/rmos_odom/FAST_LIO-ROS2/install/fast_lio/include/fast_lio/fast_lio/msg/detail
+[112.121s] -- Installing: /home/nuc/Desktop/Autoaim-main/rmos_odom/FAST_LIO-ROS2/install/fast_lio/include/fast_lio/fast_lio/msg/detail/pose6_d__builder.hpp
+[112.121s] -- Installing: /home/nuc/Desktop/Autoaim-main/rmos_odom/FAST_LIO-ROS2/install/fast_lio/include/fast_lio/fast_lio/msg/detail/pose6_d__traits.hpp
+[112.121s] -- Installing: /home/nuc/Desktop/Autoaim-main/rmos_odom/FAST_LIO-ROS2/install/fast_lio/include/fast_lio/fast_lio/msg/detail/pose6_d__struct.hpp
+[112.122s] -- Up-to-date: /home/nuc/Desktop/Autoaim-main/rmos_odom/FAST_LIO-ROS2/install/fast_lio/include/fast_lio/fast_lio
+[112.122s] -- Up-to-date: /home/nuc/Desktop/Autoaim-main/rmos_odom/FAST_LIO-ROS2/install/fast_lio/include/fast_lio/fast_lio/msg
+[112.122s] -- Up-to-date: /home/nuc/Desktop/Autoaim-main/rmos_odom/FAST_LIO-ROS2/install/fast_lio/include/fast_lio/fast_lio/msg/detail
+[112.122s] -- Up-to-date: /home/nuc/Desktop/Autoaim-main/rmos_odom/FAST_LIO-ROS2/install/fast_lio/include/fast_lio/fast_lio/msg/detail/dds_fastrtps
+[112.122s] -- Installing: /home/nuc/Desktop/Autoaim-main/rmos_odom/FAST_LIO-ROS2/install/fast_lio/include/fast_lio/fast_lio/msg/detail/pose6_d__rosidl_typesupport_fastrtps_cpp.hpp
+[112.122s] -- Installing: /home/nuc/Desktop/Autoaim-main/rmos_odom/FAST_LIO-ROS2/install/fast_lio/include/fast_lio/fast_lio/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h
+[112.122s] -- Installing: /home/nuc/Desktop/Autoaim-main/rmos_odom/FAST_LIO-ROS2/install/fast_lio/lib/libfast_lio__rosidl_typesupport_fastrtps_cpp.so
+[112.123s] -- Set non-toolchain portion of runtime path of "/home/nuc/Desktop/Autoaim-main/rmos_odom/FAST_LIO-ROS2/install/fast_lio/lib/libfast_lio__rosidl_typesupport_fastrtps_cpp.so" to ""
+[112.123s] -- Up-to-date: /home/nuc/Desktop/Autoaim-main/rmos_odom/FAST_LIO-ROS2/install/fast_lio/include/fast_lio/fast_lio
+[112.123s] -- Up-to-date: /home/nuc/Desktop/Autoaim-main/rmos_odom/FAST_LIO-ROS2/install/fast_lio/include/fast_lio/fast_lio/msg
+[112.123s] -- Installing: /home/nuc/Desktop/Autoaim-main/rmos_odom/FAST_LIO-ROS2/install/fast_lio/include/fast_lio/fast_lio/msg/rosidl_typesupport_introspection_c__visibility_control.h
+[112.124s] -- Up-to-date: /home/nuc/Desktop/Autoaim-main/rmos_odom/FAST_LIO-ROS2/install/fast_lio/include/fast_lio/fast_lio/msg/detail
+[112.124s] -- Installing: /home/nuc/Desktop/Autoaim-main/rmos_odom/FAST_LIO-ROS2/install/fast_lio/include/fast_lio/fast_lio/msg/detail/pose6_d__type_support.c
+[112.124s] -- Installing: /home/nuc/Desktop/Autoaim-main/rmos_odom/FAST_LIO-ROS2/install/fast_lio/include/fast_lio/fast_lio/msg/detail/pose6_d__rosidl_typesupport_introspection_c.h
+[112.124s] -- Installing: /home/nuc/Desktop/Autoaim-main/rmos_odom/FAST_LIO-ROS2/install/fast_lio/lib/libfast_lio__rosidl_typesupport_introspection_c.so
+[112.124s] -- Set non-toolchain portion of runtime path of "/home/nuc/Desktop/Autoaim-main/rmos_odom/FAST_LIO-ROS2/install/fast_lio/lib/libfast_lio__rosidl_typesupport_introspection_c.so" to ""
+[112.125s] -- Installing: /home/nuc/Desktop/Autoaim-main/rmos_odom/FAST_LIO-ROS2/install/fast_lio/lib/libfast_lio__rosidl_typesupport_c.so
+[112.125s] -- Set non-toolchain portion of runtime path of "/home/nuc/Desktop/Autoaim-main/rmos_odom/FAST_LIO-ROS2/install/fast_lio/lib/libfast_lio__rosidl_typesupport_c.so" to ""
+[112.125s] -- Up-to-date: /home/nuc/Desktop/Autoaim-main/rmos_odom/FAST_LIO-ROS2/install/fast_lio/include/fast_lio/fast_lio
+[112.125s] -- Up-to-date: /home/nuc/Desktop/Autoaim-main/rmos_odom/FAST_LIO-ROS2/install/fast_lio/include/fast_lio/fast_lio/msg
+[112.125s] -- Up-to-date: /home/nuc/Desktop/Autoaim-main/rmos_odom/FAST_LIO-ROS2/install/fast_lio/include/fast_lio/fast_lio/msg/detail
+[112.125s] -- Installing: /home/nuc/Desktop/Autoaim-main/rmos_odom/FAST_LIO-ROS2/install/fast_lio/include/fast_lio/fast_lio/msg/detail/pose6_d__rosidl_typesupport_introspection_cpp.hpp
+[112.125s] -- Installing: /home/nuc/Desktop/Autoaim-main/rmos_odom/FAST_LIO-ROS2/install/fast_lio/include/fast_lio/fast_lio/msg/detail/pose6_d__type_support.cpp
+[112.125s] -- Installing: /home/nuc/Desktop/Autoaim-main/rmos_odom/FAST_LIO-ROS2/install/fast_lio/lib/libfast_lio__rosidl_typesupport_introspection_cpp.so
+[112.126s] -- Set non-toolchain portion of runtime path of "/home/nuc/Desktop/Autoaim-main/rmos_odom/FAST_LIO-ROS2/install/fast_lio/lib/libfast_lio__rosidl_typesupport_introspection_cpp.so" to ""
+[112.127s] -- Installing: /home/nuc/Desktop/Autoaim-main/rmos_odom/FAST_LIO-ROS2/install/fast_lio/lib/libfast_lio__rosidl_typesupport_cpp.so
+[112.127s] -- Set non-toolchain portion of runtime path of "/home/nuc/Desktop/Autoaim-main/rmos_odom/FAST_LIO-ROS2/install/fast_lio/lib/libfast_lio__rosidl_typesupport_cpp.so" to ""
+[112.127s] -- Installing: /home/nuc/Desktop/Autoaim-main/rmos_odom/FAST_LIO-ROS2/install/fast_lio/share/fast_lio/environment/pythonpath.sh
+[112.127s] -- Installing: /home/nuc/Desktop/Autoaim-main/rmos_odom/FAST_LIO-ROS2/install/fast_lio/share/fast_lio/environment/pythonpath.dsv
+[112.127s] -- Up-to-date: /home/nuc/Desktop/Autoaim-main/rmos_odom/FAST_LIO-ROS2/install/fast_lio/local/lib/python3.10/dist-packages/fast_lio-0.0.0-py3.10.egg-info
+[112.128s] -- Installing: /home/nuc/Desktop/Autoaim-main/rmos_odom/FAST_LIO-ROS2/install/fast_lio/local/lib/python3.10/dist-packages/fast_lio-0.0.0-py3.10.egg-info/dependency_links.txt
+[112.128s] -- Installing: /home/nuc/Desktop/Autoaim-main/rmos_odom/FAST_LIO-ROS2/install/fast_lio/local/lib/python3.10/dist-packages/fast_lio-0.0.0-py3.10.egg-info/top_level.txt
+[112.128s] -- Installing: /home/nuc/Desktop/Autoaim-main/rmos_odom/FAST_LIO-ROS2/install/fast_lio/local/lib/python3.10/dist-packages/fast_lio-0.0.0-py3.10.egg-info/PKG-INFO
+[112.128s] -- Installing: /home/nuc/Desktop/Autoaim-main/rmos_odom/FAST_LIO-ROS2/install/fast_lio/local/lib/python3.10/dist-packages/fast_lio-0.0.0-py3.10.egg-info/SOURCES.txt
+[112.128s] -- Up-to-date: /home/nuc/Desktop/Autoaim-main/rmos_odom/FAST_LIO-ROS2/install/fast_lio/local/lib/python3.10/dist-packages/fast_lio
+[112.128s] -- Installing: /home/nuc/Desktop/Autoaim-main/rmos_odom/FAST_LIO-ROS2/install/fast_lio/local/lib/python3.10/dist-packages/fast_lio/fast_lio_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so
+[112.128s] -- Installing: /home/nuc/Desktop/Autoaim-main/rmos_odom/FAST_LIO-ROS2/install/fast_lio/local/lib/python3.10/dist-packages/fast_lio/_fast_lio_s.ep.rosidl_typesupport_introspection_c.c
+[112.128s] -- Installing: /home/nuc/Desktop/Autoaim-main/rmos_odom/FAST_LIO-ROS2/install/fast_lio/local/lib/python3.10/dist-packages/fast_lio/fast_lio_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so
+[112.129s] -- Installing: /home/nuc/Desktop/Autoaim-main/rmos_odom/FAST_LIO-ROS2/install/fast_lio/local/lib/python3.10/dist-packages/fast_lio/libfast_lio__rosidl_generator_py.so
+[112.129s] -- Installing: /home/nuc/Desktop/Autoaim-main/rmos_odom/FAST_LIO-ROS2/install/fast_lio/local/lib/python3.10/dist-packages/fast_lio/_fast_lio_s.ep.rosidl_typesupport_c.c
+[112.129s] -- Installing: /home/nuc/Desktop/Autoaim-main/rmos_odom/FAST_LIO-ROS2/install/fast_lio/local/lib/python3.10/dist-packages/fast_lio/_fast_lio_s.ep.rosidl_typesupport_fastrtps_c.c
+[112.129s] -- Up-to-date: /home/nuc/Desktop/Autoaim-main/rmos_odom/FAST_LIO-ROS2/install/fast_lio/local/lib/python3.10/dist-packages/fast_lio/msg
+[112.129s] -- Installing: /home/nuc/Desktop/Autoaim-main/rmos_odom/FAST_LIO-ROS2/install/fast_lio/local/lib/python3.10/dist-packages/fast_lio/msg/_pose6_d.py
+[112.129s] -- Installing: /home/nuc/Desktop/Autoaim-main/rmos_odom/FAST_LIO-ROS2/install/fast_lio/local/lib/python3.10/dist-packages/fast_lio/msg/__init__.py
+[112.129s] -- Installing: /home/nuc/Desktop/Autoaim-main/rmos_odom/FAST_LIO-ROS2/install/fast_lio/local/lib/python3.10/dist-packages/fast_lio/msg/_pose6_d_s.c
+[112.129s] -- Installing: /home/nuc/Desktop/Autoaim-main/rmos_odom/FAST_LIO-ROS2/install/fast_lio/local/lib/python3.10/dist-packages/fast_lio/__init__.py
+[112.129s] -- Installing: /home/nuc/Desktop/Autoaim-main/rmos_odom/FAST_LIO-ROS2/install/fast_lio/local/lib/python3.10/dist-packages/fast_lio/fast_lio_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so
+[112.166s] Listing '/home/nuc/Desktop/Autoaim-main/rmos_odom/FAST_LIO-ROS2/install/fast_lio/local/lib/python3.10/dist-packages/fast_lio'...
+[112.166s] Compiling '/home/nuc/Desktop/Autoaim-main/rmos_odom/FAST_LIO-ROS2/install/fast_lio/local/lib/python3.10/dist-packages/fast_lio/__init__.py'...
+[112.166s] Listing '/home/nuc/Desktop/Autoaim-main/rmos_odom/FAST_LIO-ROS2/install/fast_lio/local/lib/python3.10/dist-packages/fast_lio/msg'...
+[112.167s] Compiling '/home/nuc/Desktop/Autoaim-main/rmos_odom/FAST_LIO-ROS2/install/fast_lio/local/lib/python3.10/dist-packages/fast_lio/msg/__init__.py'...
+[112.167s] Compiling '/home/nuc/Desktop/Autoaim-main/rmos_odom/FAST_LIO-ROS2/install/fast_lio/local/lib/python3.10/dist-packages/fast_lio/msg/_pose6_d.py'...
+[112.176s] -- Installing: /home/nuc/Desktop/Autoaim-main/rmos_odom/FAST_LIO-ROS2/install/fast_lio/local/lib/python3.10/dist-packages/fast_lio/fast_lio_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so
+[112.177s] -- Set non-toolchain portion of runtime path of "/home/nuc/Desktop/Autoaim-main/rmos_odom/FAST_LIO-ROS2/install/fast_lio/local/lib/python3.10/dist-packages/fast_lio/fast_lio_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so" to ""
+[112.178s] -- Installing: /home/nuc/Desktop/Autoaim-main/rmos_odom/FAST_LIO-ROS2/install/fast_lio/local/lib/python3.10/dist-packages/fast_lio/fast_lio_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so
+[112.178s] -- Set non-toolchain portion of runtime path of "/home/nuc/Desktop/Autoaim-main/rmos_odom/FAST_LIO-ROS2/install/fast_lio/local/lib/python3.10/dist-packages/fast_lio/fast_lio_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so" to ""
+[112.178s] -- Installing: /home/nuc/Desktop/Autoaim-main/rmos_odom/FAST_LIO-ROS2/install/fast_lio/local/lib/python3.10/dist-packages/fast_lio/fast_lio_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so
+[112.178s] -- Set non-toolchain portion of runtime path of "/home/nuc/Desktop/Autoaim-main/rmos_odom/FAST_LIO-ROS2/install/fast_lio/local/lib/python3.10/dist-packages/fast_lio/fast_lio_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so" to ""
+[112.178s] -- Installing: /home/nuc/Desktop/Autoaim-main/rmos_odom/FAST_LIO-ROS2/install/fast_lio/lib/libfast_lio__rosidl_generator_py.so
+[112.178s] -- Set non-toolchain portion of runtime path of "/home/nuc/Desktop/Autoaim-main/rmos_odom/FAST_LIO-ROS2/install/fast_lio/lib/libfast_lio__rosidl_generator_py.so" to ""
+[112.179s] -- Installing: /home/nuc/Desktop/Autoaim-main/rmos_odom/FAST_LIO-ROS2/install/fast_lio/share/fast_lio/msg/Pose6D.idl
+[112.179s] -- Up-to-date: /home/nuc/Desktop/Autoaim-main/rmos_odom/FAST_LIO-ROS2/install/fast_lio/share/fast_lio/msg/Pose6D.msg
+[112.179s] -- Installing: /home/nuc/Desktop/Autoaim-main/rmos_odom/FAST_LIO-ROS2/install/fast_lio/lib/fast_lio/fastlio_mapping
+[112.182s] -- Set non-toolchain portion of runtime path of "/home/nuc/Desktop/Autoaim-main/rmos_odom/FAST_LIO-ROS2/install/fast_lio/lib/fast_lio/fastlio_mapping" to ""
+[112.182s] -- Up-to-date: /home/nuc/Desktop/Autoaim-main/rmos_odom/FAST_LIO-ROS2/install/fast_lio/share/fast_lio/config
+[112.182s] -- Up-to-date: /home/nuc/Desktop/Autoaim-main/rmos_odom/FAST_LIO-ROS2/install/fast_lio/share/fast_lio/config/ouster64.yaml
+[112.182s] -- Up-to-date: /home/nuc/Desktop/Autoaim-main/rmos_odom/FAST_LIO-ROS2/install/fast_lio/share/fast_lio/config/avia.yaml
+[112.183s] -- Installing: /home/nuc/Desktop/Autoaim-main/rmos_odom/FAST_LIO-ROS2/install/fast_lio/share/fast_lio/config/mid360.yaml
+[112.183s] -- Up-to-date: /home/nuc/Desktop/Autoaim-main/rmos_odom/FAST_LIO-ROS2/install/fast_lio/share/fast_lio/config/velodyne.yaml
+[112.183s] -- Up-to-date: /home/nuc/Desktop/Autoaim-main/rmos_odom/FAST_LIO-ROS2/install/fast_lio/share/fast_lio/config/horizon.yaml
+[112.183s] -- Up-to-date: /home/nuc/Desktop/Autoaim-main/rmos_odom/FAST_LIO-ROS2/install/fast_lio/share/fast_lio/launch
+[112.184s] -- Up-to-date: /home/nuc/Desktop/Autoaim-main/rmos_odom/FAST_LIO-ROS2/install/fast_lio/share/fast_lio/launch/gdb_debug_example.launch
+[112.184s] -- Up-to-date: /home/nuc/Desktop/Autoaim-main/rmos_odom/FAST_LIO-ROS2/install/fast_lio/share/fast_lio/launch/__pycache__
+[112.184s] -- Installing: /home/nuc/Desktop/Autoaim-main/rmos_odom/FAST_LIO-ROS2/install/fast_lio/share/fast_lio/launch/__pycache__/mapping.launch.cpython-310.pyc
+[112.184s] -- Up-to-date: /home/nuc/Desktop/Autoaim-main/rmos_odom/FAST_LIO-ROS2/install/fast_lio/share/fast_lio/launch/mapping.launch.py
+[112.185s] -- Up-to-date: /home/nuc/Desktop/Autoaim-main/rmos_odom/FAST_LIO-ROS2/install/fast_lio/share/fast_lio/rviz
+[112.185s] -- Up-to-date: /home/nuc/Desktop/Autoaim-main/rmos_odom/FAST_LIO-ROS2/install/fast_lio/share/fast_lio/rviz/fastlio.rviz
+[112.185s] -- Installing: /home/nuc/Desktop/Autoaim-main/rmos_odom/FAST_LIO-ROS2/install/fast_lio/share/ament_index/resource_index/package_run_dependencies/fast_lio
+[112.185s] -- Installing: /home/nuc/Desktop/Autoaim-main/rmos_odom/FAST_LIO-ROS2/install/fast_lio/share/ament_index/resource_index/parent_prefix_path/fast_lio
+[112.185s] -- Installing: /home/nuc/Desktop/Autoaim-main/rmos_odom/FAST_LIO-ROS2/install/fast_lio/share/fast_lio/environment/ament_prefix_path.sh
+[112.185s] -- Installing: /home/nuc/Desktop/Autoaim-main/rmos_odom/FAST_LIO-ROS2/install/fast_lio/share/fast_lio/environment/ament_prefix_path.dsv
+[112.185s] -- Installing: /home/nuc/Desktop/Autoaim-main/rmos_odom/FAST_LIO-ROS2/install/fast_lio/share/fast_lio/environment/path.sh
+[112.186s] -- Installing: /home/nuc/Desktop/Autoaim-main/rmos_odom/FAST_LIO-ROS2/install/fast_lio/share/fast_lio/environment/path.dsv
+[112.186s] -- Installing: /home/nuc/Desktop/Autoaim-main/rmos_odom/FAST_LIO-ROS2/install/fast_lio/share/fast_lio/local_setup.bash
+[112.186s] -- Installing: /home/nuc/Desktop/Autoaim-main/rmos_odom/FAST_LIO-ROS2/install/fast_lio/share/fast_lio/local_setup.sh
+[112.187s] -- Installing: /home/nuc/Desktop/Autoaim-main/rmos_odom/FAST_LIO-ROS2/install/fast_lio/share/fast_lio/local_setup.zsh
+[112.187s] -- Installing: /home/nuc/Desktop/Autoaim-main/rmos_odom/FAST_LIO-ROS2/install/fast_lio/share/fast_lio/local_setup.dsv
+[112.187s] -- Installing: /home/nuc/Desktop/Autoaim-main/rmos_odom/FAST_LIO-ROS2/install/fast_lio/share/fast_lio/package.dsv
+[112.187s] -- Installing: /home/nuc/Desktop/Autoaim-main/rmos_odom/FAST_LIO-ROS2/install/fast_lio/share/ament_index/resource_index/packages/fast_lio
+[112.188s] -- Old export file "/home/nuc/Desktop/Autoaim-main/rmos_odom/FAST_LIO-ROS2/install/fast_lio/share/fast_lio/cmake/export_fast_lio__rosidl_generator_cExport.cmake" will be replaced.  Removing files [/home/nuc/Desktop/Autoaim-main/rmos_odom/FAST_LIO-ROS2/install/fast_lio/share/fast_lio/cmake/export_fast_lio__rosidl_generator_cExport-release.cmake].
+[112.188s] -- Installing: /home/nuc/Desktop/Autoaim-main/rmos_odom/FAST_LIO-ROS2/install/fast_lio/share/fast_lio/cmake/export_fast_lio__rosidl_generator_cExport.cmake
+[112.188s] -- Installing: /home/nuc/Desktop/Autoaim-main/rmos_odom/FAST_LIO-ROS2/install/fast_lio/share/fast_lio/cmake/export_fast_lio__rosidl_generator_cExport-release.cmake
+[112.188s] -- Old export file "/home/nuc/Desktop/Autoaim-main/rmos_odom/FAST_LIO-ROS2/install/fast_lio/share/fast_lio/cmake/export_fast_lio__rosidl_typesupport_fastrtps_cExport.cmake" will be replaced.  Removing files [/home/nuc/Desktop/Autoaim-main/rmos_odom/FAST_LIO-ROS2/install/fast_lio/share/fast_lio/cmake/export_fast_lio__rosidl_typesupport_fastrtps_cExport-release.cmake].
+[112.188s] -- Installing: /home/nuc/Desktop/Autoaim-main/rmos_odom/FAST_LIO-ROS2/install/fast_lio/share/fast_lio/cmake/export_fast_lio__rosidl_typesupport_fastrtps_cExport.cmake
+[112.188s] -- Installing: /home/nuc/Desktop/Autoaim-main/rmos_odom/FAST_LIO-ROS2/install/fast_lio/share/fast_lio/cmake/export_fast_lio__rosidl_typesupport_fastrtps_cExport-release.cmake
+[112.188s] -- Installing: /home/nuc/Desktop/Autoaim-main/rmos_odom/FAST_LIO-ROS2/install/fast_lio/share/fast_lio/cmake/export_fast_lio__rosidl_generator_cppExport.cmake
+[112.188s] -- Old export file "/home/nuc/Desktop/Autoaim-main/rmos_odom/FAST_LIO-ROS2/install/fast_lio/share/fast_lio/cmake/export_fast_lio__rosidl_typesupport_fastrtps_cppExport.cmake" will be replaced.  Removing files [/home/nuc/Desktop/Autoaim-main/rmos_odom/FAST_LIO-ROS2/install/fast_lio/share/fast_lio/cmake/export_fast_lio__rosidl_typesupport_fastrtps_cppExport-release.cmake].
+[112.189s] -- Installing: /home/nuc/Desktop/Autoaim-main/rmos_odom/FAST_LIO-ROS2/install/fast_lio/share/fast_lio/cmake/export_fast_lio__rosidl_typesupport_fastrtps_cppExport.cmake
+[112.189s] -- Installing: /home/nuc/Desktop/Autoaim-main/rmos_odom/FAST_LIO-ROS2/install/fast_lio/share/fast_lio/cmake/export_fast_lio__rosidl_typesupport_fastrtps_cppExport-release.cmake
+[112.189s] -- Old export file "/home/nuc/Desktop/Autoaim-main/rmos_odom/FAST_LIO-ROS2/install/fast_lio/share/fast_lio/cmake/fast_lio__rosidl_typesupport_introspection_cExport.cmake" will be replaced.  Removing files [/home/nuc/Desktop/Autoaim-main/rmos_odom/FAST_LIO-ROS2/install/fast_lio/share/fast_lio/cmake/fast_lio__rosidl_typesupport_introspection_cExport-release.cmake].
+[112.189s] -- Installing: /home/nuc/Desktop/Autoaim-main/rmos_odom/FAST_LIO-ROS2/install/fast_lio/share/fast_lio/cmake/fast_lio__rosidl_typesupport_introspection_cExport.cmake
+[112.189s] -- Installing: /home/nuc/Desktop/Autoaim-main/rmos_odom/FAST_LIO-ROS2/install/fast_lio/share/fast_lio/cmake/fast_lio__rosidl_typesupport_introspection_cExport-release.cmake
+[112.189s] -- Old export file "/home/nuc/Desktop/Autoaim-main/rmos_odom/FAST_LIO-ROS2/install/fast_lio/share/fast_lio/cmake/fast_lio__rosidl_typesupport_cExport.cmake" will be replaced.  Removing files [/home/nuc/Desktop/Autoaim-main/rmos_odom/FAST_LIO-ROS2/install/fast_lio/share/fast_lio/cmake/fast_lio__rosidl_typesupport_cExport-release.cmake].
+[112.190s] -- Installing: /home/nuc/Desktop/Autoaim-main/rmos_odom/FAST_LIO-ROS2/install/fast_lio/share/fast_lio/cmake/fast_lio__rosidl_typesupport_cExport.cmake
+[112.190s] -- Installing: /home/nuc/Desktop/Autoaim-main/rmos_odom/FAST_LIO-ROS2/install/fast_lio/share/fast_lio/cmake/fast_lio__rosidl_typesupport_cExport-release.cmake
+[112.190s] -- Old export file "/home/nuc/Desktop/Autoaim-main/rmos_odom/FAST_LIO-ROS2/install/fast_lio/share/fast_lio/cmake/fast_lio__rosidl_typesupport_introspection_cppExport.cmake" will be replaced.  Removing files [/home/nuc/Desktop/Autoaim-main/rmos_odom/FAST_LIO-ROS2/install/fast_lio/share/fast_lio/cmake/fast_lio__rosidl_typesupport_introspection_cppExport-release.cmake].
+[112.190s] -- Installing: /home/nuc/Desktop/Autoaim-main/rmos_odom/FAST_LIO-ROS2/install/fast_lio/share/fast_lio/cmake/fast_lio__rosidl_typesupport_introspection_cppExport.cmake
+[112.190s] -- Installing: /home/nuc/Desktop/Autoaim-main/rmos_odom/FAST_LIO-ROS2/install/fast_lio/share/fast_lio/cmake/fast_lio__rosidl_typesupport_introspection_cppExport-release.cmake
+[112.191s] -- Old export file "/home/nuc/Desktop/Autoaim-main/rmos_odom/FAST_LIO-ROS2/install/fast_lio/share/fast_lio/cmake/fast_lio__rosidl_typesupport_cppExport.cmake" will be replaced.  Removing files [/home/nuc/Desktop/Autoaim-main/rmos_odom/FAST_LIO-ROS2/install/fast_lio/share/fast_lio/cmake/fast_lio__rosidl_typesupport_cppExport-release.cmake].
+[112.191s] -- Installing: /home/nuc/Desktop/Autoaim-main/rmos_odom/FAST_LIO-ROS2/install/fast_lio/share/fast_lio/cmake/fast_lio__rosidl_typesupport_cppExport.cmake
+[112.191s] -- Installing: /home/nuc/Desktop/Autoaim-main/rmos_odom/FAST_LIO-ROS2/install/fast_lio/share/fast_lio/cmake/fast_lio__rosidl_typesupport_cppExport-release.cmake
+[112.191s] -- Old export file "/home/nuc/Desktop/Autoaim-main/rmos_odom/FAST_LIO-ROS2/install/fast_lio/share/fast_lio/cmake/export_fast_lio__rosidl_generator_pyExport.cmake" will be replaced.  Removing files [/home/nuc/Desktop/Autoaim-main/rmos_odom/FAST_LIO-ROS2/install/fast_lio/share/fast_lio/cmake/export_fast_lio__rosidl_generator_pyExport-release.cmake].
+[112.192s] -- Installing: /home/nuc/Desktop/Autoaim-main/rmos_odom/FAST_LIO-ROS2/install/fast_lio/share/fast_lio/cmake/export_fast_lio__rosidl_generator_pyExport.cmake
+[112.192s] -- Installing: /home/nuc/Desktop/Autoaim-main/rmos_odom/FAST_LIO-ROS2/install/fast_lio/share/fast_lio/cmake/export_fast_lio__rosidl_generator_pyExport-release.cmake
+[112.192s] -- Installing: /home/nuc/Desktop/Autoaim-main/rmos_odom/FAST_LIO-ROS2/install/fast_lio/share/fast_lio/cmake/rosidl_cmake-extras.cmake
+[112.192s] -- Installing: /home/nuc/Desktop/Autoaim-main/rmos_odom/FAST_LIO-ROS2/install/fast_lio/share/fast_lio/cmake/ament_cmake_export_include_directories-extras.cmake
+[112.192s] -- Installing: /home/nuc/Desktop/Autoaim-main/rmos_odom/FAST_LIO-ROS2/install/fast_lio/share/fast_lio/cmake/ament_cmake_export_libraries-extras.cmake
+[112.192s] -- Installing: /home/nuc/Desktop/Autoaim-main/rmos_odom/FAST_LIO-ROS2/install/fast_lio/share/fast_lio/cmake/ament_cmake_export_targets-extras.cmake
+[112.193s] -- Installing: /home/nuc/Desktop/Autoaim-main/rmos_odom/FAST_LIO-ROS2/install/fast_lio/share/fast_lio/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake
+[112.193s] -- Installing: /home/nuc/Desktop/Autoaim-main/rmos_odom/FAST_LIO-ROS2/install/fast_lio/share/fast_lio/cmake/ament_cmake_export_dependencies-extras.cmake
+[112.194s] -- Installing: /home/nuc/Desktop/Autoaim-main/rmos_odom/FAST_LIO-ROS2/install/fast_lio/share/fast_lio/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake
+[112.194s] -- Installing: /home/nuc/Desktop/Autoaim-main/rmos_odom/FAST_LIO-ROS2/install/fast_lio/share/fast_lio/cmake/fast_lioConfig.cmake
+[112.194s] -- Installing: /home/nuc/Desktop/Autoaim-main/rmos_odom/FAST_LIO-ROS2/install/fast_lio/share/fast_lio/cmake/fast_lioConfig-version.cmake
+[112.194s] -- Up-to-date: /home/nuc/Desktop/Autoaim-main/rmos_odom/FAST_LIO-ROS2/install/fast_lio/share/fast_lio/package.xml
+[112.195s] Invoked command in '/home/nuc/Desktop/Autoaim-main/rmos_odom/FAST_LIO-ROS2/build/fast_lio' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/local/bin/cmake --install /home/nuc/Desktop/Autoaim-main/rmos_odom/FAST_LIO-ROS2/build/fast_lio

@@ -1,0 +1,6 @@
+[0.021s] Invoking command in '/home/nuc/Desktop/Autoaim-main/rmos_odom/FAST_LIO-ROS2/build/fast_lio': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/local/bin/cmake --build /home/nuc/Desktop/Autoaim-main/rmos_odom/FAST_LIO-ROS2/build/fast_lio -- -j16 -l16
+[0.030s] [0mCMake Error: The current CMakeCache.txt directory /home/nuc/Desktop/Autoaim-main/rmos_odom/FAST_LIO-ROS2/build/fast_lio/CMakeCache.txt is different than the directory /home/pgd/Workspace/plane/FAST_LIO-ROS2/build/fast_lio where CMakeCache.txt was created. This may result in binaries being created in the wrong place. If you are not sure, reedit the CMakeCache.txt[0m
+[0.058s] [0mCMake Error: The source directory "/home/pgd/Workspace/plane/FAST_LIO-ROS2" does not exist.
+[0.058s] Specify --help for usage, or press the help button on the CMake GUI.[0m
+[0.062s] gmake: *** [Makefile:842：cmake_check_build_system] 错误 1
+[0.064s] Invoked command in '/home/nuc/Desktop/Autoaim-main/rmos_odom/FAST_LIO-ROS2/build/fast_lio' returned '2': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/local/bin/cmake --build /home/nuc/Desktop/Autoaim-main/rmos_odom/FAST_LIO-ROS2/build/fast_lio -- -j16 -l16

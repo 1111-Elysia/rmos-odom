@@ -1,0 +1,108 @@
+[0.010s] Invoking command in '/home/pgd/Workspace/plane/FAST_LIO-ROS2/build/fast_lio': CMAKE_PREFIX_PATH=/opt/ros/humble:${CMAKE_PREFIX_PATH} /usr/bin/cmake /home/pgd/Workspace/plane/FAST_LIO-ROS2 -DCMAKE_INSTALL_PREFIX=/home/pgd/Workspace/plane/FAST_LIO-ROS2/install/fast_lio
+[0.079s] -- The C compiler identification is GNU 11.4.0
+[0.159s] -- The CXX compiler identification is GNU 11.4.0
+[0.166s] -- Detecting C compiler ABI info
+[0.243s] -- Detecting C compiler ABI info - done
+[0.249s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.257s] -- Detecting C compile features
+[0.258s] -- Detecting C compile features - done
+[0.260s] -- Detecting CXX compiler ABI info
+[0.341s] -- Detecting CXX compiler ABI info - done
+[0.346s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.346s] -- Detecting CXX compile features
+[0.346s] -- Detecting CXX compile features - done
+[0.347s] [0mCurrent CPU archtecture: x86_64[0m
+[0.351s] [0mProcesser number:  16[0m
+[0.351s] [0mcore for MP: 3[0m
+[0.700s] -- Found PythonLibs: /usr/lib/x86_64-linux-gnu/libpython3.10.so (found version "3.10.12") 
+[0.706s] -- Found ament_cmake: 1.3.11 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.846s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[0.929s] -- Found rclcpp: 16.0.11 (/opt/ros/humble/share/rclcpp/cmake)
+[0.960s] -- Found rosidl_generator_c: 3.1.6 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[0.964s] -- Found rosidl_adapter: 3.1.6 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[0.972s] -- Found rosidl_generator_cpp: 3.1.6 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[0.983s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.996s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[1.037s] -- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[1.039s] -- Found rmw_fastrtps_cpp: 6.2.7 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+[1.142s] -- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.2")  
+[1.168s] -- Found FastRTPS: /opt/ros/humble/include  
+[1.211s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[1.224s] -- Looking for pthread.h
+[1.300s] -- Looking for pthread.h - found
+[1.300s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+[1.376s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+[1.377s] -- Found Threads: TRUE  
+[1.418s] -- Found rclcpp_components: 16.0.11 (/opt/ros/humble/share/rclcpp_components/cmake)
+[1.449s] -- Found geometry_msgs: 4.2.4 (/opt/ros/humble/share/geometry_msgs/cmake)
+[1.459s] -- Found nav_msgs: 4.2.4 (/opt/ros/humble/share/nav_msgs/cmake)
+[1.471s] -- Found sensor_msgs: 4.2.4 (/opt/ros/humble/share/sensor_msgs/cmake)
+[1.484s] -- Found std_srvs: 4.2.4 (/opt/ros/humble/share/std_srvs/cmake)
+[1.491s] -- Found visualization_msgs: 4.2.4 (/opt/ros/humble/share/visualization_msgs/cmake)
+[1.507s] -- Found pcl_ros: 2.4.5 (/opt/ros/humble/share/pcl_ros/cmake)
+[1.545s] -- Checking for module 'eigen3'
+[1.561s] --   Found eigen3, version 3.4.0
+[1.597s] -- Found Eigen: /usr/include/eigen3 (Required is at least version "3.1") 
+[1.597s] -- Eigen found (include: /usr/include/eigen3, version: 3.4.0)
+[1.636s] -- Checking for module 'flann'
+[1.654s] --   Found flann, version 1.9.1
+[1.697s] -- Found FLANN: /usr/lib/x86_64-linux-gnu/libflann_cpp.so  
+[1.697s] -- FLANN found (include: /usr/include, lib: /usr/lib/x86_64-linux-gnu/libflann_cpp.so)
+[2.605s] -- Checking for module 'libusb-1.0'
+[2.622s] --   Found libusb-1.0, version 1.0.25
+[2.667s] -- Found libusb: /usr/lib/x86_64-linux-gnu/libusb-1.0.so  
+[2.667s] -- OpenNI found (version: 1.5.4.0, include: /usr/include/ni, lib: /usr/lib/libOpenNI.so;libusb::libusb)
+[2.745s] -- OpenNI2 found (version: 2.2.0.33, include: /usr/include/openni2, lib: /usr/lib/x86_64-linux-gnu/libOpenNI2.so;libusb::libusb)
+[2.862s] -- Eigen found (include: /usr/include/eigen3, version: 3.4.0)
+[2.869s] -- OpenNI found (version: 1.5.4.0, include: /usr/include/ni, lib: /usr/lib/libOpenNI.so;libusb::libusb)
+[2.874s] -- OpenNI2 found (version: 2.2.0.33, include: /usr/include/openni2, lib: /usr/lib/x86_64-linux-gnu/libOpenNI2.so;libusb::libusb)
+[2.984s] -- Found Qhull version 8.0.2
+[3.101s] -- OpenNI found (version: 1.5.4.0, include: /usr/include/ni, lib: /usr/lib/libOpenNI.so;libusb::libusb)
+[3.218s] -- Found PCL_COMMON: /usr/lib/x86_64-linux-gnu/libpcl_common.so  
+[3.219s] -- Found PCL_KDTREE: /usr/lib/x86_64-linux-gnu/libpcl_kdtree.so  
+[3.220s] -- Found PCL_OCTREE: /usr/lib/x86_64-linux-gnu/libpcl_octree.so  
+[3.220s] -- Found PCL_SEARCH: /usr/lib/x86_64-linux-gnu/libpcl_search.so  
+[3.221s] -- Found PCL_SAMPLE_CONSENSUS: /usr/lib/x86_64-linux-gnu/libpcl_sample_consensus.so  
+[3.222s] -- Found PCL_FILTERS: /usr/lib/x86_64-linux-gnu/libpcl_filters.so  
+[3.222s] -- Found PCL_2D: /usr/include/pcl-1.12  
+[3.222s] -- Found PCL_GEOMETRY: /usr/include/pcl-1.12  
+[3.223s] -- Found PCL_IO: /usr/lib/x86_64-linux-gnu/libpcl_io.so  
+[3.223s] -- Found PCL_FEATURES: /usr/lib/x86_64-linux-gnu/libpcl_features.so  
+[3.224s] -- Found PCL_ML: /usr/lib/x86_64-linux-gnu/libpcl_ml.so  
+[3.225s] -- Found PCL_SEGMENTATION: /usr/lib/x86_64-linux-gnu/libpcl_segmentation.so  
+[3.226s] -- Found PCL_VISUALIZATION: /usr/lib/x86_64-linux-gnu/libpcl_visualization.so  
+[3.227s] -- Found PCL_SURFACE: /usr/lib/x86_64-linux-gnu/libpcl_surface.so  
+[3.228s] -- Found PCL_REGISTRATION: /usr/lib/x86_64-linux-gnu/libpcl_registration.so  
+[3.229s] -- Found PCL_KEYPOINTS: /usr/lib/x86_64-linux-gnu/libpcl_keypoints.so  
+[3.229s] -- Found PCL_TRACKING: /usr/lib/x86_64-linux-gnu/libpcl_tracking.so  
+[3.230s] -- Found PCL_RECOGNITION: /usr/lib/x86_64-linux-gnu/libpcl_recognition.so  
+[3.231s] -- Found PCL_STEREO: /usr/lib/x86_64-linux-gnu/libpcl_stereo.so  
+[3.232s] -- Found PCL_APPS: /usr/lib/x86_64-linux-gnu/libpcl_apps.so  
+[3.233s] -- Found PCL_IN_HAND_SCANNER: /usr/include/pcl-1.12  
+[3.233s] -- Found PCL_MODELER: /usr/include/pcl-1.12  
+[3.233s] -- Found PCL_POINT_CLOUD_EDITOR: /usr/include/pcl-1.12  
+[3.234s] -- Found PCL_OUTOFCORE: /usr/lib/x86_64-linux-gnu/libpcl_outofcore.so  
+[3.235s] -- Found PCL_PEOPLE: /usr/lib/x86_64-linux-gnu/libpcl_people.so  
+[3.272s] -- Found eigen3_cmake_module: 0.1.1 (/opt/ros/humble/share/eigen3_cmake_module/cmake)
+[3.274s] -- Found Eigen3: TRUE (found version "3.4.0") 
+[3.274s] -- Ensuring Eigen3 include directory is part of orocos-kdl CMake target
+[3.341s] [31mCMake Error at CMakeLists.txt:65 (find_package):
+[3.341s]   By not providing "Findlivox_ros_driver2.cmake" in CMAKE_MODULE_PATH this
+[3.341s]   project has asked CMake to find a package configuration file provided by
+[3.341s]   "livox_ros_driver2", but CMake did not find one.
+[3.341s] 
+[3.341s]   Could not find a package configuration file provided by "livox_ros_driver2"
+[3.341s]   with any of the following names:
+[3.341s] 
+[3.341s]     livox_ros_driver2Config.cmake
+[3.341s]     livox_ros_driver2-config.cmake
+[3.341s] 
+[3.341s]   Add the installation prefix of "livox_ros_driver2" to CMAKE_PREFIX_PATH or
+[3.341s]   set "livox_ros_driver2_DIR" to a directory containing one of the above
+[3.341s]   files.  If "livox_ros_driver2" provides a separate development package or
+[3.341s]   SDK, be sure it has been installed.
+[3.341s] 
+[3.341s] [0m
+[3.342s] -- Configuring incomplete, errors occurred!
+[3.342s] See also "/home/pgd/Workspace/plane/FAST_LIO-ROS2/build/fast_lio/CMakeFiles/CMakeOutput.log".
+[3.362s] Invoked command in '/home/pgd/Workspace/plane/FAST_LIO-ROS2/build/fast_lio' returned '1': CMAKE_PREFIX_PATH=/opt/ros/humble:${CMAKE_PREFIX_PATH} /usr/bin/cmake /home/pgd/Workspace/plane/FAST_LIO-ROS2 -DCMAKE_INSTALL_PREFIX=/home/pgd/Workspace/plane/FAST_LIO-ROS2/install/fast_lio

@@ -1,0 +1,194 @@
+[0.015s] Invoking command in '/home/nuc/Desktop/Autoaim-main/rmos_odom/ws_livox/build/livox_ros_driver2': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/local/bin/cmake /home/nuc/Desktop/Autoaim-main/rmos_odom/ws_livox/src/livox_ros_driver2 -DROS_EDITION=ROS2 -DHUMBLE_ROS=humble -DCMAKE_INSTALL_PREFIX=/home/nuc/Desktop/Autoaim-main/rmos_odom/ws_livox/install/livox_ros_driver2
+[0.089s] -- The C compiler identification is GNU 11.4.0
+[0.165s] -- The CXX compiler identification is GNU 11.4.0
+[0.178s] -- Detecting C compiler ABI info
+[0.267s] -- Detecting C compiler ABI info - done
+[0.292s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.293s] -- Detecting C compile features
+[0.293s] -- Detecting C compile features - done
+[0.297s] -- Detecting CXX compiler ABI info
+[0.391s] -- Detecting CXX compiler ABI info - done
+[0.408s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.409s] -- Detecting CXX compile features
+[0.410s] -- Detecting CXX compile features - done
+[0.412s] -- livox_ros_driver2 version: 1.2.4
+[0.414s] -- Found ament_cmake_auto: 1.3.10 (/opt/ros/humble/share/ament_cmake_auto/cmake)
+[0.695s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter
+[1.173s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[1.187s] -- Found rosidl_adapter: 3.1.5 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[1.265s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[1.544s] -- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[1.551s] -- Found rmw_fastrtps_cpp: 6.2.7 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+[1.831s] -- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.2")
+[1.934s] -- Found FastRTPS: /opt/ros/humble/include
+[2.106s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[2.135s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+[2.448s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+[2.455s] -- Found Threads: TRUE
+[3.111s] [33mCMake Warning (dev) at /usr/lib/x86_64-linux-gnu/cmake/pcl/PCLConfig.cmake:146 (find_package):
+[3.112s]   Policy CMP0144 is not set: find_package uses upper-case <PACKAGENAME>_ROOT
+[3.113s]   variables.  Run "cmake --help-policy CMP0144" for policy details.  Use the
+[3.114s]   cmake_policy command to set the policy and suppress this warning.
+[3.114s] 
+[3.115s]   CMake variable EIGEN_ROOT is set to:
+[3.116s] 
+[3.117s]     /usr/include/eigen3
+[3.118s] 
+[3.118s]   For compatibility, find_package is ignoring the variable, but code in a
+[3.120s]   .cmake module might still use it.
+[3.122s] Call Stack (most recent call first):
+[3.131s]   /usr/lib/x86_64-linux-gnu/cmake/pcl/PCLConfig.cmake:299 (find_eigen)
+[3.132s]   /usr/lib/x86_64-linux-gnu/cmake/pcl/PCLConfig.cmake:543 (find_external_library)
+[3.132s]   /opt/ros/humble/share/pcl_conversions/cmake/ament_cmake_export_dependencies-extras.cmake:21 (find_package)
+[3.132s]   /opt/ros/humble/share/pcl_conversions/cmake/pcl_conversionsConfig.cmake:41 (include)
+[3.132s]   /opt/ros/humble/share/ament_cmake_auto/cmake/ament_auto_find_build_dependencies.cmake:67 (find_package)
+[3.132s]   CMakeLists.txt:225 (ament_auto_find_build_dependencies)
+[3.132s] This warning is for project developers.  Use -Wno-dev to suppress it.
+[3.132s] [0m
+[3.138s] -- Checking for module 'eigen3'
+[3.210s] --   Found eigen3, version 3.4.0
+[3.352s] -- Found Eigen: /usr/include/eigen3 (Required is at least version "3.1")
+[3.353s] -- Eigen found (include: /usr/include/eigen3, version: 3.4.0)
+[3.357s] [33mCMake Warning (dev) at /usr/lib/x86_64-linux-gnu/cmake/pcl/PCLConfig.cmake:128 (find_package):
+[3.357s]   Policy CMP0167 is not set: The FindBoost module is removed.  Run "cmake
+[3.362s]   --help-policy CMP0167" for policy details.  Use the cmake_policy command to
+[3.365s]   set the policy and suppress this warning.
+[3.365s] 
+[3.366s] Call Stack (most recent call first):
+[3.367s]   /usr/lib/x86_64-linux-gnu/cmake/pcl/PCLConfig.cmake:297 (find_boost)
+[3.367s]   /usr/lib/x86_64-linux-gnu/cmake/pcl/PCLConfig.cmake:543 (find_external_library)
+[3.367s]   /opt/ros/humble/share/pcl_conversions/cmake/ament_cmake_export_dependencies-extras.cmake:21 (find_package)
+[3.367s]   /opt/ros/humble/share/pcl_conversions/cmake/pcl_conversionsConfig.cmake:41 (include)
+[3.367s]   /opt/ros/humble/share/ament_cmake_auto/cmake/ament_auto_find_build_dependencies.cmake:67 (find_package)
+[3.367s]   CMakeLists.txt:225 (ament_auto_find_build_dependencies)
+[3.367s] This warning is for project developers.  Use -Wno-dev to suppress it.
+[3.367s] [0m
+[3.411s] [33mCMake Warning (dev) at /usr/lib/x86_64-linux-gnu/cmake/pcl/Modules/FindFLANN.cmake:44 (find_package):
+[3.411s]   Policy CMP0144 is not set: find_package uses upper-case <PACKAGENAME>_ROOT
+[3.412s]   variables.  Run "cmake --help-policy CMP0144" for policy details.  Use the
+[3.413s]   cmake_policy command to set the policy and suppress this warning.
+[3.414s] 
+[3.415s]   CMake variable FLANN_ROOT is set to:
+[3.416s] 
+[3.417s]     /usr
+[3.417s] 
+[3.417s]   For compatibility, find_package is ignoring the variable, but code in a
+[3.417s]   .cmake module might still use it.
+[3.420s] Call Stack (most recent call first):
+[3.423s]   /usr/lib/x86_64-linux-gnu/cmake/pcl/PCLConfig.cmake:256 (find_package)
+[3.424s]   /usr/lib/x86_64-linux-gnu/cmake/pcl/PCLConfig.cmake:301 (find_flann)
+[3.424s]   /usr/lib/x86_64-linux-gnu/cmake/pcl/PCLConfig.cmake:543 (find_external_library)
+[3.425s]   /opt/ros/humble/share/pcl_conversions/cmake/ament_cmake_export_dependencies-extras.cmake:21 (find_package)
+[3.426s]   /opt/ros/humble/share/pcl_conversions/cmake/pcl_conversionsConfig.cmake:41 (include)
+[3.426s]   /opt/ros/humble/share/ament_cmake_auto/cmake/ament_auto_find_build_dependencies.cmake:67 (find_package)
+[3.426s]   CMakeLists.txt:225 (ament_auto_find_build_dependencies)
+[3.426s] This warning is for project developers.  Use -Wno-dev to suppress it.
+[3.426s] [0m
+[3.449s] -- Checking for module 'flann'
+[3.474s] --   Found flann, version 1.9.1
+[3.585s] -- Found FLANN: /usr/lib/x86_64-linux-gnu/libflann_cpp.so
+[3.585s] -- FLANN found (include: /usr/include, lib: /usr/lib/x86_64-linux-gnu/libflann_cpp.so)
+[7.053s] -- Checking for module 'libusb-1.0'
+[7.089s] --   Found libusb-1.0, version 1.0.25
+[7.228s] -- Found libusb: /usr/lib/x86_64-linux-gnu/libusb-1.0.so
+[7.234s] -- OpenNI found (version: 1.5.4.0, include: /usr/include/ni, lib: /usr/lib/libOpenNI.so;libusb::libusb)
+[7.446s] -- OpenNI2 found (version: 2.2.0.33, include: /usr/include/openni2, lib: /usr/lib/x86_64-linux-gnu/libOpenNI2.so;libusb::libusb)
+[8.416s] [33mCMake Warning (dev) at /usr/lib/x86_64-linux-gnu/cmake/pcl/PCLConfig.cmake:128 (find_package):
+[8.418s]   Policy CMP0167 is not set: The FindBoost module is removed.  Run "cmake
+[8.419s]   --help-policy CMP0167" for policy details.  Use the cmake_policy command to
+[8.420s]   set the policy and suppress this warning.
+[8.423s] 
+[8.425s] Call Stack (most recent call first):
+[8.432s]   /usr/lib/x86_64-linux-gnu/cmake/pcl/PCLConfig.cmake:297 (find_boost)
+[8.433s]   /usr/lib/x86_64-linux-gnu/cmake/pcl/PCLConfig.cmake:543 (find_external_library)
+[8.435s]   /opt/ros/humble/share/pcl_conversions/cmake/ament_cmake_export_dependencies-extras.cmake:21 (find_package)
+[8.435s]   /opt/ros/humble/share/pcl_conversions/cmake/pcl_conversionsConfig.cmake:41 (include)
+[8.436s]   /opt/ros/humble/share/ament_cmake_auto/cmake/ament_auto_find_build_dependencies.cmake:67 (find_package)
+[8.436s]   CMakeLists.txt:225 (ament_auto_find_build_dependencies)
+[8.436s] This warning is for project developers.  Use -Wno-dev to suppress it.
+[8.436s] [0m
+[8.471s] -- Eigen found (include: /usr/include/eigen3, version: 3.4.0)
+[8.488s] -- OpenNI found (version: 1.5.4.0, include: /usr/include/ni, lib: /usr/lib/libOpenNI.so;libusb::libusb)
+[8.522s] -- OpenNI2 found (version: 2.2.0.33, include: /usr/include/openni2, lib: /usr/lib/x86_64-linux-gnu/libOpenNI2.so;libusb::libusb)
+[9.412s] -- Found Qhull version 8.0.2
+[10.270s] -- OpenNI found (version: 1.5.4.0, include: /usr/include/ni, lib: /usr/lib/libOpenNI.so;libusb::libusb)
+[11.063s] -- Found PCL_COMMON: /usr/lib/x86_64-linux-gnu/libpcl_common.so
+[11.065s] -- Found PCL_KDTREE: /usr/lib/x86_64-linux-gnu/libpcl_kdtree.so
+[11.068s] -- Found PCL_OCTREE: /usr/lib/x86_64-linux-gnu/libpcl_octree.so
+[11.078s] -- Found PCL_SEARCH: /usr/lib/x86_64-linux-gnu/libpcl_search.so
+[11.081s] -- Found PCL_SAMPLE_CONSENSUS: /usr/lib/x86_64-linux-gnu/libpcl_sample_consensus.so
+[11.094s] -- Found PCL_FILTERS: /usr/lib/x86_64-linux-gnu/libpcl_filters.so
+[11.095s] -- Found PCL_2D: /usr/include/pcl-1.12
+[11.097s] -- Found PCL_GEOMETRY: /usr/include/pcl-1.12
+[11.099s] -- Found PCL_IO: /usr/lib/x86_64-linux-gnu/libpcl_io.so
+[11.111s] -- Found PCL_FEATURES: /usr/lib/x86_64-linux-gnu/libpcl_features.so
+[11.131s] -- Found PCL_ML: /usr/lib/x86_64-linux-gnu/libpcl_ml.so
+[11.149s] -- Found PCL_SEGMENTATION: /usr/lib/x86_64-linux-gnu/libpcl_segmentation.so
+[11.160s] -- Found PCL_VISUALIZATION: /usr/lib/x86_64-linux-gnu/libpcl_visualization.so
+[11.165s] -- Found PCL_SURFACE: /usr/lib/x86_64-linux-gnu/libpcl_surface.so
+[11.175s] -- Found PCL_REGISTRATION: /usr/lib/x86_64-linux-gnu/libpcl_registration.so
+[11.182s] -- Found PCL_KEYPOINTS: /usr/lib/x86_64-linux-gnu/libpcl_keypoints.so
+[11.185s] -- Found PCL_TRACKING: /usr/lib/x86_64-linux-gnu/libpcl_tracking.so
+[11.189s] -- Found PCL_RECOGNITION: /usr/lib/x86_64-linux-gnu/libpcl_recognition.so
+[11.193s] -- Found PCL_STEREO: /usr/lib/x86_64-linux-gnu/libpcl_stereo.so
+[11.200s] -- Found PCL_APPS: /usr/lib/x86_64-linux-gnu/libpcl_apps.so
+[11.201s] -- Found PCL_IN_HAND_SCANNER: /usr/include/pcl-1.12
+[11.202s] -- Found PCL_MODELER: /usr/include/pcl-1.12
+[11.202s] -- Found PCL_POINT_CLOUD_EDITOR: /usr/include/pcl-1.12
+[11.204s] -- Found PCL_OUTOFCORE: /usr/lib/x86_64-linux-gnu/libpcl_outofcore.so
+[11.222s] -- Found PCL_PEOPLE: /usr/lib/x86_64-linux-gnu/libpcl_people.so
+[11.345s] -- Found PkgConfig: /usr/bin/pkg-config (found version "0.29.2")
+[11.346s] -- Checking for module 'apr-1'
+[11.356s] --   No package 'apr-1' found
+[12.517s] -- Found ament_cmake_ros: 0.10.0 (/opt/ros/humble/share/ament_cmake_ros/cmake)
+[14.073s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[16.027s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[16.042s] [33mCMake Warning (dev) at /opt/ros/humble/share/rosidl_generator_py/cmake/rosidl_generator_py_generate_interfaces.cmake:20 (find_package):
+[16.047s]   Policy CMP0148 is not set: The FindPythonInterp and FindPythonLibs modules
+[16.048s]   are removed.  Run "cmake --help-policy CMP0148" for policy details.  Use
+[16.049s]   the cmake_policy command to set the policy and suppress this warning.
+[16.051s] 
+[16.052s] Call Stack (most recent call first):
+[16.053s]   /opt/ros/humble/share/ament_cmake_core/cmake/core/ament_execute_extensions.cmake:48 (include)
+[16.055s]   /opt/ros/humble/share/rosidl_cmake/cmake/rosidl_generate_interfaces.cmake:286 (ament_execute_extensions)
+[16.055s]   CMakeLists.txt:241 (rosidl_generate_interfaces)
+[16.055s] This warning is for project developers.  Use -Wno-dev to suppress it.
+[16.055s] [0m
+[16.093s] -- Found PythonInterp: /usr/bin/python3 (found suitable version "3.10.12", minimum required is "3.6")
+[16.097s] -- Found python_cmake_module: 0.10.0 (/opt/ros/humble/share/python_cmake_module/cmake)
+[16.099s] [33mCMake Warning (dev) at /opt/ros/humble/share/python_cmake_module/cmake/Modules/FindPythonExtra.cmake:52 (find_package):
+[16.099s]   Policy CMP0148 is not set: The FindPythonInterp and FindPythonLibs modules
+[16.099s]   are removed.  Run "cmake --help-policy CMP0148" for policy details.  Use
+[16.099s]   the cmake_policy command to set the policy and suppress this warning.
+[16.100s] 
+[16.100s] Call Stack (most recent call first):
+[16.100s]   /opt/ros/humble/share/rosidl_generator_py/cmake/rosidl_generator_py_generate_interfaces.cmake:23 (find_package)
+[16.100s]   /opt/ros/humble/share/ament_cmake_core/cmake/core/ament_execute_extensions.cmake:48 (include)
+[16.100s]   /opt/ros/humble/share/rosidl_cmake/cmake/rosidl_generate_interfaces.cmake:286 (ament_execute_extensions)
+[16.102s]   CMakeLists.txt:241 (rosidl_generate_interfaces)
+[16.102s] This warning is for project developers.  Use -Wno-dev to suppress it.
+[16.102s] [0m
+[16.141s] [33mCMake Warning (dev) at /opt/ros/humble/share/python_cmake_module/cmake/Modules/FindPythonExtra.cmake:140 (find_package):
+[16.141s]   Policy CMP0148 is not set: The FindPythonInterp and FindPythonLibs modules
+[16.141s]   are removed.  Run "cmake --help-policy CMP0148" for policy details.  Use
+[16.141s]   the cmake_policy command to set the policy and suppress this warning.
+[16.141s] 
+[16.142s] Call Stack (most recent call first):
+[16.142s]   /opt/ros/humble/share/rosidl_generator_py/cmake/rosidl_generator_py_generate_interfaces.cmake:23 (find_package)
+[16.142s]   /opt/ros/humble/share/ament_cmake_core/cmake/core/ament_execute_extensions.cmake:48 (include)
+[16.142s]   /opt/ros/humble/share/rosidl_cmake/cmake/rosidl_generate_interfaces.cmake:286 (ament_execute_extensions)
+[16.142s]   CMakeLists.txt:241 (rosidl_generate_interfaces)
+[16.142s] This warning is for project developers.  Use -Wno-dev to suppress it.
+[16.142s] [0m
+[16.166s] -- Found PythonLibs: /usr/lib/x86_64-linux-gnu/libpython3.10.so (found suitable version "3.10.12", minimum required is "3.5")
+[16.166s] -- Using PYTHON_EXECUTABLE: /usr/bin/python3
+[16.166s] -- Using PYTHON_INCLUDE_DIRS: /usr/include/python3.10
+[16.166s] -- Using PYTHON_LIBRARIES: /usr/lib/x86_64-linux-gnu/libpython3.10.so
+[16.202s] -- Found PythonExtra: .so
+[16.303s] -- Configuring incomplete, errors occurred!
+[16.306s] [31mCMake Error at CMakeLists.txt:249 (find_library):
+[16.306s]   Could not find LIVOX_LIDAR_SDK_LIBRARY using the following names:
+[16.307s]   liblivox_lidar_sdk_shared.so, /usr/local/lib
+[16.307s] 
+[16.307s] [0m
+[16.394s] Invoked command in '/home/nuc/Desktop/Autoaim-main/rmos_odom/ws_livox/build/livox_ros_driver2' returned '1': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/local/bin/cmake /home/nuc/Desktop/Autoaim-main/rmos_odom/ws_livox/src/livox_ros_driver2 -DROS_EDITION=ROS2 -DHUMBLE_ROS=humble -DCMAKE_INSTALL_PREFIX=/home/nuc/Desktop/Autoaim-main/rmos_odom/ws_livox/install/livox_ros_driver2

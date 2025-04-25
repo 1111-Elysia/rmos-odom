@@ -1,0 +1,289 @@
+[0.012s] Invoking command in '/home/pgd/Workspace/plane/FAST_LIO-ROS2/build/fast_lio': CMAKE_PREFIX_PATH=/opt/ros/humble:${CMAKE_PREFIX_PATH} /usr/bin/cmake /home/pgd/Workspace/plane/FAST_LIO-ROS2 -DCMAKE_INSTALL_PREFIX=/home/pgd/Workspace/plane/FAST_LIO-ROS2/install/fast_lio
+[0.024s] [0mCurrent CPU archtecture: x86_64[0m
+[0.028s] [0mProcesser number:  16[0m
+[0.028s] [0mcore for MP: 3[0m
+[0.031s] -- Found ament_cmake: 1.3.11 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.125s] -- Found rclcpp: 16.0.11 (/opt/ros/humble/share/rclcpp/cmake)
+[0.147s] -- Found rosidl_generator_c: 3.1.6 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[0.148s] -- Found rosidl_adapter: 3.1.6 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[0.152s] -- Found rosidl_generator_cpp: 3.1.6 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[0.159s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.167s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.189s] -- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[0.190s] -- Found rmw_fastrtps_cpp: 6.2.7 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+[0.279s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[0.313s] -- Found rclcpp_components: 16.0.11 (/opt/ros/humble/share/rclcpp_components/cmake)
+[0.327s] -- Found geometry_msgs: 4.2.4 (/opt/ros/humble/share/geometry_msgs/cmake)
+[0.336s] -- Found nav_msgs: 4.2.4 (/opt/ros/humble/share/nav_msgs/cmake)
+[0.348s] -- Found sensor_msgs: 4.2.4 (/opt/ros/humble/share/sensor_msgs/cmake)
+[0.358s] -- Found std_srvs: 4.2.4 (/opt/ros/humble/share/std_srvs/cmake)
+[0.364s] -- Found visualization_msgs: 4.2.4 (/opt/ros/humble/share/visualization_msgs/cmake)
+[0.377s] -- Found pcl_ros: 2.4.5 (/opt/ros/humble/share/pcl_ros/cmake)
+[0.408s] -- Eigen found (include: /usr/include/eigen3, version: 3.4.0)
+[0.438s] -- FLANN found (include: /usr/include, lib: /usr/lib/x86_64-linux-gnu/libflann_cpp.so)
+[0.677s] -- OpenNI found (version: 1.5.4.0, include: /usr/include/ni, lib: /usr/lib/libOpenNI.so;libusb::libusb)
+[0.682s] -- OpenNI2 found (version: 2.2.0.33, include: /usr/include/openni2, lib: /usr/lib/x86_64-linux-gnu/libOpenNI2.so;libusb::libusb)
+[0.802s] -- Eigen found (include: /usr/include/eigen3, version: 3.4.0)
+[0.809s] -- OpenNI found (version: 1.5.4.0, include: /usr/include/ni, lib: /usr/lib/libOpenNI.so;libusb::libusb)
+[0.817s] -- OpenNI2 found (version: 2.2.0.33, include: /usr/include/openni2, lib: /usr/lib/x86_64-linux-gnu/libOpenNI2.so;libusb::libusb)
+[0.924s] -- Found Qhull version 8.0.2
+[1.038s] -- OpenNI found (version: 1.5.4.0, include: /usr/include/ni, lib: /usr/lib/libOpenNI.so;libusb::libusb)
+[1.159s] -- Found eigen3_cmake_module: 0.1.1 (/opt/ros/humble/share/eigen3_cmake_module/cmake)
+[1.160s] -- Ensuring Eigen3 include directory is part of orocos-kdl CMake target
+[1.210s] -- Found livox_ros_driver2: 1.0.0 (/home/pgd/Workspace/plane/ws_livox/install/livox_ros_driver2/share/livox_ros_driver2/cmake)
+[1.225s] -- Found rosidl_default_generators: 1.2.0 (/opt/ros/humble/share/rosidl_default_generators/cmake)
+[1.233s] [33mCMake Warning (dev) at CMakeLists.txt:82 (find_package):
+[1.233s]   Policy CMP0074 is not set: find_package uses <PackageName>_ROOT variables.
+[1.233s]   Run "cmake --help-policy CMP0074" for policy details.  Use the cmake_policy
+[1.233s]   command to set the policy and suppress this warning.
+[1.233s] 
+[1.233s]   CMake variable PCL_ROOT is set to:
+[1.233s] 
+[1.234s]     /usr
+[1.234s] 
+[1.234s]   For compatibility, CMake is ignoring the variable.
+[1.234s] This warning is for project developers.  Use -Wno-dev to suppress it.
+[1.234s] [0m
+[1.239s] [0mEigen:/usr/include/eigen3[0m
+[1.239s] -- PCL: /usr/include/pcl-1.12
+[1.459s] -- Found ament_cmake_ros: 0.10.0 (/opt/ros/humble/share/ament_cmake_ros/cmake)
+[1.695s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[1.791s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[1.810s] -- Found PythonInterp: /usr/bin/python3 (found suitable version "3.10.12", minimum required is "3.6") 
+[1.812s] -- Found python_cmake_module: 0.10.0 (/opt/ros/humble/share/python_cmake_module/cmake)
+[1.832s] -- Found PythonLibs: /usr/lib/x86_64-linux-gnu/libpython3.10.so (found suitable version "3.10.12", minimum required is "3.5") 
+[1.832s] -- Using PYTHON_EXECUTABLE: /usr/bin/python3
+[1.833s] -- Using PYTHON_INCLUDE_DIRS: /usr/include/python3.10
+[1.833s] -- Using PYTHON_LIBRARIES: /usr/lib/x86_64-linux-gnu/libpython3.10.so
+[1.851s] -- Found PythonExtra: .so  
+[1.887s] -- Configuring done
+[1.963s] -- Generating done
+[1.979s] -- Build files have been written to: /home/pgd/Workspace/plane/FAST_LIO-ROS2/build/fast_lio
+[1.997s] Invoked command in '/home/pgd/Workspace/plane/FAST_LIO-ROS2/build/fast_lio' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble:${CMAKE_PREFIX_PATH} /usr/bin/cmake /home/pgd/Workspace/plane/FAST_LIO-ROS2 -DCMAKE_INSTALL_PREFIX=/home/pgd/Workspace/plane/FAST_LIO-ROS2/install/fast_lio
+[1.998s] Invoking command in '/home/pgd/Workspace/plane/FAST_LIO-ROS2/build/fast_lio': CMAKE_PREFIX_PATH=/opt/ros/humble:${CMAKE_PREFIX_PATH} /usr/bin/cmake --build /home/pgd/Workspace/plane/FAST_LIO-ROS2/build/fast_lio -- -j16 -l16
+[2.042s] [  2%] [34m[1mGenerating C code for ROS interfaces[0m
+[2.051s] [  5%] [34m[1mGenerating C++ code for ROS interfaces[0m
+[2.060s] [  5%] Built target ament_cmake_python_copy_fast_lio
+[2.251s] running egg_info
+[2.252s] creating fast_lio.egg-info
+[2.252s] writing fast_lio.egg-info/PKG-INFO
+[2.252s] writing dependency_links to fast_lio.egg-info/dependency_links.txt
+[2.252s] writing top-level names to fast_lio.egg-info/top_level.txt
+[2.252s] writing manifest file 'fast_lio.egg-info/SOURCES.txt'
+[2.254s] reading manifest file 'fast_lio.egg-info/SOURCES.txt'
+[2.254s] writing manifest file 'fast_lio.egg-info/SOURCES.txt'
+[2.293s] [  5%] Built target ament_cmake_python_build_fast_lio_egg
+[2.295s] [  8%] [32mBuilding C object CMakeFiles/fast_lio__rosidl_generator_c.dir/rosidl_generator_c/fast_lio/msg/detail/pose6_d__functions.c.o[0m
+[2.295s] [  8%] Built target fast_lio__cpp
+[2.304s] [ 14%] [34m[1mGenerating C++ type support for eProsima Fast-RTPS[0m
+[2.305s] [ 14%] [34m[1mGenerating C++ type support dispatch for ROS interfaces[0m
+[2.305s] [ 17%] [34m[1mGenerating C++ introspection for ROS interfaces[0m
+[2.387s] [ 20%] [32m[1mLinking C shared library libfast_lio__rosidl_generator_c.so[0m
+[2.424s] [ 20%] Built target fast_lio__rosidl_generator_c
+[2.436s] [ 22%] [34m[1mGenerating C type support for eProsima Fast-RTPS[0m
+[2.438s] [ 25%] [34m[1mGenerating C introspection for ROS interfaces[0m
+[2.438s] [ 28%] [34m[1mGenerating C type support dispatch for ROS interfaces[0m
+[2.544s] [ 31%] [32mBuilding CXX object CMakeFiles/fast_lio__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/fast_lio/msg/pose6_d__type_support.cpp.o[0m
+[2.563s] [ 34%] [32mBuilding CXX object CMakeFiles/fast_lio__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/fast_lio/msg/detail/dds_fastrtps/pose6_d__type_support.cpp.o[0m
+[2.563s] [ 37%] [32mBuilding CXX object CMakeFiles/fast_lio__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/fast_lio/msg/detail/pose6_d__type_support.cpp.o[0m
+[2.679s] [ 40%] [32mBuilding CXX object CMakeFiles/fast_lio__rosidl_typesupport_c.dir/rosidl_typesupport_c/fast_lio/msg/pose6_d__type_support.cpp.o[0m
+[2.707s] [ 45%] [32mBuilding C object CMakeFiles/fast_lio__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/fast_lio/msg/detail/pose6_d__type_support.c.o[0m
+[2.707s] [ 45%] [32mBuilding CXX object CMakeFiles/fast_lio__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/fast_lio/msg/detail/pose6_d__type_support_c.cpp.o[0m
+[2.723s] [ 48%] [32m[1mLinking CXX shared library libfast_lio__rosidl_typesupport_c.so[0m
+[2.763s] [ 51%] [32m[1mLinking C shared library libfast_lio__rosidl_typesupport_introspection_c.so[0m
+[2.763s] [ 51%] Built target fast_lio__rosidl_typesupport_c
+[2.788s] [ 54%] [32m[1mLinking CXX shared library libfast_lio__rosidl_typesupport_cpp.so[0m
+[2.795s] [ 54%] Built target fast_lio__rosidl_typesupport_introspection_c
+[2.831s] [ 54%] Built target fast_lio__rosidl_typesupport_cpp
+[2.854s] [ 60%] [32mBuilding CXX object CMakeFiles/fastlio_mapping.dir/src/preprocess.cpp.o[0m
+[2.854s] [ 60%] [32mBuilding CXX object CMakeFiles/fastlio_mapping.dir/src/laserMapping.cpp.o[0m
+[2.854s] [ 62%] [32mBuilding CXX object CMakeFiles/fastlio_mapping.dir/include/ikd-Tree/ikd_Tree.cpp.o[0m
+[2.913s] [ 65%] [32m[1mLinking CXX shared library libfast_lio__rosidl_typesupport_fastrtps_cpp.so[0m
+[2.919s] [ 68%] [32m[1mLinking CXX shared library libfast_lio__rosidl_typesupport_introspection_cpp.so[0m
+[2.963s] [ 68%] Built target fast_lio__rosidl_typesupport_introspection_cpp
+[2.995s] [ 68%] Built target fast_lio__rosidl_typesupport_fastrtps_cpp
+[3.005s] [ 71%] [32m[1mLinking CXX shared library libfast_lio__rosidl_typesupport_fastrtps_c.so[0m
+[3.079s] [ 71%] Built target fast_lio__rosidl_typesupport_fastrtps_c
+[3.102s] [ 71%] Built target fast_lio
+[3.125s] [ 74%] [34m[1mGenerating Python code for ROS interfaces[0m
+[3.458s] [ 74%] Built target fast_lio__py
+[3.479s] [ 77%] [32mBuilding C object CMakeFiles/fast_lio__rosidl_generator_py.dir/rosidl_generator_py/fast_lio/msg/_pose6_d_s.c.o[0m
+[3.593s] [ 80%] [32m[1mLinking C shared library rosidl_generator_py/fast_lio/libfast_lio__rosidl_generator_py.so[0m
+[3.635s] [ 80%] Built target fast_lio__rosidl_generator_py
+[3.655s] [ 88%] [32mBuilding C object CMakeFiles/fast_lio__rosidl_typesupport_fastrtps_c__pyext.dir/rosidl_generator_py/fast_lio/_fast_lio_s.ep.rosidl_typesupport_fastrtps_c.c.o[0m
+[3.656s] [ 88%] [32mBuilding C object CMakeFiles/fast_lio__rosidl_typesupport_c__pyext.dir/rosidl_generator_py/fast_lio/_fast_lio_s.ep.rosidl_typesupport_c.c.o[0m
+[3.656s] [ 88%] [32mBuilding C object CMakeFiles/fast_lio__rosidl_typesupport_introspection_c__pyext.dir/rosidl_generator_py/fast_lio/_fast_lio_s.ep.rosidl_typesupport_introspection_c.c.o[0m
+[3.751s] [ 94%] [32m[1mLinking C shared library rosidl_generator_py/fast_lio/fast_lio_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so[0m
+[3.751s] [ 94%] [32m[1mLinking C shared library rosidl_generator_py/fast_lio/fast_lio_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so[0m
+[3.760s] [ 97%] [32m[1mLinking C shared library rosidl_generator_py/fast_lio/fast_lio_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so[0m
+[3.788s] [ 97%] Built target fast_lio__rosidl_typesupport_c__pyext
+[3.789s] [ 97%] Built target fast_lio__rosidl_typesupport_introspection_c__pyext
+[3.799s] [ 97%] Built target fast_lio__rosidl_typesupport_fastrtps_c__pyext
+[8.256s] In file included from [01m[K/usr/include/boost/smart_ptr/detail/sp_thread_sleep.hpp:22[m[K,
+[8.256s]                  from [01m[K/usr/include/boost/smart_ptr/detail/yield_k.hpp:23[m[K,
+[8.256s]                  from [01m[K/usr/include/boost/smart_ptr/detail/spinlock_gcc_atomic.hpp:14[m[K,
+[8.256s]                  from [01m[K/usr/include/boost/smart_ptr/detail/spinlock.hpp:42[m[K,
+[8.256s]                  from [01m[K/usr/include/boost/smart_ptr/detail/spinlock_pool.hpp:25[m[K,
+[8.256s]                  from [01m[K/usr/include/boost/smart_ptr/shared_ptr.hpp:29[m[K,
+[8.256s]                  from [01m[K/usr/include/boost/shared_ptr.hpp:17[m[K,
+[8.257s]                  from [01m[K/usr/include/boost/date_time/microsec_time_clock.hpp:18[m[K,
+[8.257s]                  from [01m[K/usr/include/boost/interprocess/detail/posix_time_types_wrk.hpp:31[m[K,
+[8.257s]                  from [01m[K/usr/include/boost/interprocess/detail/os_thread_functions.hpp:36[m[K,
+[8.257s]                  from [01m[K/usr/include/boost/interprocess/sync/file_lock.hpp:26[m[K,
+[8.257s]                  from [01m[K/usr/include/pcl-1.12/pcl/io/pcd_io.h:46[m[K,
+[8.257s]                  from [01m[K/opt/ros/humble/include/pcl_conversions/pcl_conversions/pcl_conversions.h:73[m[K,
+[8.257s]                  from [01m[K/home/pgd/Workspace/plane/FAST_LIO-ROS2/src/IMU_Processing.hpp:18[m[K,
+[8.257s]                  from [01m[K/home/pgd/Workspace/plane/FAST_LIO-ROS2/src/laserMapping.cpp:47[m[K:
+[8.257s] [01m[K/usr/include/boost/bind.hpp:36:1:[m[K [01;36m[Knote: [m[K‘[01m[K#pragma message: The practice of declaring the Bind placeholders (_1, _2, ...) in the global namespace is deprecated. Please use <boost/bind/bind.hpp> + using namespace boost::placeholders, or define BOOST_BIND_GLOBAL_PLACEHOLDERS to retain the current behavior.[m[K’
+[8.257s]    36 | [01;36m[KBOOST_PRAGMA_MESSAGE[m[K(
+[8.257s]       | [01;36m[K^~~~~~~~~~~~~~~~~~~~[m[K
+[59.286s] [100%] [32m[1mLinking CXX executable fastlio_mapping[0m
+[60.330s] [100%] Built target fastlio_mapping
+[60.347s] Invoked command in '/home/pgd/Workspace/plane/FAST_LIO-ROS2/build/fast_lio' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble:${CMAKE_PREFIX_PATH} /usr/bin/cmake --build /home/pgd/Workspace/plane/FAST_LIO-ROS2/build/fast_lio -- -j16 -l16
+[60.358s] Invoking command in '/home/pgd/Workspace/plane/FAST_LIO-ROS2/build/fast_lio': CMAKE_PREFIX_PATH=/opt/ros/humble:${CMAKE_PREFIX_PATH} /usr/bin/cmake --install /home/pgd/Workspace/plane/FAST_LIO-ROS2/build/fast_lio
+[60.364s] -- Install configuration: "Release"
+[60.364s] -- Installing: /home/pgd/Workspace/plane/FAST_LIO-ROS2/install/fast_lio/share/ament_index/resource_index/rosidl_interfaces/fast_lio
+[60.365s] -- Installing: /home/pgd/Workspace/plane/FAST_LIO-ROS2/install/fast_lio/include/fast_lio/fast_lio
+[60.365s] -- Installing: /home/pgd/Workspace/plane/FAST_LIO-ROS2/install/fast_lio/include/fast_lio/fast_lio/msg
+[60.365s] -- Installing: /home/pgd/Workspace/plane/FAST_LIO-ROS2/install/fast_lio/include/fast_lio/fast_lio/msg/detail
+[60.365s] -- Installing: /home/pgd/Workspace/plane/FAST_LIO-ROS2/install/fast_lio/include/fast_lio/fast_lio/msg/detail/pose6_d__functions.h
+[60.365s] -- Installing: /home/pgd/Workspace/plane/FAST_LIO-ROS2/install/fast_lio/include/fast_lio/fast_lio/msg/detail/pose6_d__struct.h
+[60.365s] -- Installing: /home/pgd/Workspace/plane/FAST_LIO-ROS2/install/fast_lio/include/fast_lio/fast_lio/msg/detail/pose6_d__functions.c
+[60.365s] -- Installing: /home/pgd/Workspace/plane/FAST_LIO-ROS2/install/fast_lio/include/fast_lio/fast_lio/msg/detail/pose6_d__type_support.h
+[60.366s] -- Installing: /home/pgd/Workspace/plane/FAST_LIO-ROS2/install/fast_lio/include/fast_lio/fast_lio/msg/rosidl_generator_c__visibility_control.h
+[60.366s] -- Installing: /home/pgd/Workspace/plane/FAST_LIO-ROS2/install/fast_lio/include/fast_lio/fast_lio/msg/pose6_d.h
+[60.366s] -- Installing: /home/pgd/Workspace/plane/FAST_LIO-ROS2/install/fast_lio/share/fast_lio/environment/library_path.sh
+[60.366s] -- Installing: /home/pgd/Workspace/plane/FAST_LIO-ROS2/install/fast_lio/share/fast_lio/environment/library_path.dsv
+[60.366s] -- Installing: /home/pgd/Workspace/plane/FAST_LIO-ROS2/install/fast_lio/lib/libfast_lio__rosidl_generator_c.so
+[60.366s] -- Set runtime path of "/home/pgd/Workspace/plane/FAST_LIO-ROS2/install/fast_lio/lib/libfast_lio__rosidl_generator_c.so" to ""
+[60.366s] -- Up-to-date: /home/pgd/Workspace/plane/FAST_LIO-ROS2/install/fast_lio/include/fast_lio/fast_lio
+[60.366s] -- Up-to-date: /home/pgd/Workspace/plane/FAST_LIO-ROS2/install/fast_lio/include/fast_lio/fast_lio/msg
+[60.366s] -- Up-to-date: /home/pgd/Workspace/plane/FAST_LIO-ROS2/install/fast_lio/include/fast_lio/fast_lio/msg/detail
+[60.366s] -- Installing: /home/pgd/Workspace/plane/FAST_LIO-ROS2/install/fast_lio/include/fast_lio/fast_lio/msg/detail/pose6_d__rosidl_typesupport_fastrtps_c.h
+[60.366s] -- Installing: /home/pgd/Workspace/plane/FAST_LIO-ROS2/install/fast_lio/include/fast_lio/fast_lio/msg/rosidl_typesupport_fastrtps_c__visibility_control.h
+[60.366s] -- Installing: /home/pgd/Workspace/plane/FAST_LIO-ROS2/install/fast_lio/lib/libfast_lio__rosidl_typesupport_fastrtps_c.so
+[60.366s] -- Set runtime path of "/home/pgd/Workspace/plane/FAST_LIO-ROS2/install/fast_lio/lib/libfast_lio__rosidl_typesupport_fastrtps_c.so" to ""
+[60.367s] -- Up-to-date: /home/pgd/Workspace/plane/FAST_LIO-ROS2/install/fast_lio/include/fast_lio/fast_lio
+[60.367s] -- Up-to-date: /home/pgd/Workspace/plane/FAST_LIO-ROS2/install/fast_lio/include/fast_lio/fast_lio/msg
+[60.367s] -- Installing: /home/pgd/Workspace/plane/FAST_LIO-ROS2/install/fast_lio/include/fast_lio/fast_lio/msg/pose6_d.hpp
+[60.367s] -- Up-to-date: /home/pgd/Workspace/plane/FAST_LIO-ROS2/install/fast_lio/include/fast_lio/fast_lio/msg/detail
+[60.367s] -- Installing: /home/pgd/Workspace/plane/FAST_LIO-ROS2/install/fast_lio/include/fast_lio/fast_lio/msg/detail/pose6_d__type_support.hpp
+[60.367s] -- Installing: /home/pgd/Workspace/plane/FAST_LIO-ROS2/install/fast_lio/include/fast_lio/fast_lio/msg/detail/pose6_d__traits.hpp
+[60.367s] -- Installing: /home/pgd/Workspace/plane/FAST_LIO-ROS2/install/fast_lio/include/fast_lio/fast_lio/msg/detail/pose6_d__builder.hpp
+[60.367s] -- Installing: /home/pgd/Workspace/plane/FAST_LIO-ROS2/install/fast_lio/include/fast_lio/fast_lio/msg/detail/pose6_d__struct.hpp
+[60.367s] -- Installing: /home/pgd/Workspace/plane/FAST_LIO-ROS2/install/fast_lio/include/fast_lio/fast_lio/msg/rosidl_generator_cpp__visibility_control.hpp
+[60.367s] -- Up-to-date: /home/pgd/Workspace/plane/FAST_LIO-ROS2/install/fast_lio/include/fast_lio/fast_lio
+[60.367s] -- Up-to-date: /home/pgd/Workspace/plane/FAST_LIO-ROS2/install/fast_lio/include/fast_lio/fast_lio/msg
+[60.367s] -- Up-to-date: /home/pgd/Workspace/plane/FAST_LIO-ROS2/install/fast_lio/include/fast_lio/fast_lio/msg/detail
+[60.367s] -- Installing: /home/pgd/Workspace/plane/FAST_LIO-ROS2/install/fast_lio/include/fast_lio/fast_lio/msg/detail/dds_fastrtps
+[60.367s] -- Installing: /home/pgd/Workspace/plane/FAST_LIO-ROS2/install/fast_lio/include/fast_lio/fast_lio/msg/detail/pose6_d__rosidl_typesupport_fastrtps_cpp.hpp
+[60.368s] -- Installing: /home/pgd/Workspace/plane/FAST_LIO-ROS2/install/fast_lio/include/fast_lio/fast_lio/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h
+[60.368s] -- Installing: /home/pgd/Workspace/plane/FAST_LIO-ROS2/install/fast_lio/lib/libfast_lio__rosidl_typesupport_fastrtps_cpp.so
+[60.368s] -- Set runtime path of "/home/pgd/Workspace/plane/FAST_LIO-ROS2/install/fast_lio/lib/libfast_lio__rosidl_typesupport_fastrtps_cpp.so" to ""
+[60.368s] -- Up-to-date: /home/pgd/Workspace/plane/FAST_LIO-ROS2/install/fast_lio/include/fast_lio/fast_lio
+[60.368s] -- Up-to-date: /home/pgd/Workspace/plane/FAST_LIO-ROS2/install/fast_lio/include/fast_lio/fast_lio/msg
+[60.368s] -- Up-to-date: /home/pgd/Workspace/plane/FAST_LIO-ROS2/install/fast_lio/include/fast_lio/fast_lio/msg/detail
+[60.368s] -- Installing: /home/pgd/Workspace/plane/FAST_LIO-ROS2/install/fast_lio/include/fast_lio/fast_lio/msg/detail/pose6_d__rosidl_typesupport_introspection_c.h
+[60.368s] -- Installing: /home/pgd/Workspace/plane/FAST_LIO-ROS2/install/fast_lio/include/fast_lio/fast_lio/msg/detail/pose6_d__type_support.c
+[60.368s] -- Installing: /home/pgd/Workspace/plane/FAST_LIO-ROS2/install/fast_lio/include/fast_lio/fast_lio/msg/rosidl_typesupport_introspection_c__visibility_control.h
+[60.368s] -- Installing: /home/pgd/Workspace/plane/FAST_LIO-ROS2/install/fast_lio/lib/libfast_lio__rosidl_typesupport_introspection_c.so
+[60.369s] -- Set runtime path of "/home/pgd/Workspace/plane/FAST_LIO-ROS2/install/fast_lio/lib/libfast_lio__rosidl_typesupport_introspection_c.so" to ""
+[60.369s] -- Installing: /home/pgd/Workspace/plane/FAST_LIO-ROS2/install/fast_lio/lib/libfast_lio__rosidl_typesupport_c.so
+[60.369s] -- Set runtime path of "/home/pgd/Workspace/plane/FAST_LIO-ROS2/install/fast_lio/lib/libfast_lio__rosidl_typesupport_c.so" to ""
+[60.369s] -- Up-to-date: /home/pgd/Workspace/plane/FAST_LIO-ROS2/install/fast_lio/include/fast_lio/fast_lio
+[60.369s] -- Up-to-date: /home/pgd/Workspace/plane/FAST_LIO-ROS2/install/fast_lio/include/fast_lio/fast_lio/msg
+[60.369s] -- Up-to-date: /home/pgd/Workspace/plane/FAST_LIO-ROS2/install/fast_lio/include/fast_lio/fast_lio/msg/detail
+[60.369s] -- Installing: /home/pgd/Workspace/plane/FAST_LIO-ROS2/install/fast_lio/include/fast_lio/fast_lio/msg/detail/pose6_d__type_support.cpp
+[60.369s] -- Installing: /home/pgd/Workspace/plane/FAST_LIO-ROS2/install/fast_lio/include/fast_lio/fast_lio/msg/detail/pose6_d__rosidl_typesupport_introspection_cpp.hpp
+[60.369s] -- Installing: /home/pgd/Workspace/plane/FAST_LIO-ROS2/install/fast_lio/lib/libfast_lio__rosidl_typesupport_introspection_cpp.so
+[60.370s] -- Set runtime path of "/home/pgd/Workspace/plane/FAST_LIO-ROS2/install/fast_lio/lib/libfast_lio__rosidl_typesupport_introspection_cpp.so" to ""
+[60.370s] -- Installing: /home/pgd/Workspace/plane/FAST_LIO-ROS2/install/fast_lio/lib/libfast_lio__rosidl_typesupport_cpp.so
+[60.370s] -- Set runtime path of "/home/pgd/Workspace/plane/FAST_LIO-ROS2/install/fast_lio/lib/libfast_lio__rosidl_typesupport_cpp.so" to ""
+[60.370s] -- Installing: /home/pgd/Workspace/plane/FAST_LIO-ROS2/install/fast_lio/share/fast_lio/environment/pythonpath.sh
+[60.370s] -- Installing: /home/pgd/Workspace/plane/FAST_LIO-ROS2/install/fast_lio/share/fast_lio/environment/pythonpath.dsv
+[60.370s] -- Installing: /home/pgd/Workspace/plane/FAST_LIO-ROS2/install/fast_lio/local/lib/python3.10/dist-packages/fast_lio-0.0.0-py3.10.egg-info
+[60.370s] -- Installing: /home/pgd/Workspace/plane/FAST_LIO-ROS2/install/fast_lio/local/lib/python3.10/dist-packages/fast_lio-0.0.0-py3.10.egg-info/SOURCES.txt
+[60.371s] -- Installing: /home/pgd/Workspace/plane/FAST_LIO-ROS2/install/fast_lio/local/lib/python3.10/dist-packages/fast_lio-0.0.0-py3.10.egg-info/top_level.txt
+[60.371s] -- Installing: /home/pgd/Workspace/plane/FAST_LIO-ROS2/install/fast_lio/local/lib/python3.10/dist-packages/fast_lio-0.0.0-py3.10.egg-info/dependency_links.txt
+[60.371s] -- Installing: /home/pgd/Workspace/plane/FAST_LIO-ROS2/install/fast_lio/local/lib/python3.10/dist-packages/fast_lio-0.0.0-py3.10.egg-info/PKG-INFO
+[60.371s] -- Installing: /home/pgd/Workspace/plane/FAST_LIO-ROS2/install/fast_lio/local/lib/python3.10/dist-packages/fast_lio
+[60.371s] -- Installing: /home/pgd/Workspace/plane/FAST_LIO-ROS2/install/fast_lio/local/lib/python3.10/dist-packages/fast_lio/_fast_lio_s.ep.rosidl_typesupport_fastrtps_c.c
+[60.371s] -- Installing: /home/pgd/Workspace/plane/FAST_LIO-ROS2/install/fast_lio/local/lib/python3.10/dist-packages/fast_lio/_fast_lio_s.ep.rosidl_typesupport_introspection_c.c
+[60.371s] -- Installing: /home/pgd/Workspace/plane/FAST_LIO-ROS2/install/fast_lio/local/lib/python3.10/dist-packages/fast_lio/_fast_lio_s.ep.rosidl_typesupport_c.c
+[60.371s] -- Installing: /home/pgd/Workspace/plane/FAST_LIO-ROS2/install/fast_lio/local/lib/python3.10/dist-packages/fast_lio/__init__.py
+[60.371s] -- Installing: /home/pgd/Workspace/plane/FAST_LIO-ROS2/install/fast_lio/local/lib/python3.10/dist-packages/fast_lio/libfast_lio__rosidl_generator_py.so
+[60.371s] -- Installing: /home/pgd/Workspace/plane/FAST_LIO-ROS2/install/fast_lio/local/lib/python3.10/dist-packages/fast_lio/fast_lio_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so
+[60.372s] -- Installing: /home/pgd/Workspace/plane/FAST_LIO-ROS2/install/fast_lio/local/lib/python3.10/dist-packages/fast_lio/fast_lio_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so
+[60.372s] -- Installing: /home/pgd/Workspace/plane/FAST_LIO-ROS2/install/fast_lio/local/lib/python3.10/dist-packages/fast_lio/msg
+[60.372s] -- Installing: /home/pgd/Workspace/plane/FAST_LIO-ROS2/install/fast_lio/local/lib/python3.10/dist-packages/fast_lio/msg/_pose6_d_s.c
+[60.372s] -- Installing: /home/pgd/Workspace/plane/FAST_LIO-ROS2/install/fast_lio/local/lib/python3.10/dist-packages/fast_lio/msg/_pose6_d.py
+[60.372s] -- Installing: /home/pgd/Workspace/plane/FAST_LIO-ROS2/install/fast_lio/local/lib/python3.10/dist-packages/fast_lio/msg/__init__.py
+[60.372s] -- Installing: /home/pgd/Workspace/plane/FAST_LIO-ROS2/install/fast_lio/local/lib/python3.10/dist-packages/fast_lio/fast_lio_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so
+[60.399s] Listing '/home/pgd/Workspace/plane/FAST_LIO-ROS2/install/fast_lio/local/lib/python3.10/dist-packages/fast_lio'...
+[60.399s] Compiling '/home/pgd/Workspace/plane/FAST_LIO-ROS2/install/fast_lio/local/lib/python3.10/dist-packages/fast_lio/__init__.py'...
+[60.399s] Listing '/home/pgd/Workspace/plane/FAST_LIO-ROS2/install/fast_lio/local/lib/python3.10/dist-packages/fast_lio/msg'...
+[60.399s] Compiling '/home/pgd/Workspace/plane/FAST_LIO-ROS2/install/fast_lio/local/lib/python3.10/dist-packages/fast_lio/msg/__init__.py'...
+[60.399s] Compiling '/home/pgd/Workspace/plane/FAST_LIO-ROS2/install/fast_lio/local/lib/python3.10/dist-packages/fast_lio/msg/_pose6_d.py'...
+[60.402s] -- Installing: /home/pgd/Workspace/plane/FAST_LIO-ROS2/install/fast_lio/local/lib/python3.10/dist-packages/fast_lio/fast_lio_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so
+[60.403s] -- Set runtime path of "/home/pgd/Workspace/plane/FAST_LIO-ROS2/install/fast_lio/local/lib/python3.10/dist-packages/fast_lio/fast_lio_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so" to ""
+[60.403s] -- Installing: /home/pgd/Workspace/plane/FAST_LIO-ROS2/install/fast_lio/local/lib/python3.10/dist-packages/fast_lio/fast_lio_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so
+[60.404s] -- Set runtime path of "/home/pgd/Workspace/plane/FAST_LIO-ROS2/install/fast_lio/local/lib/python3.10/dist-packages/fast_lio/fast_lio_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so" to ""
+[60.404s] -- Installing: /home/pgd/Workspace/plane/FAST_LIO-ROS2/install/fast_lio/local/lib/python3.10/dist-packages/fast_lio/fast_lio_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so
+[60.404s] -- Set runtime path of "/home/pgd/Workspace/plane/FAST_LIO-ROS2/install/fast_lio/local/lib/python3.10/dist-packages/fast_lio/fast_lio_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so" to ""
+[60.404s] -- Installing: /home/pgd/Workspace/plane/FAST_LIO-ROS2/install/fast_lio/lib/libfast_lio__rosidl_generator_py.so
+[60.404s] -- Set runtime path of "/home/pgd/Workspace/plane/FAST_LIO-ROS2/install/fast_lio/lib/libfast_lio__rosidl_generator_py.so" to ""
+[60.404s] -- Installing: /home/pgd/Workspace/plane/FAST_LIO-ROS2/install/fast_lio/share/fast_lio/msg/Pose6D.idl
+[60.405s] -- Installing: /home/pgd/Workspace/plane/FAST_LIO-ROS2/install/fast_lio/share/fast_lio/msg/Pose6D.msg
+[60.405s] -- Installing: /home/pgd/Workspace/plane/FAST_LIO-ROS2/install/fast_lio/lib/fast_lio/fastlio_mapping
+[60.407s] -- Set runtime path of "/home/pgd/Workspace/plane/FAST_LIO-ROS2/install/fast_lio/lib/fast_lio/fastlio_mapping" to ""
+[60.407s] -- Installing: /home/pgd/Workspace/plane/FAST_LIO-ROS2/install/fast_lio/share/fast_lio/config
+[60.408s] -- Installing: /home/pgd/Workspace/plane/FAST_LIO-ROS2/install/fast_lio/share/fast_lio/config/velodyne.yaml
+[60.408s] -- Installing: /home/pgd/Workspace/plane/FAST_LIO-ROS2/install/fast_lio/share/fast_lio/config/mid360.yaml
+[60.408s] -- Installing: /home/pgd/Workspace/plane/FAST_LIO-ROS2/install/fast_lio/share/fast_lio/config/ouster64.yaml
+[60.408s] -- Installing: /home/pgd/Workspace/plane/FAST_LIO-ROS2/install/fast_lio/share/fast_lio/config/avia.yaml
+[60.408s] -- Installing: /home/pgd/Workspace/plane/FAST_LIO-ROS2/install/fast_lio/share/fast_lio/config/horizon.yaml
+[60.408s] -- Installing: /home/pgd/Workspace/plane/FAST_LIO-ROS2/install/fast_lio/share/fast_lio/launch
+[60.408s] -- Installing: /home/pgd/Workspace/plane/FAST_LIO-ROS2/install/fast_lio/share/fast_lio/launch/gdb_debug_example.launch
+[60.408s] -- Installing: /home/pgd/Workspace/plane/FAST_LIO-ROS2/install/fast_lio/share/fast_lio/launch/mapping.launch.py
+[60.408s] -- Installing: /home/pgd/Workspace/plane/FAST_LIO-ROS2/install/fast_lio/share/fast_lio/rviz
+[60.408s] -- Installing: /home/pgd/Workspace/plane/FAST_LIO-ROS2/install/fast_lio/share/fast_lio/rviz/fastlio.rviz
+[60.408s] -- Installing: /home/pgd/Workspace/plane/FAST_LIO-ROS2/install/fast_lio/share/ament_index/resource_index/package_run_dependencies/fast_lio
+[60.408s] -- Installing: /home/pgd/Workspace/plane/FAST_LIO-ROS2/install/fast_lio/share/ament_index/resource_index/parent_prefix_path/fast_lio
+[60.409s] -- Installing: /home/pgd/Workspace/plane/FAST_LIO-ROS2/install/fast_lio/share/fast_lio/environment/ament_prefix_path.sh
+[60.409s] -- Installing: /home/pgd/Workspace/plane/FAST_LIO-ROS2/install/fast_lio/share/fast_lio/environment/ament_prefix_path.dsv
+[60.409s] -- Installing: /home/pgd/Workspace/plane/FAST_LIO-ROS2/install/fast_lio/share/fast_lio/environment/path.sh
+[60.409s] -- Installing: /home/pgd/Workspace/plane/FAST_LIO-ROS2/install/fast_lio/share/fast_lio/environment/path.dsv
+[60.409s] -- Installing: /home/pgd/Workspace/plane/FAST_LIO-ROS2/install/fast_lio/share/fast_lio/local_setup.bash
+[60.409s] -- Installing: /home/pgd/Workspace/plane/FAST_LIO-ROS2/install/fast_lio/share/fast_lio/local_setup.sh
+[60.409s] -- Installing: /home/pgd/Workspace/plane/FAST_LIO-ROS2/install/fast_lio/share/fast_lio/local_setup.zsh
+[60.409s] -- Installing: /home/pgd/Workspace/plane/FAST_LIO-ROS2/install/fast_lio/share/fast_lio/local_setup.dsv
+[60.409s] -- Installing: /home/pgd/Workspace/plane/FAST_LIO-ROS2/install/fast_lio/share/fast_lio/package.dsv
+[60.410s] -- Installing: /home/pgd/Workspace/plane/FAST_LIO-ROS2/install/fast_lio/share/ament_index/resource_index/packages/fast_lio
+[60.410s] -- Installing: /home/pgd/Workspace/plane/FAST_LIO-ROS2/install/fast_lio/share/fast_lio/cmake/export_fast_lio__rosidl_generator_cExport.cmake
+[60.410s] -- Installing: /home/pgd/Workspace/plane/FAST_LIO-ROS2/install/fast_lio/share/fast_lio/cmake/export_fast_lio__rosidl_generator_cExport-release.cmake
+[60.410s] -- Installing: /home/pgd/Workspace/plane/FAST_LIO-ROS2/install/fast_lio/share/fast_lio/cmake/export_fast_lio__rosidl_typesupport_fastrtps_cExport.cmake
+[60.410s] -- Installing: /home/pgd/Workspace/plane/FAST_LIO-ROS2/install/fast_lio/share/fast_lio/cmake/export_fast_lio__rosidl_typesupport_fastrtps_cExport-release.cmake
+[60.410s] -- Installing: /home/pgd/Workspace/plane/FAST_LIO-ROS2/install/fast_lio/share/fast_lio/cmake/export_fast_lio__rosidl_generator_cppExport.cmake
+[60.410s] -- Installing: /home/pgd/Workspace/plane/FAST_LIO-ROS2/install/fast_lio/share/fast_lio/cmake/export_fast_lio__rosidl_typesupport_fastrtps_cppExport.cmake
+[60.411s] -- Installing: /home/pgd/Workspace/plane/FAST_LIO-ROS2/install/fast_lio/share/fast_lio/cmake/export_fast_lio__rosidl_typesupport_fastrtps_cppExport-release.cmake
+[60.411s] -- Installing: /home/pgd/Workspace/plane/FAST_LIO-ROS2/install/fast_lio/share/fast_lio/cmake/fast_lio__rosidl_typesupport_introspection_cExport.cmake
+[60.411s] -- Installing: /home/pgd/Workspace/plane/FAST_LIO-ROS2/install/fast_lio/share/fast_lio/cmake/fast_lio__rosidl_typesupport_introspection_cExport-release.cmake
+[60.411s] -- Installing: /home/pgd/Workspace/plane/FAST_LIO-ROS2/install/fast_lio/share/fast_lio/cmake/fast_lio__rosidl_typesupport_cExport.cmake
+[60.411s] -- Installing: /home/pgd/Workspace/plane/FAST_LIO-ROS2/install/fast_lio/share/fast_lio/cmake/fast_lio__rosidl_typesupport_cExport-release.cmake
+[60.411s] -- Installing: /home/pgd/Workspace/plane/FAST_LIO-ROS2/install/fast_lio/share/fast_lio/cmake/fast_lio__rosidl_typesupport_introspection_cppExport.cmake
+[60.411s] -- Installing: /home/pgd/Workspace/plane/FAST_LIO-ROS2/install/fast_lio/share/fast_lio/cmake/fast_lio__rosidl_typesupport_introspection_cppExport-release.cmake
+[60.412s] -- Installing: /home/pgd/Workspace/plane/FAST_LIO-ROS2/install/fast_lio/share/fast_lio/cmake/fast_lio__rosidl_typesupport_cppExport.cmake
+[60.412s] -- Installing: /home/pgd/Workspace/plane/FAST_LIO-ROS2/install/fast_lio/share/fast_lio/cmake/fast_lio__rosidl_typesupport_cppExport-release.cmake
+[60.412s] -- Installing: /home/pgd/Workspace/plane/FAST_LIO-ROS2/install/fast_lio/share/fast_lio/cmake/export_fast_lio__rosidl_generator_pyExport.cmake
+[60.412s] -- Installing: /home/pgd/Workspace/plane/FAST_LIO-ROS2/install/fast_lio/share/fast_lio/cmake/export_fast_lio__rosidl_generator_pyExport-release.cmake
+[60.412s] -- Installing: /home/pgd/Workspace/plane/FAST_LIO-ROS2/install/fast_lio/share/fast_lio/cmake/rosidl_cmake-extras.cmake
+[60.412s] -- Installing: /home/pgd/Workspace/plane/FAST_LIO-ROS2/install/fast_lio/share/fast_lio/cmake/ament_cmake_export_include_directories-extras.cmake
+[60.412s] -- Installing: /home/pgd/Workspace/plane/FAST_LIO-ROS2/install/fast_lio/share/fast_lio/cmake/ament_cmake_export_libraries-extras.cmake
+[60.412s] -- Installing: /home/pgd/Workspace/plane/FAST_LIO-ROS2/install/fast_lio/share/fast_lio/cmake/ament_cmake_export_targets-extras.cmake
+[60.413s] -- Installing: /home/pgd/Workspace/plane/FAST_LIO-ROS2/install/fast_lio/share/fast_lio/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake
+[60.413s] -- Installing: /home/pgd/Workspace/plane/FAST_LIO-ROS2/install/fast_lio/share/fast_lio/cmake/ament_cmake_export_dependencies-extras.cmake
+[60.413s] -- Installing: /home/pgd/Workspace/plane/FAST_LIO-ROS2/install/fast_lio/share/fast_lio/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake
+[60.413s] -- Installing: /home/pgd/Workspace/plane/FAST_LIO-ROS2/install/fast_lio/share/fast_lio/cmake/fast_lioConfig.cmake
+[60.413s] -- Installing: /home/pgd/Workspace/plane/FAST_LIO-ROS2/install/fast_lio/share/fast_lio/cmake/fast_lioConfig-version.cmake
+[60.413s] -- Installing: /home/pgd/Workspace/plane/FAST_LIO-ROS2/install/fast_lio/share/fast_lio/package.xml
+[60.416s] Invoked command in '/home/pgd/Workspace/plane/FAST_LIO-ROS2/build/fast_lio' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble:${CMAKE_PREFIX_PATH} /usr/bin/cmake --install /home/pgd/Workspace/plane/FAST_LIO-ROS2/build/fast_lio
