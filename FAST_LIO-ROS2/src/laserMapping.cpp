@@ -640,6 +640,9 @@ void publish_odometry(const rclcpp::Publisher<nav_msgs::msg::Odometry>::SharedPt
         odomAftMapped.pose.covariance[i*6 + 3] = P(k, 0);
         odomAftMapped.pose.covariance[i*6 + 4] = P(k, 1);
         odomAftMapped.pose.covariance[i*6 + 5] = P(k, 2);
+        // cout << "covariance: " << i << endl;
+        // cout << P(k, 0) << " " << P(k, 1) << " " << P(k, 2) << endl;
+        // cout << P(k, 3) << " " << P(k, 4) << " " << P(k, 5) << endl;
     }
 
     geometry_msgs::msg::TransformStamped trans;

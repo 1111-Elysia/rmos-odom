@@ -1,6 +1,0 @@
-Invoking command in '/home/pgd/Workspace/ws_livox/build/livox_sdk2': /usr/bin/cmake /home/pgd/Workspace/ws_livox/src/Livox-SDK2 -DROS_EDITION=ROS2 -DHUMBLE_ROS=humble -DCMAKE_INSTALL_PREFIX=/home/pgd/Workspace/ws_livox/install/livox_sdk2
-Invoked command in '/home/pgd/Workspace/ws_livox/build/livox_sdk2' returned '0': /usr/bin/cmake /home/pgd/Workspace/ws_livox/src/Livox-SDK2 -DROS_EDITION=ROS2 -DHUMBLE_ROS=humble -DCMAKE_INSTALL_PREFIX=/home/pgd/Workspace/ws_livox/install/livox_sdk2
-Invoking command in '/home/pgd/Workspace/ws_livox/build/livox_sdk2': /usr/bin/cmake --build /home/pgd/Workspace/ws_livox/build/livox_sdk2 -- -j16 -l16
-Invoked command in '/home/pgd/Workspace/ws_livox/build/livox_sdk2' returned '0': /usr/bin/cmake --build /home/pgd/Workspace/ws_livox/build/livox_sdk2 -- -j16 -l16
-Invoking command in '/home/pgd/Workspace/ws_livox/build/livox_sdk2': /usr/bin/cmake --install /home/pgd/Workspace/ws_livox/build/livox_sdk2
-Invoked command in '/home/pgd/Workspace/ws_livox/build/livox_sdk2' returned '0': /usr/bin/cmake --install /home/pgd/Workspace/ws_livox/build/livox_sdk2
